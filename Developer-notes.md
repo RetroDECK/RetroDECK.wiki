@@ -28,6 +28,8 @@ flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodec
 flatpak build-bundle local ~/RetroDECK.flatpak com.xargon.retrodeck
 ```
 
+## Managing RetroDECK flatpak file
+
 Install RetroDECK:
 ```
 flatpak install com.xargon.retrodeck
