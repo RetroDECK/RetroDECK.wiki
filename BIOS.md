@@ -1,5 +1,3 @@
-# BIOS
-
 In order to make some emulators working correctly the bios are needed.
 Here is the folder structure:
 
