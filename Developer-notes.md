@@ -38,9 +38,9 @@ flatpak build-bundle local ~/RetroDECK.flatpak com.xargon.retrodeck
 
 ## Managing RetroDECK flatpak file
 
-Install RetroDECK:
+Install RetroDECK from flatpak file:
 ```
-flatpak install com.xargon.retrodeck
+flatpak install RetroDECK.flatpak
 ```
 
 Run RetroDECK:
