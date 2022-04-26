@@ -47,6 +47,18 @@ Some emulators may still not be available yet as I am adding them one by one (li
 ### My roms on the SD card are not recognized.
 > RetroDECK in this moment supports only the default path for the SD Card, that means that the SD Card must be formatted by the Steam Deck and not from other platforms. The sdcard location must be: `/run/media/mmcblk0p1`
 
+### Is there RetroAchievements (cheevos) support?
+> Yes, but for the moment must be enabled in RetroArch by going into:
+`Tools` -> `Start RetroArch` -> `Yes` -> `Settings` -> `Achievements.
+Input your username and password in the dedicated fields, then:
+Go back until `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.
+Now you can safely quit RetroArch and start earning your Achievements.
+
+### I configured RetroArch but the configuration was not saved.
+> Configuring RetroArch can be dangerous for an unexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.
+The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.
+If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
+
 ### Are you related to Emudeck?
 > No, the two projects are not releated, however I presonally hope for a future collaboration.
 
