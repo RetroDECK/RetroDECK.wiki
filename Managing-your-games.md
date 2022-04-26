@@ -1,1 +1,1 @@
-In order to check which file formats are supported I temporarly ask you to check [this file](https://github.com/XargonWan/RetroDECK/blob/main/es_systems.xml), I will make a fancier version later on.
+In order to check which file extensions are supported I temporarly ask you to check [this file](https://github.com/XargonWan/RetroDECK/blob/main/es_systems.xml), I will make a fancier version later on.
