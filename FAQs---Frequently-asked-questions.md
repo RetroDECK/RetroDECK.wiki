@@ -76,4 +76,4 @@ In this way you can theoretically install RetroArch or Yuzu from other sources a
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 > 
-> *TL;DR:* Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs.
+> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs.
