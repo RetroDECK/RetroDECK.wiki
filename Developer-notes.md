@@ -25,15 +25,15 @@ flatpak install -y org.kde.Sdk//5.15-21.08 org.kde.Platform//5.15-21.08 io.qt.qt
 
 To build the stable release:
 ```
-flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodeck-main ~/RetroDECK/com.xargon.retrodeck.yml
-flatpak build-bundle local ~/RetroDECK.flatpak com.xargon.retrodeck
+flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodeck-main ~/RetroDECK/net.retrodeck.retrodeck.yml
+flatpak build-bundle local ~/RetroDECK.flatpak net.retrodeck.retrodeck
 ```
 
 Or alternatively, to build the cooker (experimental) release:
 ```
 git checkout cooker
-flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodeck-cooker ~/RetroDECK/com.xargon.retrodeck.yml
-flatpak build-bundle local ~/RetroDECK.flatpak com.xargon.retrodeck
+flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodeck-cooker ~/RetroDECK/net.retrodeck.retrodeck.yml
+flatpak build-bundle local ~/RetroDECK.flatpak net.retrodeck.retrodeck
 ```
 
 ## Managing RetroDECK flatpak file
@@ -45,10 +45,10 @@ flatpak install RetroDECK.flatpak
 
 Run RetroDECK:
 ```
-flatpak run com.xargon.retrodeck
+flatpak run net.retrodeck.retrodeck
 ```
 
 Uninstall RetroDECK:
 ```
-flatpak uninstall com.xargon.retrodeck
+flatpak uninstall net.retrodeck.retrodeck
 ```
