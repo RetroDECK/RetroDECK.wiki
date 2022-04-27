@@ -16,7 +16,7 @@ Xemu needs some sort of set-up that it's not automated at the moment (not sure i
 Please check [this guide](https://xemu.app/docs/required-files/).
 
 ## PICO-8
-(only in `cooker-pico8` branch)
+(only in `cooker-pico8` branch)<br/>
 Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it's supported:
 - download PICO-8 for `Linux 64-bit` from the [official website](https://www.lexaloffle.com/games.php?page=updates)
 - extract it somwehere
