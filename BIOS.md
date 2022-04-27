@@ -3,7 +3,7 @@ Here is the folder structure:
 
 RetroArch `~/retrodeck/bios`
 
-## Note for Yuzu
+## Yuzu
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
   
 Yuzu keys: `~/retrodeck/bios/yuzu/keys`   
@@ -11,6 +11,12 @@ Yuzu firmware: `~/retrodeck/bios/yuzu/registered`
 
 You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/help/quickstart/#downloading-and-installing-yuzu).
 
-## Note for XEMU
+## XEMU
 Xemu needs some sort of set-up that it's not automated at the moment (not sure if it's possible without including copyrighted materials).
 Please check [this guide](https://xemu.app/docs/required-files/).
+
+## PICO-8 (only in `cooker-pico8` branch)
+Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it's supported:
+- download PICO-8 for `Linux 64-bit` from the [official website](https://www.lexaloffle.com/games.php?page=updates)
+- extract it somwehere
+- copy the content of the pico-8 folder into `~/retrodeck/bios/pico-8/`
