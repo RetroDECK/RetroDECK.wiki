@@ -33,5 +33,6 @@ However there is a setting to disable the need of these files by going to: `Tool
 Please be advised that this operation may prevent the games from running correctly.
 
 ## RPCS3
-- Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/)
-- `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`
+- Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
+- `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`.
+For more information check the [official quickstart guide](https://rpcs3.net/quickstart).
