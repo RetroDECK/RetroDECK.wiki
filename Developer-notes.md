@@ -50,7 +50,7 @@ emulationstation --debug --home /var/config/emulationstation
 This is useful when for example a game is not starting and you want the output printed in the terminal.
 
 
-## Managing RetroDECK flatpak file
+# Managing RetroDECK flatpak file
 
 Install RetroDECK from flatpak file:
 ```
