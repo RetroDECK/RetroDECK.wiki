@@ -36,6 +36,20 @@ flatpak-builder --user --install --force-clean --repo=local ~/RetroDECK/retrodec
 flatpak build-bundle local ~/RetroDECK.flatpak net.retrodeck.retrodeck
 ```
 
+# Debug Mode
+It's possible to enter in a sort of debug mode, it's actually the flatpak shell.
+
+Enter in the flatpak shell:
+```
+flatpak run --command=/bin/bash net.retrodeck.retrodeck
+```
+Launch ES-DE in debug mode:
+```
+emulationstation --debug --home /var/config/emulationstation
+```
+This is useful when for example a game is not starting and you want the output printed in the terminal.
+
+
 ## Managing RetroDECK flatpak file
 
 Install RetroDECK from flatpak file:
