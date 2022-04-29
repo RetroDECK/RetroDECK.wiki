@@ -25,6 +25,6 @@ Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it'
 ## MelonDS (Standalone)
 (only in `cooker` branch)<br/>
 The following files are needed:<br/>
-~/retrodeck/bios/bios9.bin<br/>
-~/retrodeck/bios/bios7.bin<br/>
-~/retrodeck/bios/firmware.bin<br/>
+- ~/retrodeck/bios/bios9.bin<br/>
+- ~/retrodeck/bios/bios7.bin<br/>
+- ~/retrodeck/bios/firmware.bin<br/>
