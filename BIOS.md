@@ -24,7 +24,9 @@ Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it'
 
 ## MelonDS (Standalone)
 (only in `cooker` branch)<br/>
-The following files are needed:<br/>
+MelonDS by default needs those files:<br/>
 - `~/retrodeck/bios/bios9.bin`<br/>
 - `~/retrodeck/bios/bios7.bin`<br/>
 - `~/retrodeck/bios/firmware.bin`<br/>
+However there is a setting to disable the need of these files by going to: Tools -> Start MelonDS -> Yes -> Config -> Emu settings -> DS-mode and removing the check on `Use external BIOS/firmware files`.
+Please be advised that this operation may prevent the games from running correctly.
