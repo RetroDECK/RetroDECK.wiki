@@ -34,4 +34,4 @@ Please be advised that this operation may prevent the games from running correct
 
 ## RPCS3
 - Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/)
-- Install the firmware using RPCS3's built in firmware installer found under File > Install Firmware.
+- `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`
