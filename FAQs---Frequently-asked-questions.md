@@ -2,7 +2,7 @@
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
 
 ### So can I launch RetroDECK from Steam?
-> Yes, you're encouraged to. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/net.retrodeck.retrodeck/retrodeck/steam`
+> Yes, you're encouraged to. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/app/net.retrodeck.retrodeck/retrodeck/config/steam`
 
 ### You said that is user friendly, why I have to install it via terminal and update it manually?
 > Because it's still in beta testing, soon RetroDECK will be available on Discover.
