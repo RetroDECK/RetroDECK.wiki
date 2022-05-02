@@ -32,6 +32,9 @@ MelonDS by default needs those files:<br/>
 However there is a setting to disable the need of these files by going to: `Tools` -> `Start MelonDS` -> `Yes` -> `Config` -> `Emu settings` -> `DS-mode` and removing the check on `Use external BIOS/firmware files`.
 Please be advised that this operation may prevent the games from running correctly.
 
+## PCSX2 (Standalone)
+- `~/retrodeck/bios/scph10000.bin`
+
 ## RPCS3
 - Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
 - `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`.
