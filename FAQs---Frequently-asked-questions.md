@@ -19,6 +19,11 @@
 ### PS2 games are not working or buggy
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
 
+### Some systems like Dolphin, PPSSPP and N64 are showing a small viewport
+> That is due to the resolution of the Steam Deck: by default the integer scaling is on, so a system can be scaled by 1x, 2x, 3x and so on, not 1,5x in order to avoid graphics distorsions and weird artifacts.
+If the 2x scaling would be off the screen the system automatically lowers it to the previous scale, in this case 1x.
+At the moment there is no good solution to this, however is something that is wished to be changed as soon a solution is found.
+
 ### The emulation is stuck on 30FPS
 > Check your slider , maybe stuck on 30FPS
 
@@ -27,6 +32,9 @@
 
 ### Will you implement X emulator?
 > My goal is to implement all the emulators up to the switch, if your favourite system is not integrated you can request its integration
+
+### How can I add more themes?
+> In the next builds the folder will be available in a better position, but for the moment you can install new themes by putting them into `~/.var/app/net.retrodeck.retrodeck/config/.emulationstation/themes`.
 
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.
