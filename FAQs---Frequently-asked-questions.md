@@ -63,6 +63,9 @@ If you find some better configurations however, you may contribute by sharing it
 ### Where is my scraped data?
 In the next versions will be in `~/retrodeck/.downloaded_media`
 
+### Where can I find the logfiles?
+In the next versions will be in `~/retrodeck/.retrodeck.log`
+
 ### Are you related to Emudeck?
 > No, the two projects are not releated.
 
