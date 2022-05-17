@@ -43,6 +43,11 @@ Enter in the flatpak shell:
 ```
 flatpak run --command=/bin/bash net.retrodeck.retrodeck
 ```
+or, if this doesn't work:
+```
+flatpak run --command=sh --devel net.retrodeck.retrodeck
+```
+
 Launch ES-DE in debug mode:
 ```
 emulationstation --debug --home /var/config/emulationstation
