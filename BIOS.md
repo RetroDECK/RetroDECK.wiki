@@ -11,7 +11,17 @@ bios_CD_U.bin
 bios_CD_J.bin
 ```
 
-However this information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
+[Sega Saturn](https://docs.libretro.com/library/beetle_saturn/#bios)
+```
+sega_101.bin
+mpr-17933.bin
+mpr-18811-mx.ic1*
+mpr-19367-mx.ic1*
+
+*only required for a specific game
+```
+
+However this extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
 
 ## Yuzu
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
