@@ -8,13 +8,18 @@
 > Because it's still in beta testing, soon RetroDECK will be available on Discover.
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
-> Yes, please check [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+> Yes, please check [here](https://github.com/XargonWan/RetroDECK/wiki#updating-instructions) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
 ### Do you include any games or bioses?
 > No, it's illegal in most of the countries.
 
 ### Can I contribute to the project?
 > Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
+
+### Game X is not working / showing black screen
+> Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS).<br/>
+Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, suh as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
+If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
 
 ### PS2 games are not working or buggy
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
