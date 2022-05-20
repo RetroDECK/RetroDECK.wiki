@@ -3,6 +3,7 @@ Generally the bios files should be put in `~/retrodeck/bios`.
 
 ## Libretro (RetroArch) emulators
 Some cores they may need some bioses files, here are some of them, if you find more I can add them to this wiki.
+However the extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
 
 [SegaCD](https://docs.libretro.com/library/genesis_plus_gx/#bios)
 ```
@@ -21,7 +22,9 @@ mpr-19367-mx.ic1*
 *only required for a specific game
 ```
 
-However this extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
+[MSX / SVI / ColecoVision / SG-1000](https://docs.libretro.com/library/bluemsx/#bios)<br/>
+Content of [blueMSXv282full.zip](http://bluemsx.msxblue.com/download.html).<br/>
+Not the zip itself, its contents must be extracted in `~/retrodeck/bios` folder, more info [here](https://docs.libretro.com/library/bluemsx/#bios).
 
 ## Yuzu
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
