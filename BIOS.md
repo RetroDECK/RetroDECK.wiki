@@ -3,6 +3,13 @@ Here is the folder structure:
 
 RetroArch `~/retrodeck/bios`
 
+## Libretro (RetroArch) emulators
+Some cores they may need some bioses files, here are some of them, if you find more I can add them to this wiki.
+
+[SegaCD](https://docs.libretro.com/library/genesis_plus_gx/#bios)
+
+However this information can be found on the official libretro documentation, just search for your core.
+
 ## Yuzu
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
   
