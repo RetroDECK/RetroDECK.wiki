@@ -41,6 +41,10 @@ At the moment there is no good solution to this, however is something that is wi
 ### How can I add more themes?
 > In the next builds the folder will be available in a better position, but for the moment you can install new themes by putting them into `~/.var/app/net.retrodeck.retrodeck/config/.emulationstation/themes`.
 
+### After installing RetroDECK, Discover is not opening or giving me some errors
+> It's a bug of the Discover version shipped in Steam Deck, I may have found a way to fix it from my side, however it will be availabe in the next version.
+Meanwhile you can fun this command to fix it: `flatpak remote-delete retrodeck-origin`
+
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.
 As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.
@@ -66,10 +70,10 @@ The configuration must be saved willingly by going to: `Main Menu` ->  `Configur
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
 
 ### Where is my scraped data?
-In the next versions will be in `~/retrodeck/.downloaded_media`
+> In the next versions will be in `~/retrodeck/.downloaded_media`
 
 ### Where can I find the logfiles?
-In the next versions will be in `~/retrodeck/.retrodeck.log`
+> In the next versions will be in `~/retrodeck/.retrodeck.log`
 
 ### Are you related to Emudeck?
 > No, the two projects are not releated.
