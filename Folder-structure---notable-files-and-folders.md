@@ -50,10 +50,11 @@ All the binary files, like `retrodeck.sh`, the main program (wrapper).
 All these programs can be launched in developer mode just invoking them in the terminal.
 
 ### `/app/retrodeck`
+This folder contains the default configuration that is restored with the various `--reset` commands.
 - `emu-configs`
 - `steam`
 - `tools`
-- `es_settings.xml``
+- `es_settings.xml`
 - `tools-gamelist.xml`
 
 ### `/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/export`
