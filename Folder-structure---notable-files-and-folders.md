@@ -12,7 +12,7 @@ It's the home folder of RetroDECK itself, it contains:
 - `states`, emulators save states location
 - `.themes`, additional themes folder, `~/.var/app/net.retrodeck.retrodeck/config/emulationstation/.emulationstation/themes` is poiting here
 
-###`/home/xargon/.var/app/net.retrodeck.retrodeck`
+### `/home/xargon/.var/app/net.retrodeck.retrodeck`
 This folder is the only flatpak folder that is editable user side, it's mapped as `/var` in the flatpak itself, from now on we will use the flatpak paths unless differently specified.
 
 ### `/var`
