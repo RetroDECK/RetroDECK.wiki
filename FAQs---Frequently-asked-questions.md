@@ -26,8 +26,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 ### Some systems like Dolphin, PPSSPP and N64 are showing a small viewport
 > That is due to the resolution of the Steam Deck: by default the integer scaling is on, so a system can be scaled by 1x, 2x, 3x and so on, not 1,5x in order to avoid graphics distorsions and weird artifacts.
-If the 2x scaling would be off the screen the system automatically lowers it to the previous scale, in this case 1x.
-At the moment there is no good solution to this, however is something that is wished to be changed as soon a solution is found.
+This issue is being addressed in the cooker and it will be available in the next version (> 0.4.0b).
 
 ### The emulation is stuck on 30FPS
 > Check your slider , maybe stuck on 30FPS
@@ -45,8 +44,8 @@ At the moment there is no good solution to this, however is something that is wi
 > It's a bug of the Discover version shipped in Steam Deck, I may have found a way to fix it from my side, however it will be availabe in the next version.
 Meanwhile you can fun this command to fix it: `flatpak remote-delete retrodeck-origin`
 
-## I cannot select SD Card as roms location in the installer.
-> 
+### I cannot select SD Card as roms location in the installer.
+> Seems to be a bug of the newver version, please check [this issue](https://github.com/XargonWan/RetroDECK/issues/15).
 
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.
