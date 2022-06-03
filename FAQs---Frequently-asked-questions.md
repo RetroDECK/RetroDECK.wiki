@@ -45,6 +45,9 @@ At the moment there is no good solution to this, however is something that is wi
 > It's a bug of the Discover version shipped in Steam Deck, I may have found a way to fix it from my side, however it will be availabe in the next version.
 Meanwhile you can fun this command to fix it: `flatpak remote-delete retrodeck-origin`
 
+## I cannot select SD Card as roms location in the installer.
+> 
+
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.
 As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.
