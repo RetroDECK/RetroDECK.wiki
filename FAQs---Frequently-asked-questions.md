@@ -25,8 +25,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
 
 ### Some systems like Dolphin, PPSSPP and N64 are showing a small viewport
-> That is due to the resolution of the Steam Deck: by default the integer scaling is on, so a system can be scaled by 1x, 2x, 3x and so on, not 1,5x in order to avoid graphics distorsions and weird artifacts.
-This issue is being addressed in the cooker and it will be available in the next version (> 0.4.0b).
+> This issue was solved in the v0.4.1b.
 
 ### The emulation is stuck on 30FPS
 > Check your slider , maybe stuck on 30FPS
