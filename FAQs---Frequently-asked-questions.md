@@ -90,7 +90,7 @@ In this way you can theoretically install RetroArch or Yuzu from other sources a
 > 
 > Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be ereased as Valve officialy endorse the flatpak distribution.
 > 
-> In the beginning I was using a similar approach as Emudeck, however I decide to migrate in on the flatpak because I felt it was not safe and unstable.
+> In the beginning I was using a similar approach as Emudeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 > 
