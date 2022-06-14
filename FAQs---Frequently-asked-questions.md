@@ -41,7 +41,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 ### After installing RetroDECK, Discover is not opening or giving me some errors
 > It's a bug of the Discover version shipped in Steam Deck, I may have found a way to fix it from my side, however it will be availabe in the next version.
-Meanwhile you can fun this command to fix it: `flatpak remote-delete retrodeck-origin`
+Meanwhile you can run this command to fix it: `flatpak remote-delete retrodeck-origin`
 
 ### I cannot select SD Card as roms location in the installer.
 > Seems to be a bug of the newver version, please check [this issue](https://github.com/XargonWan/RetroDECK/issues/15).
