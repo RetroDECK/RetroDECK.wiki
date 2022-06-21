@@ -6,3 +6,18 @@ Until we don't implement a proper menu, the RetroAchievements must be enabled fr
 `Tools` -> `Start RetroArch` -> `Settings` -> `Achievements`<br/>
 Here you have to insert your username and password that you used to register to [RetroAchievements](https://retroachievements.org), then [save your RetroArch config](https://github.com/XargonWan/RetroDECK/wiki/FAQs---Frequently-asked-questions#i-configured-retroarch-but-the-configuration-was-not-saved).<br/><br/>
 **NOTE:** not all the games are supported; your game [hash](https://docs.retroachievements.org/FAQ/#what-is-an-ra-hash) must be checked on [RetroAchievements website](https://retroachievements.org).
+
+## Multidisk/file games: Directories interpreted as files
+You can put all the game files inside a subfolder in order to keep you game list clean, these folder will be seen as the game itself from RetroDECK and not as an actual folder, more info [here](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files) on the official ES-DE Documentation.
+
+Example:
+```
+└── Final Fantasy VII.m3u
+    ├── Final Fantasy VII - Disk1.iso
+    ├── Final Fantasy VII - Disk2.iso
+    ├── Final Fantasy VII - Disk3.iso
+    ├── Final Fantasy VII - Disk4.iso
+    └── Final Fantasy VII.m3u
+```
+In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
+
