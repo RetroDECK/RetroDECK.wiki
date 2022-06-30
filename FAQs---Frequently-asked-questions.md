@@ -80,7 +80,7 @@ If you find some better configurations however, you may contribute by sharing it
 > No, the two projects are not releated.
 
 ### So what's the difference between RetroDECK and Emudeck?
-> RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your steam library, but instead keep them in a separated yet quickly accessible environment.
+> RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible environment.
 >
 > Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
 Emudeck it's a shell script that it's downloading all the emulators for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
