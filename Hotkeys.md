@@ -18,3 +18,16 @@ R2 = fast forward<br/>
 R2 = fast forward<br/>
 L3 = swap screens<br/>
 R3 = pause/resume
+
+## MelonDS Hotkeys*
+L4 = pause/resume<br/>
+R4 = fast forward<br/>
+R5 = swap screens
+
+## CITRA (SA) Hotkeys*
+L4 = quick load<br/>
+R4 = quick save<br/>
+R5 = swap screens<br/>
+L5 = exit emulator
+
+* these will be available in cooker/after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
