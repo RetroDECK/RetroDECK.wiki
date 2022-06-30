@@ -85,7 +85,7 @@ If you find some better configurations however, you may contribute by sharing it
 > Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
 Emudeck it's a shell script that it's downloading all the emulators for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 > 
-> RetroDECK it's a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
+> RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
 This brings more safety and avoid that other applications will clash together.
 In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
 > 
@@ -95,4 +95,4 @@ In this way you can theoretically install RetroArch or Yuzu from other sources a
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 > 
-> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs.
+> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
