@@ -30,4 +30,4 @@ R4 = quick save<br/>
 R5 = swap screens<br/>
 L5 = exit emulator
 
-* these will be available in cooker/after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
+*these will be available in cooker/after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
