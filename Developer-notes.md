@@ -45,7 +45,7 @@ flatpak run --command=/bin/bash net.retrodeck.retrodeck
 ```
 or, if this doesn't work:
 ```
-flatpak run --command=sh --devel net.retrodeck.retrodeck
+flatpak run --command=sh net.retrodeck.retrodeck
 ```
 
 Launch ES-DE in debug mode:
@@ -70,4 +70,22 @@ flatpak run net.retrodeck.retrodeck
 Uninstall RetroDECK:
 ```
 flatpak uninstall net.retrodeck.retrodeck
+```
+
+# CLI - (Command Line interface)
+There are some functions that can be called via CLI, for a comprehensive list type:
+`flatpak run net.retrodeck.retrodeck --help` or `flatpak run net.retrodeck.retrodeck -h`
+
+Some useful ones:
+Resets the whole RetroDECK at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset
+```
+Resets RetroArch configs at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset-ra
+```
+Resets all the standalone emulators configs at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset-sa
 ```
