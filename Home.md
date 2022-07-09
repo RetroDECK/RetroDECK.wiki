@@ -10,6 +10,7 @@ This wiki is currently under contruction.
 
 ## Installation instructions
 - Open Discover
+- Search for RetroDECK
 - Install RetroDECK
 
 ## Manual installation instructions
