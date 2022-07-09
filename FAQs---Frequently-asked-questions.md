@@ -2,7 +2,7 @@
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
 
 ### So can I launch RetroDECK from Steam?
-> Yes, you're encouraged to as it relies on Steam Controller congis. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/app/net.retrodeck.retrodeck/retrodeck/config/steam`
+> Yes, you're encouraged to as it relies on Steam Controller configs. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/app/net.retrodeck.retrodeck/retrodeck/config/steam`
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
 > Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki#updating-instructions) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
