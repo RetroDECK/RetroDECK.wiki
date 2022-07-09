@@ -2,19 +2,18 @@
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
 
 ### So can I launch RetroDECK from Steam?
-> Yes, you're encouraged to. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/app/net.retrodeck.retrodeck/retrodeck/config/steam`
-
-### You said that is user friendly, why I have to install it via terminal and update it manually?
-> Because it's still in beta testing, soon RetroDECK will be available on Discover.
+> Yes, you're encouraged to as it relies on Steam Controller congis. However the first boot should be done in Desktop Mode.  You can even find the Steam graphics such as logo and banner in `~/.var/app/net.retrodeck.retrodeck/retrodeck/config/steam`
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
-> Yes, please check [here](https://github.com/XargonWan/RetroDECK/wiki#updating-instructions) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki#updating-instructions) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
 ### Do you include any games or bioses?
 > No, it's illegal in most of the countries.
 
 ### Can I contribute to the project?
 > Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
+> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
+> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
 
 ### Game X is not working / showing black screen
 > Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS).<br/>
@@ -23,28 +22,23 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 ### PS2 games are not working or buggy
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
-
-### Some systems like Dolphin, PPSSPP and N64 are showing a small viewport
-> This issue was solved in the v0.4.1b.
+> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/issues/63#issuecomment-1179498086).
 
 ### The emulation is stuck on 30FPS
-> Check your slider , maybe stuck on 30FPS
+> Check your slider on the [...] Steam Deck menu, maybe it's set on 30FPS or you have got some power saving options that are clashing.
 
 ### Fastforward is slow
 > Same as above: unlimit your FPS
 
 ### Will you implement X emulator?
-> My goal is to implement all the emulators up to the switch, if your favourite system is not integrated you can request its integration
+> My goal is to implement all the emulators up to the switch, if your favorite system is not integrated you can request its integration by opening an [issues](https://github.com/XargonWan/RetroDECK/issues).
 
 ### How can I add more themes?
-> In the next builds the folder will be available in a better position, but for the moment you can install new themes by putting them into `~/.var/app/net.retrodeck.retrodeck/config/.emulationstation/themes`.
+> In the future I wish to include a themes downloader, but for the moment you can put your own themes here: `~/retrodeck/.themes`.
 
 ### After installing RetroDECK, Discover is not opening or giving me some errors
-> This bug is aooearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
+> This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
 However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
-
-### I cannot select SD Card as roms location in the installer.
-> Seems to be a bug of the newver version, please check [this issue](https://github.com/XargonWan/RetroDECK/issues/15).
 
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.
@@ -56,14 +50,11 @@ I don't support the cooker user side.
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
 ### Is there any way to factory reset RetroDECK?
-> Yes, just delete the lock file with `rm -f ~/retrodeck.lock`
+> Yes, open a terminal and run `flatpak run net.retrodeck.retrodeck --help` for all the options.
 
 ### What can RetroDECK emulate?
 > Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported). I have plan to add even PSVita emulation but it's still experimental.
-Some emulators may still not be available yet as I am adding them one by one (like CEMU, CITRA and RPCS3).
-
-### My roms on the SD card are not recognized.
-> RetroDECK in this moment supports only the default path for the SD Card, that means that the SD Card must be formatted by the Steam Deck and not from other platforms. The sdcard location must be: `/run/media/mmcblk0p1`
+Some emulators may still not be available yet as I am adding them one by one (like CEMU).
 
 ### I configured RetroArch but the configuration was not saved.
 > Configuring RetroArch can be dangerous for an unexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
@@ -96,3 +87,6 @@ Moreover it needed root permissions that the user didn't want to give to a rando
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 > 
 > **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
+
+## Can I install RetroDECK if I have Emudeck already?
+> Yes as RetroDECK is completely standalone.
