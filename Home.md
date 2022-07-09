@@ -12,6 +12,9 @@ This wiki is currently under contruction.
 - Open Discover
 - Search for RetroDECK
 - Install RetroDECK
+- Launch it from Desktop Mode and follow the first setup (first time only)
+- Add it to Steam
+- [OPTIONAL] Scrape the Steam Grid with [BoilR](https://github.com/PhilipK/BoilR)
 
 ## Manual installation instructions
 This method is usually for the beta/cooker testers:
