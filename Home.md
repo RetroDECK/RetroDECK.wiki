@@ -8,9 +8,12 @@ Use the side bar to select the desired topic.
 
 This wiki is currently under contruction.
 
-
 ## Installation instructions
-Until RetroDECK is approved on flathub you should follow these steps:
+- Open Discover
+- Install RetroDECK
+
+## Manual installation instructions
+This method is usually for the beta/cooker testers:
 - Download the RetroDECK.flatpak from the [release page](https://github.com/XargonWan/RetroDECK/releases)
 - Double open the flatpack file (double click on it)
 - Press Install
