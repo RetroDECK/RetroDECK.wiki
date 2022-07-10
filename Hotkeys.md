@@ -30,4 +30,8 @@ R4 = quick save<br/>
 R5 = swap screens<br/>
 L5 = exit emulator
 
-*these will be available in cooker/after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
+## YUZU Hotkeys*
+L4 + B = Screenshot
+L4 + PLUS (start) = Exit Yuzu
+
+*these will be available in after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
