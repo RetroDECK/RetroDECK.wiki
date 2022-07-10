@@ -31,7 +31,10 @@ R5 = swap screens<br/>
 L5 = exit emulator
 
 ## YUZU Hotkeys*
-L4 + B = Screenshot
+L4 + A = Pause<br/>
+L4 + B = Screenshot<br/>
+L4 + X = Load Amiibo<br/>
+L4 + Y = Yuzu Menu<br/>
 L4 + PLUS (start) = Exit Yuzu
 
 *these will be available in after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
