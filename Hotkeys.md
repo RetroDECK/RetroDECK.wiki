@@ -37,4 +37,4 @@ L4 + X = Load Amiibo<br/>
 L4 + Y = Yuzu Menu<br/>
 L4 + PLUS (start) = Exit Yuzu
 
-*these will be available in after v0.4.1 with the RetroDECK official Steam controller controller config (coming soon)
+*these will be available in after v0.4.1 and with the RetroDECK official Steam controller controller config (coming soon)
