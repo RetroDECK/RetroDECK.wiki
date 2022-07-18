@@ -60,9 +60,9 @@ This is useful when for example a game is not starting and you want the output p
 
 # Manual installation instructions
 This method is usually for the beta/cooker testers:
-- Download the RetroDECK.flatpak from the [release page](https://github.com/XargonWan/RetroDECK/releases)
-- Double open the flatpack file (double click on it)
-- Press Install
+- Download the RetroDECK.flatpak from the [release page](https://github.com/XargonWan/RetroDECK/releases) or from the [cooker release page](https://github.com/XargonWan/RetroDECK-cooker/releases) (be sure to download the correct version, check the date as they're not ordered unfortunately).
+- `cd` where the downloded file is located
+- `flatpak install RetroDECK.flatpak` or whatever the filename is
 
 If this doesn´t work:
 - cd into your download location
