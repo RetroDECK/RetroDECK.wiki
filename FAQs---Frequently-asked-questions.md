@@ -34,7 +34,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 > My goal is to implement all the emulators up to the switch, if your favorite system is not integrated you can request its integration by opening an [issues](https://github.com/XargonWan/RetroDECK/issues).
 
 ### How can I add more themes?
-> In the future I wish to include a themes downloader, but for the moment you can put your own themes here: `~/retrodeck/.themes`.
+> In the future I wish to include a themes downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
 
 ### After installing RetroDECK, Discover is not opening or giving me some errors
 > This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
@@ -62,10 +62,10 @@ The configuration must be saved willingly by going to: `Main Menu` ->  `Configur
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
 
 ### Where is my scraped data?
-> In the next versions will be in `~/retrodeck/.downloaded_media`
+> In `~/retrodeck/downloaded_media`
 
 ### Where can I find the logfiles?
-> In the next versions will be in `~/retrodeck/.retrodeck.log`
+> In `~/retrodeck/logs/retrodeck.log`
 
 ### Are you related to Emudeck?
 > No, the two projects are not releated.
