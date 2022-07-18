@@ -30,5 +30,5 @@ If this doesn´t work:
 ## Updating instructions
 - uninstall the previous version with `flatpak uninstall net.retrodeck.retrodeck`
 - follow installation instructions
-- [OPTIONAL] In case of issues it's suggested to remove `~/retrodeck/.lock` and `~/.var/app/net.retrodeck.retrodeck`, but this will reset the application configs, please backup your data.
-NOTE: this will not be needed after `0.4.0b` version that will be releasing soon.
+- [OPTIONAL] In case of issues it's suggested to remove `~/.var/app/net.retrodeck.retrodeck` and run `flatpak run net.retrodeck.retrodeck --reset`, but this will reset the application configs, please backup your data.
+NOTE: this will not be needed after v`0.4.0b`.
