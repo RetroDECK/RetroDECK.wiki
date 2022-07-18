@@ -88,5 +88,9 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > 
 > **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
 
-## Can I install RetroDECK if I have Emudeck already?
-> Yes as RetroDECK is completely standalone.
+### Can I install RetroDECK if I have Emudeck already?
+> Yes as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
+
+### Can I add a single game to my Steam Library as I do with Emudeck or Steam Rom Manager?
+> Not with RetroDECK, that's not the scope as previosuly mentioned.
+However we are open to evaluate any contribution.
