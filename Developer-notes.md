@@ -42,17 +42,20 @@ It's possible to enter in a sort of debug mode, it's actually the flatpak shell.
 
 Enter in the flatpak shell:
 ```
-flatpak run --command=/bin/bash net.retrodeck.retrodeck
-```
-or, if this doesn't work:
-```
-flatpak run --command=sh net.retrodeck.retrodeck
+flatpak run --command=bash net.retrodeck.retrodeck
 ```
 
 Launch ES-DE in debug mode:
 ```
 emulationstation --debug --home /var/config/emulationstation
 ```
+
+Launch an emulator in debug mode:
+```
+ls /app/bin
+```
+To get the list of the available binaries to launch, then just write the command, such as `yuzu` or `retroarch`
+
 This is useful when for example a game is not starting and you want the output printed in the terminal.
 
 # Manual installation instructions
