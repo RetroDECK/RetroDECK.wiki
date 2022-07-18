@@ -54,6 +54,23 @@ emulationstation --debug --home /var/config/emulationstation
 ```
 This is useful when for example a game is not starting and you want the output printed in the terminal.
 
+# Manual installation instructions
+This method is usually for the beta/cooker testers:
+- Download the RetroDECK.flatpak from the [release page](https://github.com/XargonWan/RetroDECK/releases)
+- Double open the flatpack file (double click on it)
+- Press Install
+
+If this doesn´t work:
+- cd into your download location
+- `flatpak install RetroDECK.flatpak`
+- Run it from the start menu or, alternatively, from the terminal by typing `flatpak run net.retrodeck.retrodeck`
+- Then the first setup will guide you in the first steps, **please read all the messages carefully** as the rom directory must not be edited in EmulationStation
+
+## Updating instructions
+- uninstall the previous version with `flatpak uninstall net.retrodeck.retrodeck`
+- follow installation instructions
+- [OPTIONAL] In case of issues it's suggested to remove `~/.var/app/net.retrodeck.retrodeck` and run `flatpak run net.retrodeck.retrodeck --reset`, but this will reset the application configs, please backup your data.
+NOTE: this will not be needed after v`0.4.0b`.
 
 # Managing RetroDECK flatpak file
 
