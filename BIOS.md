@@ -53,6 +53,8 @@ So basically a directory tree example is:
 You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/help/quickstart/#downloading-and-installing-yuzu).
 
 ## XEMU (Xbox)
+**NOTE:** the said config will be availble after 0.5.0b, however you can bend these instructions to make it wokr by configuring the emulator manually with the needed files.
+
 These files must be placed with the correct name in the given folders:
 ```
 ~/retrodeck/bios/mcpx_1.0.bin'
