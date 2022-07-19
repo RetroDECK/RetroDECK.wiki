@@ -4,7 +4,7 @@ In order to check which file extensions are supported I temporarly ask you to ch
 ## Special ROMs formats
 Some emulators are working only with specific rips, here is what I gather.
 
-**XEMU**, you must use iso files called xiso (the extensions are usually `.xiso.iso` or `.iso` only).<br/>
+**XEMU**, you must use iso files called xiso (the extensions are usually `.xiso.iso` or `.iso` only)<br/>
 **NDS**, needs a decrypted dump<br/>
 **3DS**, needs a decrypted dump<br/>
 
