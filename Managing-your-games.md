@@ -1,6 +1,13 @@
 ## Supported extensions
 In order to check which file extensions are supported I temporarly ask you to check [this file](https://github.com/XargonWan/RetroDECK/blob/main/es-configs/es_systems.xml), I will make a fancier version later on.
 
+## Special Cases
+Some emulators are working only with specific rips, here is what I gather.
+
+XEMU, you must use iso files called xiso (the extensions are usually `.xiso.iso` or `.iso` only).
+NDS, needs a decrypted dump 
+3DS, needs a decrypted dump
+
 ## RetroAchievements
 Until we don't implement a proper menu, the RetroAchievements must be enabled from RetroArch:<br/>
 `Tools` -> `Start RetroArch` -> `Settings` -> `Achievements`<br/>
