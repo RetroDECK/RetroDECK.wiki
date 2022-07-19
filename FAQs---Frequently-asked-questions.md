@@ -24,6 +24,9 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
 > Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/issues/63#issuecomment-1179498086).
 
+### XBOX games are slow
+> Unfortunately that's the emulator limit on Steam Deck's hardware.
+
 ### The emulation is stuck on 30FPS
 > Check your slider on the [...] Steam Deck menu, maybe it's set on 30FPS or you have got some power saving options that are clashing.
 
