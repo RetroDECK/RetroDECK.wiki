@@ -1,7 +1,7 @@
 ## Supported extensions
 In order to check which file extensions are supported I temporarly ask you to check [this file](https://github.com/XargonWan/RetroDECK/blob/main/es-configs/es_systems.xml), I will make a fancier version later on.
 
-## Special Cases
+## Special ROMs formats
 Some emulators are working only with specific rips, here is what I gather.
 
 **XEMU**, you must use iso files called xiso (the extensions are usually `.xiso.iso` or `.iso` only).<br/>
