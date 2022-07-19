@@ -35,7 +35,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 > Same as above: unlimit your FPS
 
 ### Will you implement X emulator?
-> My goal is to implement all the emulators up to the switch, if your favorite system is not integrated you can request its integration by opening an [issues](https://github.com/XargonWan/RetroDECK/issues).
+> My goal is to implement and preconfigure a selection of the best emulators for each system up to the switch, if your favorite system is not integrated you can request its integration by opening an [issues](https://github.com/XargonWan/RetroDECK/issues).
 
 ### How can I add more themes?
 > In the future I wish to include a themes downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
