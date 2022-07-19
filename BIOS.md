@@ -92,7 +92,7 @@ Please be advised that this operation may prevent the games from running correct
 ## PCSX2 (Standalone), (PS2)
 - `~/retrodeck/bios/scph10000.bin`
 
-## RPCS3, (PS3)
+## RPCS3 (PS3)
 - Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
 - `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`.
 
