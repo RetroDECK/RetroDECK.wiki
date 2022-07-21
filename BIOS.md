@@ -21,7 +21,7 @@ mpr-19367-mx.ic1*
 ```
 *only required for a specific game
 
-[PPSSPP](https://docs.libretro.com/library/ppsspp/)
+[PPSSPP](https://docs.libretro.com/library/ppsspp/)<br/>
 Everything is already prepared, however you don't like PPSSPP's replacement fonts?<br/>
 You can place the original PSP fonts in `system/PPSSPP/flash0/font`
 
