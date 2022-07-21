@@ -18,9 +18,13 @@ sega_101.bin
 mpr-17933.bin
 mpr-18811-mx.ic1*
 mpr-19367-mx.ic1*
-
-*only required for a specific game
 ```
+*only required for a specific game
+
+[PPSSPP](https://docs.libretro.com/library/ppsspp/)
+Everything is already prepared, however you don't like PPSSPP's replacement fonts?<br/>
+You can place the original PSP fonts in `system/PPSSPP/flash0/font`
+
 
 [MSX / SVI / ColecoVision / SG-1000](https://docs.libretro.com/library/bluemsx/#bios)<br/>
 Content of [blueMSXv282full.zip](http://bluemsx.msxblue.com/download.html).<br/>
