@@ -22,13 +22,14 @@ mpr-19367-mx.ic1*
 *only required for a specific game
 
 [PPSSPP](https://docs.libretro.com/library/ppsspp/)<br/>
-Everything is already prepared, however you don't like PPSSPP's replacement fonts?<br/>
+Starting from v0.5.0b Everything is already prepared, however you don't like PPSSPP's replacement fonts?<br/>
 You can place the original PSP fonts in `system/PPSSPP/flash0/font`
 
 
 [MSX / SVI / ColecoVision / SG-1000](https://docs.libretro.com/library/bluemsx/#bios)<br/>
 Content of [blueMSXv282full.zip](http://bluemsx.msxblue.com/download.html).<br/>
 Not the zip itself, its contents must be extracted in `~/retrodeck/bios` folder, more info [here](https://docs.libretro.com/library/bluemsx/#bios).
+Starting from v0.5.0b this is automatically provided.
 
 ## Yuzu (Switch)
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
