@@ -47,4 +47,4 @@ L4 = Screenshot<br/>
 L5 = Load State<br/>
 R5 = Save State<br/>
 
-*these will be available in after v0.5.0b
+*these will be available after v0.5.0b
