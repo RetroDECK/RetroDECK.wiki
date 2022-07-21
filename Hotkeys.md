@@ -19,22 +19,30 @@ R2 = fast forward<br/>
 L3 = swap screens<br/>
 R3 = pause/resume
 
-## MelonDS Hotkeys*
+## MelonDS Hotkeys
 L4 = pause/resume<br/>
 R4 = fast forward<br/>
 R5 = swap screens
 
-## CITRA (SA) Hotkeys*
+## CITRA (SA) Hotkeys
 L4 = quick load<br/>
 R4 = quick save<br/>
 R5 = swap screens<br/>
 L5 = exit emulator
 
-## YUZU Hotkeys*
+## YUZU Hotkeys
 L4 + A = Pause<br/>
 L4 + B = Screenshot<br/>
 L4 + X = Load Amiibo<br/>
 L4 + Y = Yuzu Menu<br/>
-L4 + PLUS (start) = Exit Yuzu
+L4 + PLUS (start) = Exit Yuzu<br/>
 
-*these will be available in after v0.4.1 and with the RetroDECK official Steam controller controller config (coming soon)
+## PPSSPPSDL (SA) Hotkeys
+R2 = Fastforward<br/>
+L2 = Rewind<br/>
+R4 = Pause<br/>
+L4 = Screenshot<br/>
+L5 = Load State<br/>
+R5 = Save State<br/>
+
+*these will be available in after v0.5.0b and with the RetroDECK official Steam controller controller config.
