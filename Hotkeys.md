@@ -1,3 +1,5 @@
+Be sure to have the RetroDECK official Steam controller config otherwise some hotkeys may not function correctly.
+
 ## RetroArch Hotkeys
 L3+R3 = RetroArch menu<br/>
 START + SELECT x2 = quit<br/>
@@ -37,7 +39,7 @@ L4 + X = Load Amiibo<br/>
 L4 + Y = Yuzu Menu<br/>
 L4 + PLUS (start) = Exit Yuzu<br/>
 
-## PPSSPPSDL (SA) Hotkeys
+## PPSSPPSDL (SA) Hotkeys*
 R2 = Fastforward<br/>
 L2 = Rewind<br/>
 R4 = Pause<br/>
@@ -45,4 +47,4 @@ L4 = Screenshot<br/>
 L5 = Load State<br/>
 R5 = Save State<br/>
 
-*these will be available in after v0.5.0b and with the RetroDECK official Steam controller controller config.
+*these will be available in after v0.5.0b
