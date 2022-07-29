@@ -27,3 +27,8 @@ Example:
 ```
 In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
 
+## SteamDeck compatibility lists
+Here is a collection of games that were tested on SteamDeck, not on RetroDECK specifically.
+If you find some inconsistences please report them on our `#support` channel on Discord.<br/><br/>
+[RPCS3](https://docs.google.com/spreadsheets/d/1EzTcNoKiBaMS4orZrGEOKwMpFOZEFKVSOZjLRJqzEkA/)
+
