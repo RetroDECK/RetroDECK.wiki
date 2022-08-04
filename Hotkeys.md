@@ -1,6 +1,6 @@
 Be sure to have the RetroDECK official Steam controller config otherwise some hotkeys may not function correctly.
 
-## RetroArch Hotkeys
+## RetroArch
 L3+R3 = RetroArch menu<br/>
 START + SELECT x2 = quit<br/>
 <br/>
@@ -16,30 +16,37 @@ R1 = save-state<br/>
 L2 = rewind (must be enabled in RetroArch first)<br/>
 R2 = fast forward<br/>
 
-## MelonDS Hotkeys
+## MelonDS
 R2 = fast forward<br/>
 L3 = swap screens<br/>
-R3 = pause/resume
-
-## MelonDS Hotkeys
+R3 = pause/resume<br/>
 L4 = pause/resume<br/>
 R4 = fast forward<br/>
 R5 = swap screens
 
-## CITRA (SA) Hotkeys
+## CITRA (SA)
 L4 = quick load<br/>
 R4 = quick save<br/>
 R5 = swap screens<br/>
 L5 = exit emulator
 
-## YUZU Hotkeys
+## YUZU
 L4 + A = Pause<br/>
 L4 + B = Screenshot<br/>
 L4 + X = Load Amiibo<br/>
 L4 + Y = Yuzu Menu<br/>
 L4 + PLUS (start) = Exit Yuzu<br/>
 
-## PPSSPPSDL (SA) Hotkeys*
+## DOLPHIN (SA)
+Press SELECT plus one of the following to activate the relative functions.<br/>
+A = Screenshot<br/>
+L2 = Load State<br/>
+R2 = Save State<br/>
+R4 = Increase Emulation Speed<br/>
+L4 = Decrease Emulation Speed<br/>
+START = Exit
+
+## PPSSPPSDL (SA)*
 R2 = Fastforward<br/>
 L2 = Rewind<br/>
 R4 = Pause<br/>
