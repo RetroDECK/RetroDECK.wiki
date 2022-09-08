@@ -2,22 +2,32 @@ In order to make some emulators working correctly sometimes BIOS are needed.
 Generally the bios files should be put in `~/retrodeck/bios`.
 
 ## Libretro (RetroArch) emulators
-Some cores they may need some bioses files, here are some of them, if you find more I can add them to this wiki.
+Some cores may need some BIOSes files to work or run correctly.
+Here are the most common systems, if you find more I can add them to this wiki.
 However the extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
+More info by clicking on the system name down there.
+
+[Sony Playstation](https://docs.libretro.com/library/beetle_psx/#bios)
+```
+scph5500.bin	PS1 JP BIOS - Required for JP games	8dd7d5296a650fac7319bce665a6a53c
+scph5501.bin	PS1 US BIOS - Required for US games	490f666e1afb15b7362b406ed1cea246
+scph5502.bin	PS1 EU BIOS - Required for EU games	32736f17079d0b2b7024407c39bd3050
+```
 
 [SegaCD](https://docs.libretro.com/library/genesis_plus_gx/#bios)
 ```
-bios_CD_E.bin
-bios_CD_U.bin
-bios_CD_J.bin
+bios_CD_E.bin | MegaCD EU BIOS - Required for MegaCD EU games | e66fa1dc5820d254611fdcdba0662372
+bios_CD_U.bin | SegaCD US BIOS - Required for SegaCD US games | 854b9150240a198070150e4566ae1290
+bios_CD_J.bin | MegaCD JP BIOS - Required for MegaCD JP games | 278a9397d192149e84e820ac621a8edd
 ```
 
 [Sega Saturn](https://docs.libretro.com/library/beetle_saturn/#bios)
 ```
-sega_101.bin
-mpr-17933.bin
-mpr-18811-mx.ic1*
-mpr-19367-mx.ic1*
+sega_101.bin | Saturn JP BIOS - Required for JP games | 85ec9ca47d8f6807718151cbcca8b964
+mpr-17933.bin | Saturn US.mdEU BIOS - Required for US/EU games | 3240872c70984b6cbfda1586cab68dbe
+mpr-18811-mx.ic1 | The King of Fighters '95 ROM Cartridge - Required for this game | 255113ba943c92a54facd25a10fd780c
+mpr-19367-mx.ic1 | Ultraman: Hikari no Kyojin Densetsu ROM Cartridge - Required for this game | 1cd19988d1d72a3e7caa0b73234c96b4
+
 ```
 *only required for a specific game
 
