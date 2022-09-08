@@ -5,7 +5,7 @@ Generally the bios files should be put in `~/retrodeck/bios`.
 Some cores may need some BIOSes files to work or run correctly.
 Here are the most common systems, if you find more I can add them to this wiki.
 However the extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
-More info by clicking on the system name down there.
+More info by clicking on the system name down here.
 
 [Sony Playstation](https://docs.libretro.com/library/beetle_psx/#bios)
 ```
