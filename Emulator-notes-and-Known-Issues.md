@@ -2,9 +2,11 @@
 * Cheats
 * Mods
 * DLCs
-* Game uodates
+* Game updates
 * Shaders Management (Available via RetroArch)
 * Borders
+* Cloud saves
+* Netplay
 
 ## Emualtor issues
 
