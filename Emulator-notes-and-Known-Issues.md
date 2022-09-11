@@ -1,4 +1,5 @@
 # Not yet officially implemented in RetroDECK
+Some of these function may be available by configure the single emulators.
 * Cheats
 * Mods
 * DLCs
