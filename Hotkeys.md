@@ -54,4 +54,11 @@ L4 = Screenshot<br/>
 L5 = Load State<br/>
 R5 = Save State<br/>
 
+## Duckstation (SA)*
+Left Trackpad pressure = Menu<br/>
+R4 = Fastforward<br/>
+L4 = Rewind<br/>
+L5 = Load state<br/>
+R5 = Save state<br/>
+
 *these will be available after v0.5.0b
