@@ -22,3 +22,7 @@ Some emulators such as MelonDS, Citra, Yuzu and RPCS3 cannot generate shaders, t
 * Keyboard must be called with SELECT + X and managed by touchscreen only
 * Controller support is not mature for this emulator
 
+### RPCS3
+Due for it's nature this emulator is not yet classificable as stable and cannot be pre-configured as it needs various copyrighted files.
+User action is required.
+
