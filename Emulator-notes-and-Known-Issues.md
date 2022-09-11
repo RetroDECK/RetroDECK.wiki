@@ -1,4 +1,4 @@
-## Not yet officially implemented in RetroDECK
+# Not yet officially implemented in RetroDECK
 * Cheats
 * Mods
 * DLCs
@@ -6,16 +6,16 @@
 * Shaders Management (Available via RetroArch)
 * Borders
 
-### Emualtor issues
+## Emualtor issues
 
-## Shaders
+### Shaders
 Some emulators such as MelonDS, Citra, Yuzu and RPCS3 cannot generate shaders, this issue is being worked on.
 
-## PCSX2-QT
+### PCSX2-QT
 * Not auto saving after quitting, however the normal save and load state feature is working correctly.
 * Retro Achievements are not available yet.
 
-## Amstrad PCP (caprice32_libretro)
+### Amstrad PCP (caprice32_libretro)
 * Keyboard must be called with SELECT + X and managed by touchscreen only
 * Controller support is not mature for this emulator
 
