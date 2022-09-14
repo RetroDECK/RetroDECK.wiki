@@ -18,3 +18,5 @@ This wiki is currently under contruction.
 ## Updating RetroDECK
 - Open Discover
 - Select RetroDECK and click the update button
+
+wiki test
