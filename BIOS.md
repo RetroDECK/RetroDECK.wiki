@@ -44,8 +44,8 @@ Starting from v0.5.0b this is automatically provided.
 ## Yuzu (Switch)
 Yuzu needs some files to work, the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
   
-Yuzu keys: `~/retrodeck/bios/yuzu/keys`   
-Yuzu firmware: `~/retrodeck/bios/yuzu/registered`
+Yuzu keys: `~/retrodeck/bios/switch/keys`   
+Yuzu firmware: `~/retrodeck/bios/switch/registered`
 
 So basically a directory tree example is:
 ```
