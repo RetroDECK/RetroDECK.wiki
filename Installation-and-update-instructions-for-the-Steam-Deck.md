@@ -1,3 +1,4 @@
+## How do I install RetroDECK?
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
 - Open the Discover application (depending on what language you use Discover can be named differently).
 - Search and install RetroDECK from Discovers search bar.
@@ -7,4 +8,12 @@
 - Inside Steam go to the tab Games - press the "Add non Steam game to My library" and select RetroDECK to add it into your library.
 - After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
 - [OPTIONAL] Scrape the RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR) for the Steam Grid.
+- Done
+
+## How do I update RetroDECK?
+- Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
+- Open the Discover application (depending on what language you use Discover can be named differently).
+- Click on the updates tab.
+- If there are any updates available it will be shown here.
+- Click the "Update" button or "Update all" button.
 - Done
