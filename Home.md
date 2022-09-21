@@ -10,7 +10,7 @@ This wiki is currently under contruction.
 
 
 ## Can I contribute to the project?
->- Yes, everybody is welcome to contribute in any way possible if it personal time or funds. 
+>- Yes, everybody is welcome to contribute in any way possible if it is personal time or funds. 
 >- Do you know how to code and want to contribute? Please join the development team! 
 >- Maybe you know graphics and art and want to do new themes for Emulation Station DE? Join the discussion!
 >- Or you can just help by helping others in the support or guide people on various social media and communication platforms.
