@@ -22,3 +22,6 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - Or just help us find and test the best conflagrations for the emulators and the roms.
 - By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g) and keeping an eye on the [issues](https://github.com/XargonWan/RetroDECK/issues) tab as well as the [Roadmap](https://github.com/XargonWan/RetroDECK/milestones) tab, you can be up to speed on the latest developments on RetroDECK.
 - We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
+
+## How do I start using RetroDECK?
+Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck)
