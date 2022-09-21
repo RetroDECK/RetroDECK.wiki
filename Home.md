@@ -30,7 +30,7 @@ This wiki is currently under contruction.
 - Now you can see RetroDECK in Steam Deck's Gamemode.
 - [OPTIONAL] Scrape the Steam Grid RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR)
 
-## Updating RetroDECK
+### Updating RetroDECK
 - Open the Discover application
 - Click on the updates tab in the lower right corner of the application
 - If there are any updates avaiable it will be shown here.
