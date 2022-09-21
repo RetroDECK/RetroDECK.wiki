@@ -9,7 +9,7 @@ Use the side bar to select the desired page.
 This wiki is currently under contruction.
 
 
-### Can I contribute to the project?
+## Can I contribute to the project?
 > Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
 > You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
 > Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
