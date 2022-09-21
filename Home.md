@@ -15,7 +15,7 @@ This wiki is currently under contruction.
 >- Maybe you know graphics and art and want to do new themes for Emulation Station DE? Join the discussion!
 >- Or you can just help by helping others in the support or guide people on various social media and communication platforms.
 >- By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones) to be up to speed on the latest developments.
-> We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
+>- We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
 
 ## RetroDECK is currently in active development and not a full release!
 - RetroDECK currently only officially supports the Steam Deck hardware with SteamOS installed (you can try to run it on your Linux desktop but the experience might not be satisfying and up to our vision standards).
