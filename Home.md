@@ -8,6 +8,12 @@ Use the side bar to select the desired page.
 
 This wiki is currently under contruction.
 
+
+### Can I contribute to the project?
+> Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
+> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
+> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
+
 ## RetroDECK is currently in active development and not a full release!
 - RetroDECK only supports the Steam Deck with SteamOS as of this moment (you can try to run it on your Linux desktop but the experience may not be satifying).
 - RetroDECK is missing some features, emulators and configurations that will be added over time towards the goal of a 1.0 stable release.
@@ -29,8 +35,3 @@ This wiki is currently under contruction.
 - Click on the updates tab in the lower right corner of the application
 - If there are any updates avaiable it will be shown here.
 - Click the update button or update all button.
-
-### Can I contribute to the project?
-> Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
-> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
-> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
