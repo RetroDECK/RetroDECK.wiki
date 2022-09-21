@@ -30,12 +30,7 @@ This wiki is currently under contruction.
 - If there are any updates avaiable it will be shown here.
 - Click the update button or update all button.
 
-## Flatpak, what is it?
-
-Retrodeck IS a flatpak so, what is a flatpak?
-A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
-There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.
-This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
-
-### "Whatever happens in a flatpak, stays in a flatpak."
-[Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it presists after any SteamOS update.
+### Can I contribute to the project?
+> Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
+> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
+> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
