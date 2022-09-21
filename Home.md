@@ -25,8 +25,8 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 
 ## Installation instructions for the Steam Deck
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
-- Open the Discover application (depending on what language you use Discover can be namned diffrently).
-- Search and install RetroDECK from Discover's search bar
+- Open the Discover application (depending on what language you use Discover can be named differently).
+- Search and install RetroDECK from Discovers search bar.
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
 - Follow the first time setup instructions and choose where RetroDECK should create the roms folders (Internal or SDCard).
 - Open Steam while still in desktop mode.
@@ -34,8 +34,9 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
 - [OPTIONAL] Scrape the Steam Grid RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR)
 
-### Updating RetroDECK
-- Open the Discover application
-- Click on the updates tab in the lower right corner of the application
-- If there are any updates avaiable it will be shown here.
-- Click the update button or update all button.
+### How do I update RetroDECK?
+- Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
+- Open the Discover application (depending on what language you use Discover can be named differently).
+- Click on the updates tab in the lower right corner of the application.
+- If there are any updates available it will be shown here.
+- Click the "Update" button or "Update all" button.
