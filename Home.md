@@ -9,6 +9,11 @@ Use the side bar to select the desired page.
 This wiki is currently under contruction.
 
 
+## RetroDECK is currently in active development and not a full release!
+- RetroDECK currently only officially supports the Steam Deck hardware with SteamOS installed (you can try to run it on your Linux desktop but the experience might not be satisfying and up to our vision standards).
+- RetroDECK is missing some features, emulators and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
+- The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
+
 ## Can I contribute to the project?
 Yes! Everybody is welcome to contribute in any way possible if it is personal time or funds. 
 - Do you know how to code and want to contribute? Please join the development team! 
@@ -17,10 +22,6 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g) and keeping an eye on the [issues](https://github.com/XargonWan/RetroDECK/issues) tab as well as the [Roadmap](https://github.com/XargonWan/RetroDECK/milestones) tab, you can be up to speed on the latest developments on RetroDECK.
 - We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
 
-## RetroDECK is currently in active development and not a full release!
-- RetroDECK currently only officially supports the Steam Deck hardware with SteamOS installed (you can try to run it on your Linux desktop but the experience might not be satisfying and up to our vision standards).
-- RetroDECK is missing some features, emulators and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
-- The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
 
 ## Installation instructions for the Steam Deck
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
