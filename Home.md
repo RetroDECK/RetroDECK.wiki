@@ -8,18 +8,28 @@ Use the side bar to select the desired topic.
 
 This wiki is currently under contruction.
 
-## Installation instructions
-- Open Discover
-- Search and install RetroDECK
-- Launch it from Desktop Mode and follow the first setup (first time only)
-- Add it to Steam
+## RetroDECK is currently in active development and not a full release!
+- RetroDECK only supports the Steam Deck with SteamOS as of this moment (you can try to run it on your Linux desktop at your own risk).
+- RetroDECK is missing some features, emulators and configurations that will be added over time towards the goal of a 1.0 stable release.
+- The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
+
+## Installation instructions for the Steam Deck
+- Put the Steam Deck in desktop mode (Steam button - Power - Switch to Desktop)
+- Open the Discover application (depending on what language you use Discover can be namned diffrently).
+- Search and install RetroDECK from Discover's search bar
+- After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
+- Follow the first time setup instructions and choose where RetroDECK should create the roms folders (Internal or SDCard).
+- Open Steam while still in desktop mode.
+- In steam go to Games - "Add non Steam game to My library" and select RetroDECK
 - [OPTIONAL] Scrape the Steam Grid with [BoilR](https://github.com/PhilipK/BoilR)
 
 ## Updating RetroDECK
-- Open Discover
-- Select RetroDECK and click the update button
+- Open the Discover application
+- Click on the updates tab in the lower right corner of the application
+- If there are any updates avaiable it will be shown here.
+- Click the update button or update all button.
 
-## Story
+## The story of RetroDECK
 But let's take a step back. How RetroDECK was born?
 
 RetroDECK was born on March 4th 2022 in Kyoto, Japan, with the name of [351EDECK](https://imgur.com/a/tGC9ZGO) because I am also one of the founding members of 351ELEC, now [AmberELEC](https://amberelec.org/).<br>
