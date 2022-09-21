@@ -11,7 +11,7 @@ This wiki is currently under contruction.
 
 ## RetroDECK is currently in active development and not a full release!
 - RetroDECK currently only officially supports the Steam Deck hardware with SteamOS installed (you can try to run it on your Linux desktop but the experience might not be satisfying and up to our vision standards).
-- RetroDECK is missing some features, emulators and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
+- RetroDECK is missing some minor and major emulators, features and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
 - The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
 
 ## Can I contribute to the project?
