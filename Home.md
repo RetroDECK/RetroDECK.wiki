@@ -37,6 +37,6 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 ### How do I update RetroDECK?
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
 - Open the Discover application (depending on what language you use Discover can be named differently).
-- Click on the updates tab in the lower right corner of the application.
+- Click on the updates tab.
 - If there are any updates available it will be shown here.
 - Click the "Update" button or "Update all" button.
