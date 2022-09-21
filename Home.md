@@ -32,7 +32,7 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - Open Steam while still in desktop mode.
 - Inside Steam go to the tab Games - press the "Add non Steam game to My library" and select RetroDECK to add it into your library.
 - After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
-- [OPTIONAL] Scrape the Steam Grid RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR)
+- [OPTIONAL] Scrape the RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR) for the Steam Grid.
 - Done
 
 ### How do I update RetroDECK?
