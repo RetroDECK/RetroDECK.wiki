@@ -20,7 +20,7 @@ This wiki is currently under contruction.
 - The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
 
 ## Installation instructions for the Steam Deck
-- Put the Steam Deck in desktop mode (Steam button - Power - Switch to Desktop)
+- Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
 - Open the Discover application (depending on what language you use Discover can be namned diffrently).
 - Search and install RetroDECK from Discover's search bar
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
