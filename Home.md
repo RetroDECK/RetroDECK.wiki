@@ -19,7 +19,8 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - Do you know how to code and want to contribute? Please join the development team! 
 - Maybe you know graphics, art or UI & UX design and want to do new themes for Emulation Station DE? Join the discussion!
 - You can just help by helping others in the support or guide people on various social media and communication platforms.
-- Or just help us find and test the best conflagrations for the emulators and the roms.
+- You can also help by just help us find and test the best conflagrations for the emulators and the roms.
+- Or just help us by doing bug reports on all the issues you find (please check old issues first before submitting a new one).
 - By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g) and keeping an eye on the [issues](https://github.com/XargonWan/RetroDECK/issues) tab as well as the [Roadmap](https://github.com/XargonWan/RetroDECK/milestones) tab, you can be up to speed on the latest developments on RetroDECK.
 - We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
 
