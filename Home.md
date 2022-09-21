@@ -10,12 +10,15 @@ This wiki is currently under contruction.
 
 
 ## Can I contribute to the project?
-> Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
-> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
-> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
+> Yes, everybody is welcome to contribute in any way possible if it personal time or funds. 
+> Do you know how to code and want to contribute? Please join the development team! 
+> Maybe you know graphics and art and want to do new themes for Emulation Station DE? Join the discussion!
+> Or you can just help by helping others in the support or guide people on various social media and communication platforms.
+> By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones) to be up to speed on the latest developments.
+> We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
 
 ## RetroDECK is currently in active development and not a full release!
-- RetroDECK only officially supports the Steam Deck with SteamOS as of this moment (you can try to run it on your Linux desktop but the experience might not be satisfying).
+- RetroDECK currently only officially supports the Steam Deck hardware with SteamOS installed (you can try to run it on your Linux desktop but the experience might not be satisfying and up to our vision standards).
 - RetroDECK is missing some features, emulators and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
 - The vision and goal is one application to manage your entire roms library that is: easy to install, secure in a sandbox environment, already configured, works inside SteamOS and easy to use.
 
