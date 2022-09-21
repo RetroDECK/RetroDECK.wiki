@@ -21,7 +21,8 @@ This wiki is currently under contruction.
 - Follow the first time setup instructions and choose where RetroDECK should create the roms folders (Internal or SDCard).
 - Open Steam while still in desktop mode.
 - In steam go to Games - "Add non Steam game to My library" and select RetroDECK
-- [OPTIONAL] Scrape the Steam Grid with [BoilR](https://github.com/PhilipK/BoilR)
+- Now you can see RetroDECK in Steam Deck's Gamemode.
+- [OPTIONAL] Scrape the Steam Grid RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR)
 
 ## Updating RetroDECK
 - Open the Discover application
