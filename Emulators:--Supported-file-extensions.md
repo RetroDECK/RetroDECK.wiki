@@ -2,6 +2,7 @@
 Here is a list of each systems supported file exstensions and the path where to put the roms.
 
 For the Steam Deck the %ROMPATH% location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
+The default one is `~/retrodeck/roms`.
 
 ## 3DO
 - Roms path: %ROMPATH%/3do
