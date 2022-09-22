@@ -17,6 +17,7 @@ Use the side bar to select the desired page.
 ## Whats the long term vision and goals?
 The long term vision and goal of the project is ONE application to manage your entire retro games library that is: 
 - Already configured and should just work with your games.
+- Disaster recovery: with cloud saves and syncs.
 - Easy to use.
 - Easy to install with one CLICK installation.
 - Easy to manage roms and mods.
