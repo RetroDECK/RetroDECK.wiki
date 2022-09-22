@@ -1,7 +1,7 @@
 # Known issues
 For a more detailed list please check the reported issues on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues)
 
-# Not yet officially implemented in RetroDECK
+## Not yet officially implemented in RetroDECK
 Some of these features can be configured by the users manually but work is being done to implement across the board over time. 
 
 **Missing features:**
@@ -16,7 +16,7 @@ Some of these features can be configured by the users manually but work is being
 * Netplay
 * External controller support
 
-# Emulator issues
+## Emulator issues
 
 ### Shaders & Performance issues
 Some emulators such as: MelonDS, Citra, Yuzu and RPCS3 cannot generate sharers in certain scenarios. This leads to a shuttering performance on certain games. 
