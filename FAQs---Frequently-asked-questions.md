@@ -7,7 +7,7 @@
 ### Do I have to uninstall the previous version before installing the newest via terminal?
 > Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
-### Do you include any games or bioses?
+### Do you include any games, firmware or bioses?
 > No, it's illegal in most of the countries.
 
 ### Flatpak, what is it?
