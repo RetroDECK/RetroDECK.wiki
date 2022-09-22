@@ -17,7 +17,7 @@
 There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.
 > This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
 
-### "Whatever happens in a flatpak, stays in a flatpak."**
+### "Whatever happens in a flatpak, stays in a flatpak."
 
 > [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
