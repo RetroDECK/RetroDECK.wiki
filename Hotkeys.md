@@ -1,4 +1,4 @@
-Be sure to have the RetroDECK official controller layout for RetroDECK made by Xargon, if not some hotkeys will not function correctly.
+Be sure to have the official controller layout for RetroDECK made by Xargon selected, if not some hotkeys will not function correctly.
 
 If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page [Installation and update instructions for the Steam Deck](nstallation-and-update-instructions-for-the-Steam-Deck).
 
