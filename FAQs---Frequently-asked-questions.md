@@ -2,28 +2,24 @@
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
 
 ### So can I launch RetroDECK from Steam?
-> Yes, you're encouraged to as it relies on Steam Controller configs. However the first boot must be done in Desktop Mode.
+> Yes, RetroDECK currently only supports Steam Deck's gamemode to as it relies on Steam Controller configs.
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
-> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki#updating-instructions) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
 ### Do you include any games or bioses?
 > No, it's illegal in most of the countries.
 
-### Can I contribute to the project?
-> Yes, everybody is welcome to contribute in many ways, even if it's not a programmer.
-> You can join on the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g), and check the [issues](https://github.com/XargonWan/RetroDECK/issues) and [roadmap](https://github.com/XargonWan/RetroDECK/milestones).
-> Moreover we even have a [Patreon](https://www.patreon.com/RetroDECK) page.
-
 ### Flatpak, what is it?
 
-Retrodeck IS a flatpak so, what is a flatpak?
-A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
+> Retrodeck IS a flatpak so, what is a flatpak?
+> A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
 There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.
-This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
+> This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
 
 **"Whatever happens in a flatpak, stays in a flatpak."**
-[Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
+
+> [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
 ### Game X is not working / showing black screen
 > Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS).<br/>
