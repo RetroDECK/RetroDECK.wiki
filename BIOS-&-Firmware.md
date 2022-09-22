@@ -1,4 +1,4 @@
-Sme emulators require BIOS and Firmware files to work correctly or at all.
+Some emulators require BIOS and Firmware files to work correctly or at all.
 Generally the bios files should be put in `~/retrodeck/bios`.
 
 ## Libretro (RetroArch) emulators
