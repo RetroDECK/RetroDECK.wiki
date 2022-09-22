@@ -1,5 +1,5 @@
 ## Supported extensions
-In order to check which file extensions are supported I temporarly ask you to check [this file](https://github.com/XargonWan/RetroDECK/blob/main/es-configs/es_systems.xml), I will make a fancier version later on.
+In order to check which file extensions are supported check the page [Emulators: Supported file extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators---Supported-file-extensions)
 
 ## Special ROMs formats
 Some emulators are working only with specific rips, here is what I gather.
