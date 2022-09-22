@@ -15,7 +15,7 @@ Use the side bar to select the desired page.
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time towards the goal of a 1.0 stable release. Please check the [Emulator notes and Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Emulator-notes-and-Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information.
 
 ## Whats the long term vision and goals?
-The long term vision and goal of the project is ONE application to manage your entire retro games library that is: 
+The long term vision and goals of the project is ONE application to manage your entire retro games library that is: 
 - Already configured and should just work with your games.
 - Disaster recovery: with cloud saves and syncs.
 - Easy to use.
