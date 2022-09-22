@@ -8,7 +8,14 @@
 - Inside Steam go to the tab Games - press the "Add non Steam game to My library" and select RetroDECK to add it into your library.
 - After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
 - [OPTIONAL] Scrape the RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR) for the Steam Grid.
-- Done
+- Go back into gamemode 
+- Go to RetroDECK on the Steam Grid under Library - Non-Steam
+- Press the controller icon 
+- Go into the controller layouts and press the Community Layouts 
+- Add the official test layout for RetroDECK created by Xargon (TEST RetroDECK Offical Controller Config)
+- You can now use RetroDECK
+- Note: Some Emulators requires BIOS to run please check the [BIOS page](https://github.com/XargonWan/RetroDECK/wiki/BIOS) on this wiki
+- Enjoy!
 
 ## How do I update RetroDECK?
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
