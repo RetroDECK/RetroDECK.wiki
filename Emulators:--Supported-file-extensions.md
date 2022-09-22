@@ -1,21 +1,6 @@
 # Supported file extenstions
 Here is a list of each systems supported file exstensions and the path where to put the roms.
 
-For the Steam Deck the roms path location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.<br>
-
-# Supported file extenstions
-Here is a list of each systems supported file exstensions and the path where to put the roms.
-
-For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
-
-## Supported file extenstions
-Here is a list of each systems supported file exstensions and the path where to put the roms.
-
-For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
-
-# Supported file extenstions
-Here is a list of each systems supported file exstensions and the path where to put the roms.
-
 For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
 
 ## 3DO
