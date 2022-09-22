@@ -1,4 +1,6 @@
-Be sure to have the RetroDECK official Steam controller config otherwise some hotkeys may not function correctly.
+Be sure to have the RetroDECK official controller layout for RetroDECK made by Xargon, if not some hotkeys will not function correctly.
+If you are unsure how to install the controller layout please check Step 3 on the guide at the page[Installation and update instructions for the Steam Deck](nstallation-and-update-instructions-for-the-Steam-Deck).
+
 
 ## RetroArch
 L3+R3 = RetroArch menu<br/>
