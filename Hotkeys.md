@@ -1,6 +1,6 @@
 Be sure to have the official controller layout for RetroDECK made by Xargon selected, if not some hotkeys will not function correctly.
 
-If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page [Installation and update instructions for the Steam Deck](nstallation-and-update-instructions-for-the-Steam-Deck).
+If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page [Installation and updates: Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck).
 
 
 ## RetroArch
