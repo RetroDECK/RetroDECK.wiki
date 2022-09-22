@@ -1,3 +1,6 @@
+# Known issues
+For a more detailed list please check the reported issues on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues)
+
 # Not yet officially implemented in RetroDECK
 Some of these features can be configured by the users manually but work is being done to implement across the board over time. 
 
