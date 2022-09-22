@@ -2,10 +2,10 @@
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
 
 ### So can I launch RetroDECK from Steam?
-> Yes, RetroDECK currently only supports Steam Deck's gamemode to as it relies on Steam Controller configs.
+> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs.
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
-> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck)F and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
 ### Do you include any games, firmware or BIOS?
 > No, it's illegal in most of the countries.
