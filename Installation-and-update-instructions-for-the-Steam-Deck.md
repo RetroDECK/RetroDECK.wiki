@@ -1,9 +1,9 @@
 # How do I install RetroDECK?
 
-### Step 1: 
+### Step 1: Go to Desktop Mode
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
 
-### Step 2:
+### Step 2: Install from Discover
 - Open the Discover application (depending on what language you have set in Desktop mode your Discover application can be named differently).
 - In Discover search for RetroDECK and press the install button.
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
@@ -13,7 +13,7 @@
 - After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
 - [OPTIONAL] Scrape the RetroDECK logo with [BoilR](https://github.com/PhilipK/BoilR) for the Steam Grid.
 
-### Step 3:
+### Step 3: Configure the official controller layout
 - Go back into gamemode 
 - Go to RetroDECK on the Steam Grid under Library - Non-Steam
 - Press the controller icon 
