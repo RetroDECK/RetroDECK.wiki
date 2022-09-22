@@ -13,7 +13,7 @@ Some of these features may be available by configured by the users but work is b
 * Netplay
 * External controller support
 
-## Emulator issues
+# Emulator issues
 
 ### Shaders & Performance issues
 Some emulators such as: MelonDS, Citra, Yuzu and RPCS3 cannot generate sharers in certain scenarios. This leads to a shuttering performance on certain games. 
