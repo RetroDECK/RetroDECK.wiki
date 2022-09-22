@@ -1,4 +1,3 @@
-# Known issues
 For a more detailed list please check the reported issues on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues)
 
 ## Not yet officially implemented in RetroDECK
