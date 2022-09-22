@@ -1,7 +1,7 @@
 # Not yet officially implemented in RetroDECK
 Some of these features may be available by configured by the users but work is being done to implement across the board over time. 
 
-**Missing features: **
+** Missing features: **
 
 * Cheats 
 * Mods 
