@@ -1,14 +1,14 @@
 # Not yet officially implemented in RetroDECK
-Some of these features may be available by configured by the users but work is being done to implement across the board over time. 
+Some of these features can be configured by the users manually but work is being done to implement across the board over time. 
 
 **Missing features:**
 
 * Cheats 
-* Mods 
-* DLCs 
+* Easy mod support
+* DLC management  
 * Per game updates
-* Shaders Management (Available via RetroArch)
-* Borders
+* Shaders management (Available via RetroArch)
+* Custom borders
 * Cloud saves
 * Netplay
 * External controller support
