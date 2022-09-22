@@ -19,7 +19,7 @@ The long term vision and goal of the project is ONE application to manage your e
 - Already configured and should just work with your games.
 - Disaster recovery: with cloud saves and syncs.
 - Easy to use.
-- Easy to install with one CLICK installation.
+- Easy to install with one click installation.
 - Easy to manage roms and mods.
 - Secure in a sandbox environment.
 - A portable arcade solution that you can bring over to a friends/family/others house and just need to dock into the TV to get going.
