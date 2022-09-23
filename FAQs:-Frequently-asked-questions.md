@@ -115,7 +115,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 ### XBOX games are slow on the Steam Deck
 > Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest. 
 
-### The games are stuck on 30FPS!
+### The games are stuck at 30FPS!
 > Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
 
 ### Fast forwarding is slow
