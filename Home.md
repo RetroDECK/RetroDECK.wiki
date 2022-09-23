@@ -6,7 +6,7 @@ Welcome to the **RetroDECK wiki**!
 
 Use the side bar to select the desired page.
 
-**This wiki is currently under contruction!**
+**This wiki is currently under construction!**
 
 
 
