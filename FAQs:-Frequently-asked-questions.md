@@ -103,3 +103,19 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ### Can I add a single game to my Steam Library as I do with Emudeck or Steam Rom Manager?
 > Not with RetroDECK, that's not the scope as previosuly mentioned.
 However we are open to evaluate any contribution.
+
+### Is there a way to reset RetroDECK?
+> Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
+>
+> Resets the whole RetroDECK at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset
+> ```
+> Resets RetroArch configs at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset-ra
+> ```
+> Resets all the standalone emulators configs at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset-sa
+> ```
