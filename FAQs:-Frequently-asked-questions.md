@@ -1,14 +1,14 @@
 ### What is the scope of this project?
-> The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library.
+> The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the "Whats the long term vision and goals?" section on the Home page of this wiki.
 
-### So can I launch RetroDECK from Steam?
+### So can I launch RetroDECK from inside of Steam?
 > Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs.
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
 > Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
 
 ### Do you include any games, firmware or BIOS?
-> No, it's illegal in most of the countries.
+> No, this can never be done for legal reasons.
 
 ### Flatpak, what is it?
 
@@ -16,22 +16,19 @@
 > A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
 There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.
 > This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
-
-### "Whatever happens in a flatpak, stays in a flatpak."
-
 > [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
 ### Game X is not working / showing black screen
-> Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS).<br/>
+> Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
-Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/Managing-your-games#special-roms-formats).
+Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
 
 ### PS2 games are not working or buggy
 > It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
-> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS#pcsx2-standalone-ps2).
+> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
 
-### XBOX games are slow
+### XBOX games are slow on the Steam Deck
 > Unfortunately that's the emulator limit on Steam Deck's hardware.
 
 ### The emulation is stuck on 30FPS
