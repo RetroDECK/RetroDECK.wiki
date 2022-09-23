@@ -12,10 +12,12 @@
 
 ### Flatpak, what is it?
 
-> Retrodeck IS a flatpak so, what is a flatpak?
+> Retrodeck IS a flatpak so, what is a flatpak?<br/>
 > A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
-There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.
-> This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.
+There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.<br/>
+
+> This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.<br/>
+
 > [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
 ### Game X is not working / showing black screen
