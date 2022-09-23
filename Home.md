@@ -19,7 +19,8 @@ The long term vision and goals of the project is ONE application to manage your 
 - Already configured and should just work with your games.
 - Has disaster recovery and multi device support: with cloud saves and syncs.
 - Easy to install with one click installation.
-- Easy to use and easy to manage your collections of roms, mods and romhacks.
+- Easy to use.
+- Easy to manage your collections of roms, mods and romhacks.
 - Should be secure, safe and stable.
 - Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
 
