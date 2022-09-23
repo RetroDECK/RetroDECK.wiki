@@ -105,7 +105,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 However we are open to evaluate any contribution.
 
 ### Can I move the ROMs folder to another place? 
-> Yes and no, you can technically use and change and create symbolic links the ROMs folders to a different file path. This how ever is not recommended and quite a technical feat. In a future update we will let you move the ROMs folder more easy.
+> Yes and no, you can technically use and change and create symbolic links the ROMs folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the ROMs folder more easy.
 
 ### Is there a way to reset RetroDECK?
 > Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
