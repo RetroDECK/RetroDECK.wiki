@@ -1,14 +1,7 @@
+# General questions:
+
 ### What is the scope of this project?
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the [Whats the long term vision and goals](https://github.com/XargonWan/RetroDECK/wiki#whats-the-long-term-vision-and-goals) on the Home page.
-
-### So can I launch RetroDECK from inside of the Steam Decks gamemode?
-> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck#step-2-install-from-discover) of the installation guide.
-
-### Do I have to uninstall the previous version before installing the newest via terminal?
-> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
-
-### Do you include any games, firmware or BIOS?
-> No, this can never be done for legal reasons.
 
 ### Flatpak, what is it?
 
@@ -20,35 +13,6 @@ There is a software named flatpak-builder that is reading that manifest and down
 > 
 > [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
-### Game X/Y/Z is not working or showing black screen
-> Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
-Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
-Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
-If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
-
-### PS2 games are not working or buggy
-> It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
-> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
-
-### XBOX games are slow on the Steam Deck
-> Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest. 
-
-### The games are stuck on 30FPS!
-> Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
-
-### Fast forwarding is slow
-> Same as above: Check the Power menu Framerate Limit.
-
-### Will you implement X/Y/Z emulator?
-> Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
-
-### How can I add more themes?
-> In the future I wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
-
-### After installing RetroDECK, Discover is not opening or giving me some errors
-> This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
-However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
-
 ### What is cooker?
 > Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
 > As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
@@ -58,17 +22,46 @@ I don't support the cooker user side.
 ### Why the name cooker?
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
-### Is there any way to factory reset RetroDECK?
-> Yes, open a terminal and run `flatpak run net.retrodeck.retrodeck --help` for all the options.
 
-### What can RetroDECK emulate?
-> Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported). I have plan to add even PSVita emulation but it's still experimental.
-Some emulators may still not be available yet as I am adding them one by one (like CEMU).
+# General RetroDECK questions:
 
-### I configured RetroArch but the configuration was not saved.
-> Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
-The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
-If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
+### Will you implement X/Y/Z emulator?
+> Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+
+### How can I add more themes?
+> In the future I wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
+
+### Do you include any games, firmware or BIOS?
+> No, this can never be done for legal reasons.
+
+### So can I launch RetroDECK from inside of the Steam Decks gamemode?
+> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck#step-2-install-from-discover) of the installation guide.
+
+### Do I have to uninstall the previous version before installing the newest via terminal?
+> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+
+### After installing RetroDECK manually, Discover is not opening or giving me some errors?
+> This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
+However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
+
+### Can I move the ROMs folder to another place? 
+> Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.
+
+### Is there a way to reset RetroDECK?
+> Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
+>
+> Resets the whole RetroDECK at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset
+> ```
+> Resets RetroArch configs at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset-ra
+> ```
+> Resets all the standalone emulators configs at factory defaults:
+> ```bash
+> flatpak run net.retrodeck.retrodeck --reset-sa
+> ```
 
 ### Where is my scraped data?
 > In `~/retrodeck/downloaded_media`
@@ -104,21 +97,33 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > Not with RetroDECK, that's not the scope as previosuly mentioned.
 However we are open to evaluate any contribution.
 
-### Can I move the ROMs folder to another place? 
-> Yes and no, you can technically use and change and create symbolic links the ROMs folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the ROMs folder more easy.
 
-### Is there a way to reset RetroDECK?
-> Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
->
-> Resets the whole RetroDECK at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset
-> ```
-> Resets RetroArch configs at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset-ra
-> ```
-> Resets all the standalone emulators configs at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset-sa
-> ```
+# Emulation & Games questions:
+
+### Game X/Y/Z is not working or showing black screen
+> Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
+Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
+Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
+If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
+
+### PS2 games are not working or buggy
+> It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
+> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
+
+### XBOX games are slow on the Steam Deck
+> Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest. 
+
+### The games are stuck on 30FPS!
+> Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
+
+### Fast forwarding is slow
+> Same as above: Check the Power menu Framerate Limit.
+
+### What can RetroDECK emulate?
+> Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported). I have plan to add even PSVita emulation but it's still experimental.
+Some emulators may still not be available yet as I am adding them one by one (like CEMU).
+
+### I configured RetroArch but the configuration was not saved.
+> Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
+The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
+If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
