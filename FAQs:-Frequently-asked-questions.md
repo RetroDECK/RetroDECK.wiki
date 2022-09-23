@@ -48,6 +48,10 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 
 # RetroDECK questions:
 
+### What can RetroDECK emulate?
+> Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported). I have plan to add even PSVita emulation but it's still experimental.
+Some emulators may still not be available yet as I am adding them one by one.
+
 ### Will you implement X/Y/Z emulator?
 > Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
 
@@ -116,10 +120,6 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 ### Fast forwarding is slow
 > Same as above: Check the Power menu Framerate Limit.
-
-### What can RetroDECK emulate?
-> Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported). I have plan to add even PSVita emulation but it's still experimental.
-Some emulators may still not be available yet as I am adding them one by one (like CEMU).
 
 ### I configured RetroArch but the configuration was not saved.
 > Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
