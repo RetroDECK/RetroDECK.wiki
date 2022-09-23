@@ -46,7 +46,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ### Can I install RetroDECK if I have Emudeck already?
 > Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
-# General RetroDECK questions:
+# RetroDECK questions:
 
 ### Will you implement X/Y/Z emulator?
 > Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
