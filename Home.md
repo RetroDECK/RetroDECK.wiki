@@ -17,13 +17,13 @@ Use the side bar to select the desired page.
 ## Whats the long term vision and goals?
 The long term vision and goals of the project is ONE application to manage your entire retro games library that is: 
 - Already configured and should just work with your games.
-- Disaster recovery: with cloud saves and syncs.
+- Has disaster recovery: with cloud saves and syncs.
 - Easy to use.
 - Easy to install with one click installation.
-- Easy to manage roms and mods.
-- Secure in a sandbox environment.
-- Should be stable and safe for the end user.
-- A portable arcade solution that you can bring over to a friends/family/others house and just need to dock into the TV to get going.
+- Easy to manage roms, mods and romhacks.
+- Should be secure, safe and stable for the users to use.
+- Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
+
 
 ## Can I contribute to the project?
 Yes! Everybody is welcome to contribute in any way possible if it is personal time or funds. 
