@@ -22,6 +22,29 @@ I don't support the cooker user side.
 ### Why the name cooker?
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
+### Are you related to Emudeck?
+> No, the two projects are not releated.
+
+### So what's the difference between RetroDECK and Emudeck?
+> RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
+>
+> Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
+Emudeck it's a shell script that it's downloading all the emulators for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
+> 
+> RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
+This brings more safety and avoid that other applications will clash together.
+In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
+> 
+> Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be ereased as Valve officialy endorse the flatpak distribution.
+> 
+> In the beginning I was using a similar approach as Emudeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
+Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
+However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
+> 
+> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
+
+### Can I install RetroDECK if I have Emudeck already?
+> Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
 # General RetroDECK questions:
 
@@ -69,34 +92,9 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 ### Where can I find the logfiles?
 > In `~/retrodeck/logs/retrodeck.log`
 
-### Are you related to Emudeck?
-> No, the two projects are not releated.
-
-### So what's the difference between RetroDECK and Emudeck?
-> RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
->
-> Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
-Emudeck it's a shell script that it's downloading all the emulators for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
-> 
-> RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
-This brings more safety and avoid that other applications will clash together.
-In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
-> 
-> Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be ereased as Valve officialy endorse the flatpak distribution.
-> 
-> In the beginning I was using a similar approach as Emudeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
-Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
-However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
-> 
-> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
-
-### Can I install RetroDECK if I have Emudeck already?
-> Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
-
 ### Can I add a single game to my Steam Library as I do with Emudeck or Steam Rom Manager?
 > Not with RetroDECK, that's not the scope as previosuly mentioned.
 However we are open to evaluate any contribution.
-
 
 # Emulation & Games questions:
 
