@@ -1,8 +1,8 @@
 ### What is the scope of this project?
 > The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the [Whats the long term vision and goals](https://github.com/XargonWan/RetroDECK/wiki#whats-the-long-term-vision-and-goals) on the Home page.
 
-### So can I launch RetroDECK from inside of Steam?
-> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs.
+### So can I launch RetroDECK from inside of the Steam Decks gamemode?
+> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck#step-2-install-from-discover) of the installation guide.
 
 ### Do I have to uninstall the previous version before installing the newest via terminal?
 > Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-update-instructions-for-the-Steam-Deck) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
@@ -20,8 +20,8 @@ There is a software named flatpak-builder that is reading that manifest and down
 > 
 > [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
 
-### Game X is not working / showing black screen
-> Some emulators needs bios files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
+### Game X/Y/Z is not working or showing black screen
+> Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
 Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
@@ -40,7 +40,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 > Same as above: Check the Power menu Framerate Limit.
 
 ### Will you implement X/Y/Z emulator?
-> My goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+> Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
 
 ### How can I add more themes?
 > In the future I wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
