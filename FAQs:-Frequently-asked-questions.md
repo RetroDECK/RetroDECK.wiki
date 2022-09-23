@@ -1,5 +1,5 @@
 ### What is the scope of this project?
-> The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the "Whats the long term vision and goals?" section on the Home page of this wiki.
+> The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the [Whats the long term vision and goals](https://github.com/XargonWan/RetroDECK/wiki#whats-the-long-term-vision-and-goals) on the Home page.
 
 ### So can I launch RetroDECK from inside of Steam?
 > Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs.
