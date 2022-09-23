@@ -18,9 +18,8 @@ Use the side bar to select the desired page.
 The long term vision and goals of the project is ONE application to manage your entire retro games library that is: 
 - Already configured and should just work with your games.
 - Has disaster recovery: with cloud saves and syncs.
-- Easy to use.
 - Easy to install with one click installation.
-- Easy to manage roms, mods and romhacks.
+- Easy to use as well as manage roms, mods and romhacks.
 - Should be secure, safe and stable for the users to use.
 - Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
 
