@@ -36,13 +36,14 @@
 
 # Any other recommended software?
 
+
 ## Deckys - Plugin Loader
-Is a great piece of software that opens up the Steam Deck with custom plugins. It is how ever more advanced to install then RetroDECK check the following link for how to do it.
+Is a great piece of software that opens up the Steam Deck with custom plugins. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
 
 [Decky's Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
 
 ## NGnius's - PowerTools
-If you install the Plugin Loader above you can download the PowerTools application that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve certain games on certain emulators in the PS2+ generations.
+If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations.
 
 [NGnius's PowerTools on Github ](https://github.com/NGnius/PowerTools)
 
