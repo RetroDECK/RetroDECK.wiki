@@ -36,4 +36,4 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
 
 ## How do I start using RetroDECK?
-Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck)
+Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
