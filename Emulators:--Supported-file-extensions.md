@@ -32,7 +32,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Android - Google
+# Android - Google
 - **Roms path:**<br>  ~/retrodeck/roms/android
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
@@ -145,7 +145,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
 
-## Amiga CD32 - Commodore
+## Amiga CD32e
 - **Roms path:**<br>  ~/retrodeck/roms/amigacd32
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
