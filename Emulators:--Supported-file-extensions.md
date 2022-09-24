@@ -3,38 +3,21 @@ Here is a list of each systems supported file exstensions and the path where to 
 
 For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
 
-## 3DO
+# 3DO
 - **Roms path:**<br>  ~/retrodeck/roms/3do
 - **Supported file extensions:**<br> .iso .ISO .bin .BIN .chd .CHD .cue .CUE .7z .7Z .zip .ZIP
 
 
-## AdvanceMAME
+# AdvanceMAME
 - **Roms path:**<br>  ~/retrodeck/roms/mame-advmame
 - **Supported file extensions:**<br> .chd .cue .CUE .CHD .cmd .CMD .fba .FBA .iso .ISO .7z .7Z .zip .ZIP
 
 
-## Adventure Game Studio Game Engine
+# Adventure Game Studio Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/ags
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
-
-## Amiga - Commodore
-- **Roms path:**<br>  ~/retrodeck/roms/amiga
-- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
-
-## Amiga 600 - Commodore
-- **Roms path:**<br>  ~/retrodeck/roms/amiga600
-- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Amiga 1200 - Commodore
-- **Roms path:**<br>  ~/retrodeck/roms/amiga1200
-- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Amiga CD32 - Commodore
-- **Roms path:**<br>  ~/retrodeck/roms/amigacd32
-- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
+# Amstrad
 
 
 ## Amstrad CPC
@@ -51,6 +34,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/android
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
+# Apple
 
 ## Apple II
 - **Roms path:**<br>  ~/retrodeck/roms/apple2
@@ -62,7 +46,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .nib .NIB .do .DO .po .PO .dsk .DSK .7z .7Z .zip .ZIP
 
 
-## Arcade
+# Arcade
 - **Roms path:**<br>  ~/retrodeck/roms/arcade
 - **Supported file extensions:**<br> .cmd .CMD .7z .7Z .zip .ZIP
 
@@ -112,21 +96,56 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/atarixe
 - **Supported file extensions:**<br> .xfd .XFD .atr .ATR .atx .ATX .cdm .CDM .cas .CAS .bin .BIN .a52 .A52 .xex .XEX .7z .7Z .zip .ZIP
 
-<br>
 
-## Atomiswave
+# Atomiswave
 - **Roms path:**<br>  ~/retrodeck/roms/atomiswave
 - **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
 
+# Bandai
 
-## Bally Astrocade
+## Bandai SuFami Turbo
+- **Roms path:**<br>  ~/retrodeck/roms/sufami
+- **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .st .ST .7z .7Z .zip .ZIP
+
+
+## Bandai WonderSwan
+- **Roms path:**<br>  ~/retrodeck/roms/wonderswan
+- **Supported file extensions:**<br> .ws .WS .pc2 .PC2 .7z .7Z .zip .ZIP
+
+
+## Bandai WonderSwan Color
+- **Roms path:**<br>  ~/retrodeck/roms/wonderswancolor
+- **Supported file extensions:**<br> .ws .WS .wsc .WSC .pc2 .PC2 .7z .7Z .zip .ZIP
+
+
+# Bally Astrocade
 - **Roms path:**<br>  ~/retrodeck/roms/astrocde
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## BBC Micro
+# BBC Micro
 - **Roms path:**<br>  ~/retrodeck/roms/bbcmicro
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+# Commodore
+
+## Amiga 
+- **Roms path:**<br>  ~/retrodeck/roms/amiga
+- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
+
+## Amiga 600 
+- **Roms path:**<br>  ~/retrodeck/roms/amiga600
+- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Amiga 1200 
+- **Roms path:**<br>  ~/retrodeck/roms/amiga1200
+- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Amiga CD32 - Commodore
+- **Roms path:**<br>  ~/retrodeck/roms/amigacd32
+- **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
 
 ## Commodore 64
@@ -144,55 +163,57 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .bin .BIN .cmd .CMD .crt .CRT .d2m .D2M .d4m .D4M .d64 .D64 .d6z .D6Z .d71 .D71 .d7z .D7Z .d80 .D80 .d81 .D81 .d82 .D82 .d8z .D8Z .g41 .G41 .g4z .G4Z .g64 .G64 .g6z .G6Z .gz .GZ .lnx .LNX .m3u .M3U .nbz .NBZ .nib .NIB .p00 .P00 .prg .PRG .t64 .T64 .tap .TAP .vfl .VFL .vsf .VSF .x64 .X64 .x6z .X6Z .7z .7Z .zip .ZIP
 
 
-## Cave Story (NXEngine)
+# Cave Story (NXEngine)
 - **Roms path:**<br>  ~/retrodeck/roms/cavestory
 - **Supported file extensions:**<br> .exe .EXE .7z .7Z .zip .ZIP
 
 
-## ChaiLove Game Engine
+# ChaiLove Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/chailove
 - **Supported file extensions:**<br> .chai .CHAI .chailove .CHAILOVE .7z .7Z .zip .ZIP
 
 
-## Channel F - Fairchild
+# Channel F - Fairchild
 - **Roms path:**<br>  ~/retrodeck/roms/channelf
 - **Supported file extensions:**<br> .bin .BIN .chf .CHF .7z .7Z .zip .ZIP
 
 
-## Color Computer - Tandy
+# Color Computer - Tandy
 - **Roms path:**<br>  ~/retrodeck/roms/coco
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## ColecoVision
+# ColecoVision
 - **Roms path:**<br>  ~/retrodeck/roms/coleco
 - **Supported file extensions:**<br> .bin .BIN .cas .CAS .col .COL .cv .CV .dsk .DSK .m3u .M3U .mx1 .MX1 .mx2 .MX2 .ri .RI .rom .ROM .sc .SC .sg .SG .7z .7Z .zip .ZIP
 
 
-## Capcom Play System
+# Capcom Play System
 - **Roms path:**<br>  ~/retrodeck/roms/cps
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Daphne Arcade LaserDisc Emulator
+# Daphne Arcade LaserDisc Emulator
 - **Roms path:**<br>  ~/retrodeck/roms/daphne
 - **Supported file extensions:**<br> .daphne .singe
 
 
-## Doom
+# Doom
 - **Roms path:**<br>  ~/retrodeck/roms/doom
 - **Supported file extensions:**<br> .wad .WAD .iwad .IWAD .pwad .PWAD
 
 
-## DOS (PC)
+# DOS (PC)
 - **Roms path:**<br>  ~/retrodeck/roms/dos
 - **Supported file extensions:**<br> .bat .BAT .com .COM .conf .CONF .cue .CUE .dosz .DOSZ .exe .EXE .iso .ISO .7z .7Z
 
 
-## Dragon 32
+# Dragon 32
 - **Roms path:**<br>  ~/retrodeck/roms/dragon32
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
+
+# FinalBurn
 
 ## FinalBurn Alpha
 - **Roms path:**<br>  ~/retrodeck/roms/fba
@@ -204,45 +225,46 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .ccd .CCD .cue .CUE .7z .7Z .zip .ZIP
 
 
-## Intellivision - Mattel Electronics
+# Intellivision - Mattel Electronics
 - **Roms path:**<br>  ~/retrodeck/roms/intellivision
 - **Supported file extensions:**<br> .int .INT .bin .BIN .rom .ROM .7z .7Z .zip .ZIP
 
 
-## Java 2 Micro Edition (J2ME)
+# Java 2 Micro Edition (J2ME)
 - **Roms path:**<br>  ~/retrodeck/roms/j2me
 - **Supported file extensions:**<br> .jar .JAR .7z .7Z .zip .ZIP
 
 
-## Lutro Game Engine
+# Lutro Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/lutro
 - **Supported file extensions:**<br> .lua .LUA .lutro .LUTRO .7z .7Z .zip .ZIP
 
 
-## Multiple Arcade Machine Emulator
+# Multiple Arcade Machine Emulator (MAME)
 - **Roms path:**<br>  ~/retrodeck/roms/mame
 - **Supported file extensions:**<br> .cmd .CMD .7z .7Z .zip .ZIP
 
 
-## MAME4ALL
+# MAME4ALL
 - **Roms path:**<br>  ~/retrodeck/roms/mame-mame4all
 - **Supported file extensions:**<br> .chd .cue .CUE .CHD .cmd .CMD .fba .FBA .iso .ISO .7z .7Z .zip .ZIP
 
 
-## Multi Emulator Super System
+# Multi Emulator Super System (MESS)
 - **Roms path:**<br>  ~/retrodeck/roms/mess
 - **Supported file extensions:**<br> .chd .CHD .7z .7Z .zip .ZIP
 
 
-## Moonlight Game Streaming
+# Moonlight Game Streaming
 - **Roms path:**<br>  ~/retrodeck/roms/moonlight
 - **Supported file extensions:**<br> .moonlight .MOONLIGHT .7z .7Z .zip .ZIP
 
 
-## Thomson MO/TO Series
+# Thomson MO/TO Series
 - **Roms path:**<br>  ~/retrodeck/roms/moto
 - **Supported file extensions:**<br> .fd .FD .sap .SAP .k7 .K7 .m7 .M7 .m5 .M5 .rom .ROM .7z .7Z .zip .ZIP
 
+# MSX
 
 ## MSX
 - **Roms path:**<br>  ~/retrodeck/roms/msx
@@ -263,11 +285,24 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/msxturbor
 - **Supported file extensions:**<br> .rom .ROM .ri .RI .mx1 .MX1 .mx2 .MX2 .col .COL .dsk .DSK .cas .CAS .sg .SG .sc .SC .m3u .M3U .7z .7Z .zip .ZIP
 
+# Microsoft
 
-## Othello Multivision
+## Microsoft Xbox
+- **Roms path:**<br>  ~/retrodeck/roms/xbox
+- **Supported file extensions:**<br> .iso .ISO
+
+
+## Microsoft Xbox 360
+- **Roms path:**<br>  ~/retrodeck/roms/xbox360
+- **Supported file extensions:**<br> .iso .ISO .xex .XEX
+
+
+# Othello Multivision
 - **Roms path:**<br>  ~/retrodeck/roms/multivision
 - **Supported file extensions:**<br> .bin .BIN .gg .GG .rom .ROM .sg .SG .sms .SMS .7z .7Z .zip .ZIP
 
+
+# Nintendo
 
 ## Nintendo 3DS
 - **Roms path:**<br>  ~/retrodeck/roms/n3ds
@@ -339,9 +374,9 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
 
 
-## Nintendo SNES (Super Nintendo - NA)
-- **Roms path:**<br>  ~/retrodeck/roms/snesna
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+## Nintendo Switch
+- **Roms path:**<br>  ~/retrodeck/roms/switch
+- **Supported file extensions:**<br> .nca .NCA .nro .NRO .nso .NSO .nsp .NSP .xci .XCI .7z .7Z .zip .ZIP
 
 
 ## Nintendo Satellaview
@@ -368,6 +403,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/wiiu
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
+# SNK
 
 ## SNK Neo Geo
 - **Roms path:**<br>  ~/retrodeck/roms/neogeo
@@ -394,26 +430,26 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .ngp .NGP .ngc .NGC .ngpc .NGPC .npc .NPC .7z .7Z .zip .ZIP
 
 
-
-## Magnavox Odyssey2
+# Magnavox Odyssey2
 - **Roms path:**<br>  ~/retrodeck/roms/odyssey2
 - **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
 
 
-## OpenBOR Game Engine
+# OpenBOR Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/openbor
 - **Supported file extensions:**<br> .AppImage
 
 
-## Tangerine Computer Systems Oric
+# Tangerine Computer Systems Oric
 - **Roms path:**<br>  ~/retrodeck/roms/oric
 - **Supported file extensions:**<br> .dsk .DSK .ort .ORT .tap .TAP .wav .WAV
 
 
-## Palm OS
+# Palm OS
 - **Roms path:**<br>  ~/retrodeck/roms/palm
 - **Supported file extensions:**<br> .prc .PRC .pqa .PQA .img .IMG .7z .7Z .zip .ZIP
 
+# NEC
 
 ## NEC PC-8800 Series
 - **Roms path:**<br>  ~/retrodeck/roms/pc88
@@ -435,19 +471,37 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .ccd .CCD .chd .CHD .cue .CUE .img .IMG .iso .ISO .m3u .M3U .pce .PCE .sgx .SGX .toc .TOC .7z .7Z .zip .ZIP
 
 
+## NEC SuperGrafx
+- **Roms path:**<br>  ~/retrodeck/roms/supergrafx
+- **Supported file extensions:**<br> .pce .PCE .sgx .SGX .cue .CUE .ccd .CCD .chd .CHD .7z .7Z .zip .ZIP
+
+
+## NEC TurboGrafx-16
+- **Roms path:**<br>  ~/retrodeck/roms/tg16
+- **Supported file extensions:**<br> .ccd .CCD .chd .CHD .cue .CUE .img .IMG .iso .ISO .m3u .M3U .pce .PCE .sgx .SGX .toc .TOC .7z .7Z .zip .ZIP
+
+
+## NEC TurboGrafx-CD
+- **Roms path:**<br>  ~/retrodeck/roms/tg-cd
+- **Supported file extensions:**<br> .ccd .CCD .chd .CHD .cue .CUE .img .IMG .iso .ISO .m3u .M3U .pce .PCE .sgx .SGX .toc .TOC .7z .7Z .zip .ZIP
+
+
 ## NEC PC-FX
 - **Roms path:**<br>  ~/retrodeck/roms/pcfx
 - **Supported file extensions:**<br> .cue CUE .ccd .CCD .toc .TOC .chd .CHD .7z .7Z .zip .ZIP
 
 
-## PICO-8
+# PICO-8
 - **Roms path:**<br>  ~/retrodeck/roms/pico8
 - **Supported file extensions:**<br> .p8 .P8 .png .PNG
 
 
-## Ports
+# Ports
 - **Roms path:**<br>  ~/retrodeck/roms/ports
 - **Supported file extensions:**<br> .sh
+
+
+# Sony
 
 
 ## Sony PlayStation
@@ -480,15 +534,16 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## SAM Coupé
+# SAM Coupé
 - **Roms path:**<br>  ~/retrodeck/roms/samcoupe
 - **Supported file extensions:**<br> .dsk .DSK .mgt .MGT .sbt .SBT .sad .SAD .7z .7Z .zip .ZIP
 
 
-
-## ScummVM Game Engine
+# ScummVM Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/scummvm
 - **Supported file extensions:**<br> .scummvm .SCUMMVM .svm .SVM
+
+# Sega
 
 ## Sega Game Gear
 - **Roms path:**<br>  ~/retrodeck/roms/gamegear
@@ -557,7 +612,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .bin .BIN .ccd .CCD .chd .CHD .cue .CUE .iso .ISO .mds .MDS .toc .TOC .m3u .M3U .7z .7Z .zip .ZIP
 
 
-
 ## Sega Mega Drive 32X
 - **Roms path:**<br>  ~/retrodeck/roms/sega32x
 - **Supported file extensions:**<br> .bin .BIN .gen .GEN .smd .SMD .md .MD .32x .32X .cue .CUE .iso .ISO .sms .SMS .68k .68K .7z .7Z .zip .ZIP
@@ -583,124 +637,93 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
 
 
-## Solarus Game Engine
+# Sharp
+
+## Sharp X1 
+- **Roms path:**<br>  ~/retrodeck/roms/x1
+- **Supported file extensions:**<br> .dx1 .DX1 .2d .2D .2hd .2HD .tfd .TFD .d88 .D88 .88d .88D .hdm .HDM .xdf .XDF .dup .DUP .tap .TAP .cmd .CMD .7z .7Z .zip .ZIP
+
+
+## Sharp X68000
+- **Roms path:**<br>  ~/retrodeck/roms/x68000
+- **Supported file extensions:**<br> .dim .DIM .img .IMG .d88 .D88 .88d .88D .hdm .HDM .dup .DUP .2hd .2HD .xdf .XDF .hdf .HDF .cmd .CMD .m3u .M3U .7z .7Z .zip .ZIP
+
+
+# Sinclair
+
+##  Sinclair ZX81 
+- **Roms path:**<br>  ~/retrodeck/roms/zx81
+- **Supported file extensions:**<br> .tzx .TZX .p .P .7z .7Z .zip .ZIP
+
+
+## Sinclair ZX Spectrum 
+- **Roms path:**<br>  ~/retrodeck/roms/zxspectrum
+- **Supported file extensions:**<br> .tzx .TZX .tap .TAP .z80 .Z80 .rzx .RZX .scl .SCL .trd .TRD .sh .SH .sna .SNA .szx .SZX .udi .UDI .mgt .MGT .img .IMG .dsk .DSK .gz .GZ .7z .7Z .zip .ZIP
+
+
+# Solarus Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/solarus
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Spectravideo
+# Spectravideo
 - **Roms path:**<br>  ~/retrodeck/roms/spectravideo
 - **Supported file extensions:**<br> .rom .ROM .ri .RI .mx1 .MX1 .mx2 .MX2 .col .COL .dsk .DSK .cas .CAS .sg .SG .sc .SC .m3u .M3U .7z .7Z .zip .ZIP
 
 
-## Stratagus Game Engine
+# Stratagus Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/stratagus
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Bandai SuFami Turbo
-- **Roms path:**<br>  ~/retrodeck/roms/sufami
-- **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .st .ST .7z .7Z .zip .ZIP
-
-
-## NEC SuperGrafx
-- **Roms path:**<br>  ~/retrodeck/roms/supergrafx
-- **Supported file extensions:**<br> .pce .PCE .sgx .SGX .cue .CUE .ccd .CCD .chd .CHD .7z .7Z .zip .ZIP
-
-
-## Nintendo Switch
-- **Roms path:**<br>  ~/retrodeck/roms/switch
-- **Supported file extensions:**<br> .nca .NCA .nro .NRO .nso .NSO .nsp .NSP .xci .XCI .7z .7Z .zip .ZIP
-
-
-## Symbian
+# Symbian
 - **Roms path:**<br>  ~/retrodeck/roms/symbian
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Tano Dragon
+# Tano Dragon
 - **Roms path:**<br>  ~/retrodeck/roms/tanodragon
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## NEC TurboGrafx-16
-- **Roms path:**<br>  ~/retrodeck/roms/tg16
-- **Supported file extensions:**<br> .ccd .CCD .chd .CHD .cue .CUE .img .IMG .iso .ISO .m3u .M3U .pce .PCE .sgx .SGX .toc .TOC .7z .7Z .zip .ZIP
-
-
-## NEC TurboGrafx-CD
-- **Roms path:**<br>  ~/retrodeck/roms/tg-cd
-- **Supported file extensions:**<br> .ccd .CCD .chd .CHD .cue .CUE .img .IMG .iso .ISO .m3u .M3U .pce .PCE .sgx .SGX .toc .TOC .7z .7Z .zip .ZIP
-
-
-## Texas Instruments TI-99
+# Texas Instruments TI-99
 - **Roms path:**<br>  ~/retrodeck/roms/ti99
 - **Supported file extensions:**<br> .rpk .RPK .7z .7Z .zip .ZIP
 
 
-## TIC-80 Game Engine
+# TIC-80 Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/tic80
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Thomson TO8
+# Thomson TO8
 - **Roms path:**<br>  ~/retrodeck/roms/to8
 - **Supported file extensions:**<br> .fd .FD .sap .SAP .k7 .K7 .m7 .M7 .m5 .M5 .rom .ROM .7z .7Z .zip .ZIP
 
 
-## Tandy TRS-80
+# Tandy TRS-80
 - **Roms path:**<br>  ~/retrodeck/roms/trs-80
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Uzebox
+# Uzebox
 - **Roms path:**<br>  ~/retrodeck/roms/uzebox
 - **Supported file extensions:**<br> .uze .UZE .7z .7Z .zip .ZIP
 
 
-## Vectrex
+# Vectrex
 - **Roms path:**<br>  ~/retrodeck/roms/vectrex
 - **Supported file extensions:**<br> .bin .BIN .vec .VEC .gam .GAM .vc .VC .7z .7Z .zip .ZIP
 
+# Philips
 
 ## Philips CD-i
 - **Roms path:**<br>  ~/retrodeck/roms/cdimono1
 - **Supported file extensions:**<br> .chd .CHD .cue .CUE .iso .ISO
 
-- Sony
 ## Philips Videopac G7000
 - **Roms path:**<br>  ~/retrodeck/roms/videopac
 - **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
-
-
-## WonderSwan - Bandai
-- **Roms path:**<br>  ~/retrodeck/roms/wonderswan
-- **Supported file extensions:**<br> .ws .WS .pc2 .PC2 .7z .7Z .zip .ZIP
-
-
-## WonderSwan Color - Bandai
-- **Roms path:**<br>  ~/retrodeck/roms/wonderswancolor
-- **Supported file extensions:**<br> .ws .WS .wsc .WSC .pc2 .PC2 .7z .7Z .zip .ZIP
-
-
-## X1 - Sharp
-- **Roms path:**<br>  ~/retrodeck/roms/x1
-- **Supported file extensions:**<br> .dx1 .DX1 .2d .2D .2hd .2HD .tfd .TFD .d88 .D88 .88d .88D .hdm .HDM .xdf .XDF .dup .DUP .tap .TAP .cmd .CMD .7z .7Z .zip .ZIP
-
-
-## X68000 - Sharp
-- **Roms path:**<br>  ~/retrodeck/roms/x68000
-- **Supported file extensions:**<br> .dim .DIM .img .IMG .d88 .D88 .88d .88D .hdm .HDM .dup .DUP .2hd .2HD .xdf .XDF .hdf .HDF .cmd .CMD .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Xbox - Microsoft
-- **Roms path:**<br>  ~/retrodeck/roms/xbox
-- **Supported file extensions:**<br> .iso .ISO
-
-
-## Xbox 360 - Microsoft
-- **Roms path:**<br>  ~/retrodeck/roms/xbox360
-- **Supported file extensions:**<br> .iso .ISO .xex .XEX
 
 
 ##  Z-machine - Infocom
@@ -708,11 +731,3 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-##  ZX81 - Sinclair
-- **Roms path:**<br>  ~/retrodeck/roms/zx81
-- **Supported file extensions:**<br> .tzx .TZX .p .P .7z .7Z .zip .ZIP
-
-
-## ZX Spectrum - Sinclair
-- **Roms path:**<br>  ~/retrodeck/roms/zxspectrum
-- **Supported file extensions:**<br> .tzx .TZX .tap .TAP .z80 .Z80 .rzx .RZX .scl .SCL .trd .TRD .sh .SH .sna .SNA .szx .SZX .udi .UDI .mgt .MGT .img .IMG .dsk .DSK .gz .GZ .7z .7Z .zip .ZIP
