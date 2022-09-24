@@ -66,6 +66,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/arcade
 - **Supported file extensions:**<br> .cmd .CMD .7z .7Z .zip .ZIP
 
+# Atari
 
 ## Atari 2600
 - **Roms path:**<br>  ~/retrodeck/roms/atari2600
@@ -111,6 +112,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/atarixe
 - **Supported file extensions:**<br> .xfd .XFD .atr .ATR .atx .ATX .cdm .CDM .cas .CAS .bin .BIN .a52 .A52 .xex .XEX .7z .7Z .zip .ZIP
 
+<br>
 
 ## Atomiswave
 - **Roms path:**<br>  ~/retrodeck/roms/atomiswave
