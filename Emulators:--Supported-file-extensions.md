@@ -286,7 +286,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/msxturbor
 - **Supported file extensions:**<br> .rom .ROM .ri .RI .mx1 .MX1 .mx2 .MX2 .col .COL .dsk .DSK .cas .CAS .sg .SG .sc .SC .m3u .M3U .7z .7Z .zip .ZIP
 
-# Microsoft
+# Microsoft Xbox
 
 ## Microsoft Xbox
 - **Roms path:**<br>  ~/retrodeck/roms/xbox
@@ -526,7 +526,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .sh
 
 
-# Sony
+# Sony Playstation
 
 
 ## Sony PlayStation (PSX)
