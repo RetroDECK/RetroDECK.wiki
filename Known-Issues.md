@@ -14,6 +14,7 @@ Some of these features can be configured by the users manually but work is being
 * Cloud saves
 * Netplay
 * External controller support
+* External display resolution support
 
 ## Emulator issues
 
