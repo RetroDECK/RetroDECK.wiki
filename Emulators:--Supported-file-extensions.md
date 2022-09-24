@@ -416,6 +416,39 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .ngp .NGP .ngc .NGC .ngpc .NGPC .npc .NPC .7z .7Z .zip .ZIP
 
 
+
+
+## Nintendo SFC (Super Famicom)
+- **Roms path:**<br>  ~/retrodeck/roms/sfc
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
+
+## Nintendo Virtual Boy
+- **Roms path:**<br>  ~/retrodeck/roms/virtualboy
+- **Supported file extensions:**<br> .vb .VB .vboy .VBOY .bin .BIN .7z .7Z .zip .ZIP
+
+
+## Nintendo Wii
+- **Roms path:**<br>  ~/retrodeck/roms/wii
+- **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Nintendo Wii U
+- **Roms path:**<br>  ~/retrodeck/roms/wiiu
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+## Nintendo SNES (Super Nintendo)
+- **Roms path:**<br>  ~/retrodeck/roms/snes
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
+## Nintendo SNES (Super Nintendo)
+- **Roms path:**<br>  ~/retrodeck/roms/snesna
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
+
 ## Magnavox Odyssey2
 - **Roms path:**<br>  ~/retrodeck/roms/odyssey2
 - **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
@@ -471,32 +504,32 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .sh
 
 
-## PlayStation - Sony
+## Sony PlayStation
 - **Roms path:**<br>  ~/retrodeck/roms/psx
 - **Supported file extensions:**<br> .bin .BIN .cbn .CBN .ccd .CCD .chd .CHD .cue .CUE .ecm .ECM .exe .EXE .img .IMG .iso .ISO .m3u .M3U .mdf .MDF .mds .MDS .pbp .PBP .psexe .PSEXE .psf .PSF .toc .TOC .z .Z .znx .ZNX .7z .7Z .zip .ZIP
 
 
-## PlayStation 2 - Sony
+## Sony PlayStation 2 
 - **Roms path:**<br>  ~/retrodeck/roms/ps2
 - **Supported file extensions:**<br> .bin .BIN .chd .CHD .ciso .CISO .cso .CSO .dump .DUMP .elf .ELF .gz .GZ .m3u .M3U .mdf .MDF .img .IMG .iso .ISO .isz .ISZ .ngr .NRG
 
 
-## PlayStation 3 - Sony
+## Sony PlayStation 3 
 - **Roms path:**<br>  ~/retrodeck/roms/ps3
 - **Supported file extensions:**<br> .ps3 .PS3 .ps3dir .PS3DIR
 
 
-## PlayStation 4 - Sony
+## Sony PlayStation 4
 - **Roms path:**<br>  ~/retrodeck/roms/ps4
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## PlayStation Portable - Sony
+## Sony PlayStation Portable
 - **Roms path:**<br>  ~/retrodeck/roms/psp
 - **Supported file extensions:**<br> .elf .ELF .iso .ISO .cso .CSO .prx .PRX .pbp .PBP .7z .7Z .zip .ZIP
 
 
-## PlayStation Vita - Sony
+## Sony PlayStation Vita
 - **Roms path:**<br>  ~/retrodeck/roms/psvita
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
@@ -546,36 +579,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## Sega CD
 - **Roms path:**<br>  ~/retrodeck/roms/segacd
 - **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Nintendo SFC (Super Famicom)
-- **Roms path:**<br>  ~/retrodeck/roms/sfc
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
-
-
-
-## Nintendo Virtual Boy
-- **Roms path:**<br>  ~/retrodeck/roms/virtualboy
-- **Supported file extensions:**<br> .vb .VB .vboy .VBOY .bin .BIN .7z .7Z .zip .ZIP
-
-
-## Nintendo Wii
-- **Roms path:**<br>  ~/retrodeck/roms/wii
-- **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Nintendo Wii U
-- **Roms path:**<br>  ~/retrodeck/roms/wiiu
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-## Nintendo SNES (Super Nintendo)
-- **Roms path:**<br>  ~/retrodeck/roms/snes
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
-
-
-## Nintendo SNES (Super Nintendo)
-- **Roms path:**<br>  ~/retrodeck/roms/snesna
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
 
 
 ## Solarus Game Engine
@@ -662,7 +665,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/cdimono1
 - **Supported file extensions:**<br> .chd .CHD .cue .CUE .iso .ISO
 
-
+- Sony
 ## Philips Videopac G7000
 - **Roms path:**<br>  ~/retrodeck/roms/videopac
 - **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
