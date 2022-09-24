@@ -3,6 +3,8 @@ Here is a list of each systems supported file exstensions and the path where to 
 
 For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
 
+-This page is still under construction-
+
 # 3DO
 - **Roms path:**<br>  ~/retrodeck/roms/3do
 - **Supported file extensions:**<br> .iso .ISO .bin .BIN .chd .CHD .cue .CUE .7z .7Z .zip .ZIP
