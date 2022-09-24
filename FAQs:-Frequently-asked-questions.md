@@ -47,10 +47,10 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
 ## Are you related anyway to Batocera?
-No, but RetroDECK has had dialog before the project started with some from Batocera and there are people who are in the RetroDECK community that works on Batocera.
+No, but RetroDECK had dialog before the project started with some of the Batocera crew, there are people who are in the RetroDECK community that also works on the Batocera project.
 
 ## Batocera or EmuDeck or RetroDeck i don't get it?
-- Batocera is an retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. For the Steam Deck you loose access to the SteamOS features and your emulation gaming is separate from your Steam OS Gamemode gaming. Batocera has many years of development time, is a great OS with a lot of features.
+- Batocera is an retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you loose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great OS with a lot of features.
 - Emudeck it's a shell script that it's downloading all the emulators for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 - RetroDECK merges all emulators and configurations into ONE application you can download from flathub. You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
 
