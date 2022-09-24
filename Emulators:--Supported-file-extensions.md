@@ -320,12 +320,12 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
 
 
-## Nintendo Entertainment System
+## Nintendo Entertainment System (NES)
 - **Roms path:**<br>  ~/retrodeck/roms/nes
 - **Supported file extensions:**<br> .nes .NES .unf .UNF .unif .UNIF .7z .7Z .zip .ZIP
 
 
-## Nintendo Family Computer
+## Nintendo Family Computer (Famicom)
 - **Roms path:**<br>  ~/retrodeck/roms/famicom
 - **Supported file extensions:**<br> .nes .NES .unf .UNF .unif .UNIF .7z .7Z .zip .ZIP
 
@@ -528,7 +528,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 # Sony
 
 
-## Sony PlayStation
+## Sony PlayStation (PSX)
 - **Roms path:**<br>  ~/retrodeck/roms/psx
 - **Supported file extensions:**<br> .bin .BIN .cbn .CBN .ccd .CCD .chd .CHD .cue .CUE .ecm .ECM .exe .EXE .img .IMG .iso .ISO .m3u .M3U .mdf .MDF .mds .MDS .pbp .PBP .psexe .PSEXE .psf .PSF .toc .TOC .z .Z .znx .ZNX .7z .7Z .zip .ZIP
 
@@ -548,7 +548,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Sony PlayStation Portable
+## Sony PlayStation Portable (PSP)
 - **Roms path:**<br>  ~/retrodeck/roms/psp
 - **Supported file extensions:**<br> .elf .ELF .iso .ISO .cso .CSO .prx .PRX .pbp .PBP .7z .7Z .zip .ZIP
 
@@ -591,11 +591,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 
 ## Sega Mega-CD
 - **Roms path:**<br>  ~/retrodeck/roms/megacd
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Mega-CD
-- **Roms path:**<br>  ~/retrodeck/roms/megacdjp
 - **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
 
 
