@@ -46,6 +46,14 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ### Can I install RetroDECK if I have Emudeck already?
 > Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
+## Will you support general Linux desktop and not only the Steam Deck?
+Maybe in the future, you can try to run the software right now if you download it from flathub. But the experience might not be that great. 
+
+
+## Will you support other SteamOS based hand held devices in the future like those from GDP?
+Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but currently there are no plans.
+
+
 # RetroDECK questions:
 
 ## What can RetroDECK emulate?
