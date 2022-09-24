@@ -32,3 +32,22 @@
 - Click the "Update" button or "Update all" button.
 - Done
 - [NOTE] In the future Valve might implement a way to update Flatpaks inside of gamemode.
+
+
+# Any other recommended software that would make my RetroDECK experience even better on the Steam Deck?
+
+## Deckys - Plugin Loader
+Is a great piece of software that opens up the Steam Deck with custom plugins. It is how ever more advanced to install then RetroDECK check the following link for how to do it.
+
+[Decky's Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
+
+## NGnius's - PowerTools
+If you install the Plugin Loader above you can download the PowerTools application that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve certain games on certain emulators in the PS2+ generations.
+
+[NGnius's PowerTools on Github ](https://github.com/NGnius/PowerTools)
+
+## Flips
+Flips is a software that let you patch romhacks IPS & BPS files onto the rom files.
+It's already in discover. 
+
+https://flathub.org/apps/details/com.github.Alcaro.Flips
