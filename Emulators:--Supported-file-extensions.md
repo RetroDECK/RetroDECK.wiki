@@ -103,7 +103,9 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/atomiswave
 - **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
 
+
 # Bandai
+
 
 ## Bandai SuFami Turbo
 - **Roms path:**<br>  ~/retrodeck/roms/sufami
@@ -129,23 +131,25 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/bbcmicro
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
+
 # Commodore
 
-## Amiga 
+
+## Commodore Amiga 
 - **Roms path:**<br>  ~/retrodeck/roms/amiga
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
-## Amiga 600 
+## Commodore Amiga 600 
 - **Roms path:**<br>  ~/retrodeck/roms/amiga600
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
 
-## Amiga 1200 
+## Commodore Amiga 1200 
 - **Roms path:**<br>  ~/retrodeck/roms/amiga1200
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
 
-## Amiga CD32e
+## Commodore Amiga CD32
 - **Roms path:**<br>  ~/retrodeck/roms/amigacd32
 - **Supported file extensions:**<br> .adf .ADF .adz .ADZ .dms .DMS .fdi .FDI .ipf .IPF .hdf .HDF .hdz .HDZ .lha .LHA .cue .CUE .ccd .CCD .nrg .NRG .mds .MDS .iso .ISO .uae .UAE .m3u .M3U .7z .7Z .zip .ZIP
 
