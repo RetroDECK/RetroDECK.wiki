@@ -143,5 +143,5 @@ The configuration must be saved willingly by going to: `Main Menu` ->  `Configur
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
 
 ## Can I manually add game images/videos/media that I can not scrape?
-Yes, check the file structure over at Emulationstation DE's gitlab.<br>
-[Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+> Yes, check the file structure over at Emulationstation DE's gitlab.<br>
+> [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
