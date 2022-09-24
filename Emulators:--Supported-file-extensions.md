@@ -32,7 +32,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-# Android - Google
+# Android (Google)
 - **Roms path:**<br>  ~/retrodeck/roms/android
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
