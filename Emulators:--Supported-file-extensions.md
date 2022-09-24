@@ -305,10 +305,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 
 # Nintendo
 
-## Nintendo 3DS
-- **Roms path:**<br>  ~/retrodeck/roms/n3ds
-- **Supported file extensions:**<br> .3ds .3DS .3dsx .3DSX .app .APP .axf .AXF .cci .CCI .cxi .CXI .elf .ELF .7z .7Z .zip .ZIP
-
 
 ## Nintendo 64
 - **Roms path:**<br>  ~/retrodeck/roms/n64
@@ -318,6 +314,16 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## Nintendo 64DD
 - **Roms path:**<br>  ~/retrodeck/roms/64dd
 - **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
+
+
+## Nintendo 3DS
+- **Roms path:**<br>  ~/retrodeck/roms/n3ds
+- **Supported file extensions:**<br> .3ds .3DS .3dsx .3DSX .app .APP .axf .AXF .cci .CCI .cxi .CXI .elf .ELF .7z .7Z .zip .ZIP
+
+
+## Nintendo DS
+- **Roms path:**<br>  ~/retrodeck/roms/nds
+- **Supported file extensions:**<br> .bin .BIN .nds .NDS .7z .7Z .zip .ZIP
 
 
 ## Nintendo Entertainment System (NES)
@@ -383,11 +389,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## Nintendo Satellaview
 - **Roms path:**<br>  ~/retrodeck/roms/satellaview
 - **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .swc .SWC .st .ST .7z .7Z .zip .ZIP
-
-
-## Nintendo DS
-- **Roms path:**<br>  ~/retrodeck/roms/nds
-- **Supported file extensions:**<br> .bin .BIN .nds .NDS .7z .7Z .zip .ZIP
 
 
 ## Nintendo Pokémon Mini
