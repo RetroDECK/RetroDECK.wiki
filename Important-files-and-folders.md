@@ -1,6 +1,6 @@
 # What are the important files and folders in RetroDECK?
 
-RetroDECK is a Flatpak a sandboxed bundle, so one part of the files are none writable while others are.
+RetroDECK is a Flatpak a sandboxed bundle of different applications and configurations. One part of the files are none writable while others are.
 
 ### `~/retrodeck`
 It's the home folder of RetroDECK itself, it contains:
