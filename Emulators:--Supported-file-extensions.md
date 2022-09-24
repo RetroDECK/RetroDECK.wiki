@@ -321,9 +321,28 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/naomigd
 - **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
 
+## Nintendo 3DS
+- **Roms path:**<br>  ~/retrodeck/roms/n3ds
+- **Supported file extensions:**<br> .3ds .3DS .3dsx .3DSX .app .APP .axf .AXF .cci .CCI .cxi .CXI .elf .ELF .7z .7Z .zip .ZIP
+
+
+## Nintendo 64
+- **Roms path:**<br>  ~/retrodeck/roms/n64
+- **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
+
+
+## Nintendo 64DD
+- **Roms path:**<br>  ~/retrodeck/roms/64dd
+- **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
+
 
 ## Nintendo Entertainment System
 - **Roms path:**<br>  ~/retrodeck/roms/nes
+- **Supported file extensions:**<br> .nes .NES .unf .UNF .unif .UNIF .7z .7Z .zip .ZIP
+
+
+## Nintendo Family Computer
+- **Roms path:**<br>  ~/retrodeck/roms/famicom
 - **Supported file extensions:**<br> .nes .NES .unf .UNF .unif .UNIF .7z .7Z .zip .ZIP
 
 
@@ -356,24 +375,9 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
 
 
-## Nintendo 3DS
-- **Roms path:**<br>  ~/retrodeck/roms/n3ds
-- **Supported file extensions:**<br> .3ds .3DS .3dsx .3DSX .app .APP .axf .AXF .cci .CCI .cxi .CXI .elf .ELF .7z .7Z .zip .ZIP
-
-
-## Nintendo 64
-- **Roms path:**<br>  ~/retrodeck/roms/n64
-- **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
-
-
-## Nintendo 64DD
-- **Roms path:**<br>  ~/retrodeck/roms/64dd
-- **Supported file extensions:**<br> .n64 .N64 .v64 .V64 .z64 .Z64 .bin .BIN .u1 .U1 .7z .7Z .zip .ZIP
-
-
-## Nintendo Family Computer
-- **Roms path:**<br>  ~/retrodeck/roms/famicom
-- **Supported file extensions:**<br> .nes .NES .unf .UNF .unif .UNIF .7z .7Z .zip .ZIP
+## Nintendo Satellaview
+- **Roms path:**<br>  ~/retrodeck/roms/satellaview
+- **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .swc .SWC .st .ST .7z .7Z .zip .ZIP
 
 
 ## Nintendo DS
@@ -466,32 +470,32 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .sh
 
 
-## Sony PlayStation
+## PlayStation - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/psx
 - **Supported file extensions:**<br> .bin .BIN .cbn .CBN .ccd .CCD .chd .CHD .cue .CUE .ecm .ECM .exe .EXE .img .IMG .iso .ISO .m3u .M3U .mdf .MDF .mds .MDS .pbp .PBP .psexe .PSEXE .psf .PSF .toc .TOC .z .Z .znx .ZNX .7z .7Z .zip .ZIP
 
 
-## Sony PlayStation 2
+## PlayStation 2 - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/ps2
 - **Supported file extensions:**<br> .bin .BIN .chd .CHD .ciso .CISO .cso .CSO .dump .DUMP .elf .ELF .gz .GZ .m3u .M3U .mdf .MDF .img .IMG .iso .ISO .isz .ISZ .ngr .NRG
 
 
-## Sony PlayStation 3
+## PlayStation 3 - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/ps3
 - **Supported file extensions:**<br> .ps3 .PS3 .ps3dir .PS3DIR
 
 
-## Sony PlayStation 4
+## PlayStation 4 - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/ps4
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
-## Sony PlayStation Portable
+## PlayStation Portable - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/psp
 - **Supported file extensions:**<br> .elf .ELF .iso .ISO .cso .CSO .prx .PRX .pbp .PBP .7z .7Z .zip .ZIP
 
 
-## Sony PlayStation Vita
+## PlayStation Vita - Sony
 - **Roms path:**<br>  ~/retrodeck/roms/psvita
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
@@ -500,10 +504,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/samcoupe
 - **Supported file extensions:**<br> .dsk .DSK .mgt .MGT .sbt .SBT .sad .SAD .7z .7Z .zip .ZIP
 
-
-## Nintendo Satellaview
-- **Roms path:**<br>  ~/retrodeck/roms/satellaview
-- **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .swc .SWC .st .ST .7z .7Z .zip .ZIP
 
 
 ## ScummVM Game Engine
