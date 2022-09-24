@@ -175,16 +175,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .chai .CHAI .chailove .CHAILOVE .7z .7Z .zip .ZIP
 
 
-# Channel F - Fairchild
-- **Roms path:**<br>  ~/retrodeck/roms/channelf
-- **Supported file extensions:**<br> .bin .BIN .chf .CHF .7z .7Z .zip .ZIP
-
-
-# Color Computer - Tandy
-- **Roms path:**<br>  ~/retrodeck/roms/coco
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-
 # ColecoVision
 - **Roms path:**<br>  ~/retrodeck/roms/coleco
 - **Supported file extensions:**<br> .bin .BIN .cas .CAS .col .COL .cv .CV .dsk .DSK .m3u .M3U .mx1 .MX1 .mx2 .MX2 .ri .RI .rom .ROM .sc .SC .sg .SG .7z .7Z .zip .ZIP
@@ -215,6 +205,11 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
+#  Fairchild Channel F 
+- **Roms path:**<br>  ~/retrodeck/roms/channelf
+- **Supported file extensions:**<br> .bin .BIN .chf .CHF .7z .7Z .zip .ZIP
+
+
 # FinalBurn
 
 ## FinalBurn Alpha
@@ -230,6 +225,11 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 # Intellivision - Mattel Electronics
 - **Roms path:**<br>  ~/retrodeck/roms/intellivision
 - **Supported file extensions:**<br> .int .INT .bin .BIN .rom .ROM .7z .7Z .zip .ZIP
+
+
+## Infocom Z-machine 
+- **Roms path:**<br>  ~/retrodeck/roms/zmachine
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
 # Java 2 Micro Edition (J2ME)
@@ -261,10 +261,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/moonlight
 - **Supported file extensions:**<br> .moonlight .MOONLIGHT .7z .7Z .zip .ZIP
 
-
-# Thomson MO/TO Series
-- **Roms path:**<br>  ~/retrodeck/roms/moto
-- **Supported file extensions:**<br> .fd .FD .sap .SAP .k7 .K7 .m7 .M7 .m5 .M5 .rom .ROM .7z .7Z .zip .ZIP
 
 # MSX
 
@@ -441,6 +437,18 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/openbor
 - **Supported file extensions:**<br> .AppImage
 
+# Tandy
+
+##  Tandy Color Computer
+- **Roms path:**<br>  ~/retrodeck/roms/coco
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+
+## Tandy TRS-80
+- **Roms path:**<br>  ~/retrodeck/roms/trs-80
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+
 
 # Tangerine Computer Systems Oric
 - **Roms path:**<br>  ~/retrodeck/roms/oric
@@ -491,6 +499,17 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## NEC PC-FX
 - **Roms path:**<br>  ~/retrodeck/roms/pcfx
 - **Supported file extensions:**<br> .cue CUE .ccd .CCD .toc .TOC .chd .CHD .7z .7Z .zip .ZIP
+
+
+# Philips
+
+## Philips CD-i
+- **Roms path:**<br>  ~/retrodeck/roms/cdimono1
+- **Supported file extensions:**<br> .chd .CHD .cue .CUE .iso .ISO
+
+## Philips Videopac G7000
+- **Roms path:**<br>  ~/retrodeck/roms/videopac
+- **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
 
 
 # PICO-8
@@ -693,19 +712,21 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .rpk .RPK .7z .7Z .zip .ZIP
 
 
+
 # TIC-80 Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/tic80
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
+# Thomson
 
-# Thomson TO8
+## Thomson TO8
 - **Roms path:**<br>  ~/retrodeck/roms/to8
 - **Supported file extensions:**<br> .fd .FD .sap .SAP .k7 .K7 .m7 .M7 .m5 .M5 .rom .ROM .7z .7Z .zip .ZIP
 
 
-# Tandy TRS-80
-- **Roms path:**<br>  ~/retrodeck/roms/trs-80
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+## Thomson MO/TO Series
+- **Roms path:**<br>  ~/retrodeck/roms/moto
+- **Supported file extensions:**<br> .fd .FD .sap .SAP .k7 .K7 .m7 .M7 .m5 .M5 .rom .ROM .7z .7Z .zip .ZIP
 
 
 # Uzebox
@@ -716,20 +737,3 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 # Vectrex
 - **Roms path:**<br>  ~/retrodeck/roms/vectrex
 - **Supported file extensions:**<br> .bin .BIN .vec .VEC .gam .GAM .vc .VC .7z .7Z .zip .ZIP
-
-# Philips
-
-## Philips CD-i
-- **Roms path:**<br>  ~/retrodeck/roms/cdimono1
-- **Supported file extensions:**<br> .chd .CHD .cue .CUE .iso .ISO
-
-## Philips Videopac G7000
-- **Roms path:**<br>  ~/retrodeck/roms/videopac
-- **Supported file extensions:**<br> .bin .BIN .7z .7Z .zip .ZIP
-
-
-##  Z-machine - Infocom
-- **Roms path:**<br>  ~/retrodeck/roms/zmachine
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-
