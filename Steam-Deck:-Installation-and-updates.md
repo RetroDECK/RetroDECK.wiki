@@ -23,7 +23,7 @@
 - [NOTE] Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
 - Enjoy!
 
-### Step 4 (Optional):
+### Step 4 (Optional): Extras
 - Read up on the [Hotkeys](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys) to ease your navigation.
 - Check out our other Software recommendations [Steam Deck: Software recomendations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Software-recomendations).
 - Get RetroDECK logo with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
