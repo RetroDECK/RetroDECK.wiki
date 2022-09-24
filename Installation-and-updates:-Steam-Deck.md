@@ -18,8 +18,8 @@
 - Go back into gamemode 
 - Go to RetroDECK on the Steam Grid under Library - Non-Steam
 - Press the controller icon 
-- Go into the controller layouts and press the Community Layouts 
-- Add the official test layout for RetroDECK created by Xargon (TEST RetroDECK Offical Controller Config)
+- Go into the Controller Layouts and press "Community Layouts" 
+- Add the official test layout for RetroDECK created by Xargon currently called: "TEST RetroDECK Offical Controller Config"
 - You can now use RetroDECK
 - [NOTE] Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
 - Enjoy!
@@ -31,3 +31,4 @@
 - If there are any updates available it will be shown here.
 - Click the "Update" button or "Update all" button.
 - Done
+- [NOTE] In the future Valve might implement a way to update Flatpaks inside of gamemode.
