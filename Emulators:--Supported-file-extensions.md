@@ -267,61 +267,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .bin .BIN .gg .GG .rom .ROM .sg .SG .sms .SMS .7z .7Z .zip .ZIP
 
 
-## Sega Game Gear
-- **Roms path:**<br>  ~/retrodeck/roms/gamegear
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .col .COL .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .rom .ROM .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Dreamcast
-- **Roms path:**<br>  ~/retrodeck/roms/dreamcast
-- **Supported file extensions:**<br> .chd .CHD .cdi .CDI .iso .ISO .elf .ELF .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Sega Genesis
-- **Roms path:**<br>  ~/retrodeck/roms/genesis
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Master System
-- **Roms path:**<br>  ~/retrodeck/roms/mastersystem
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .col .COL .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .rom .ROM .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Mega-CD
-- **Roms path:**<br>  ~/retrodeck/roms/megacd
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Mega-CD
-- **Roms path:**<br>  ~/retrodeck/roms/megacdjp
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Mega Drive
-- **Roms path:**<br>  ~/retrodeck/roms/megadrive
-- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
-
-
-## Sega Model 2
-- **Roms path:**<br>  ~/retrodeck/roms/model2
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-
-## Sega Model 3
-- **Roms path:**<br>  ~/retrodeck/roms/model3
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-
-
-## Sega NAOMI
-- **Roms path:**<br>  ~/retrodeck/roms/naomi
-- **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Sega NAOMI GD-ROM
-- **Roms path:**<br>  ~/retrodeck/roms/naomigd
-- **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
-
 ## Nintendo 3DS
 - **Roms path:**<br>  ~/retrodeck/roms/n3ds
 - **Supported file extensions:**<br> .3ds .3DS .3dsx .3DSX .app .APP .axf .AXF .cci .CCI .cxi .CXI .elf .ELF .7z .7Z .zip .ZIP
@@ -543,6 +488,62 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## ScummVM Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/scummvm
 - **Supported file extensions:**<br> .scummvm .SCUMMVM .svm .SVM
+
+## Sega Game Gear
+- **Roms path:**<br>  ~/retrodeck/roms/gamegear
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .col .COL .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .rom .ROM .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Dreamcast
+- **Roms path:**<br>  ~/retrodeck/roms/dreamcast
+- **Supported file extensions:**<br> .chd .CHD .cdi .CDI .iso .ISO .elf .ELF .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Sega Genesis
+- **Roms path:**<br>  ~/retrodeck/roms/genesis
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Master System
+- **Roms path:**<br>  ~/retrodeck/roms/mastersystem
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .col .COL .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .rom .ROM .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Mega-CD
+- **Roms path:**<br>  ~/retrodeck/roms/megacd
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Mega-CD
+- **Roms path:**<br>  ~/retrodeck/roms/megacdjp
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Mega Drive
+- **Roms path:**<br>  ~/retrodeck/roms/megadrive
+- **Supported file extensions:**<br> .68k .68K .bin .BIN .bms .BMS .chd .CHD .cue .CUE .gen .GEN .gg .GG .iso .ISO .m3u .M3U .md .MD .mdx .MDX .sg .SG .sgd .SGD .smd .SMD .sms .SMS .7z .7Z .zip .ZIP
+
+
+## Sega Model 2
+- **Roms path:**<br>  ~/retrodeck/roms/model2
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+
+## Sega Model 3
+- **Roms path:**<br>  ~/retrodeck/roms/model3
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
+
+
+
+## Sega NAOMI
+- **Roms path:**<br>  ~/retrodeck/roms/naomi
+- **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Sega NAOMI GD-ROM
+- **Roms path:**<br>  ~/retrodeck/roms/naomigd
+- **Supported file extensions:**<br> .cdi .CDI .iso .ISO .elf .ELF .bin .BIN .cue .CUE .gdi .GDI .lst .LST .dat .DAT .m3u .M3U .7z .7Z .zip .ZIP
+
 
 
 ## Sega Saturn
