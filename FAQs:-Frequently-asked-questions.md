@@ -19,7 +19,7 @@ There is a software named flatpak-builder that is reading that manifest and down
 > More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
 I don't support the cooker user side.
 
-## Why the name cooker?
+### Why the name cooker?
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
 ## Are you related to Emudeck?
