@@ -34,7 +34,7 @@
 - [NOTE] In the future Valve might implement a way to update Flatpaks inside of gamemode.
 
 
-# Any other recommended software that would make my RetroDECK experience even better on the Steam Deck?
+# Any other recommended software?
 
 ## Deckys - Plugin Loader
 Is a great piece of software that opens up the Steam Deck with custom plugins. It is how ever more advanced to install then RetroDECK check the following link for how to do it.
