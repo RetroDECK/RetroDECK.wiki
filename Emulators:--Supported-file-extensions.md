@@ -301,6 +301,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Roms path:**<br>  ~/retrodeck/roms/gameandwatch
 - **Supported file extensions:**<br> .mgw .MGW .7z .7Z .zip .ZIP
 
+
 ## Nintendo Game Boy
 - **Roms path:**<br>  ~/retrodeck/roms/gb
 - **Supported file extensions:**<br> .bs .BS .cgb .CGB .dmg .DMG .gb .GB .gbc .GBC .sgb .SGB .sfc .SFC .smc .SMC .7z .7Z .zip .ZIP
@@ -321,6 +322,26 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
 
 
+## Nintendo SFC (Super Famicom)
+- **Roms path:**<br>  ~/retrodeck/roms/sfc
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
+## Nintendo Virtual Boy
+- **Roms path:**<br>  ~/retrodeck/roms/virtualboy
+- **Supported file extensions:**<br> .vb .VB .vboy .VBOY .bin .BIN .7z .7Z .zip .ZIP
+
+
+## Nintendo SNES (Super Nintendo)
+- **Roms path:**<br>  ~/retrodeck/roms/snes
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
+## Nintendo SNES (Super Nintendo - NA)
+- **Roms path:**<br>  ~/retrodeck/roms/snesna
+- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
+
+
 ## Nintendo Satellaview
 - **Roms path:**<br>  ~/retrodeck/roms/satellaview
 - **Supported file extensions:**<br> .bml .BML .bs .BS .fig .FIG .sfc .SFC .smc .SMC .swc .SWC .st .ST .7z .7Z .zip .ZIP
@@ -334,6 +355,16 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## Nintendo Pokémon Mini
 - **Roms path:**<br>  ~/retrodeck/roms/pokemini
 - **Supported file extensions:**<br> .min .MIN .7z .7Z .zip .ZIP
+
+
+## Nintendo Wii
+- **Roms path:**<br>  ~/retrodeck/roms/wii
+- **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
+
+
+## Nintendo Wii U
+- **Roms path:**<br>  ~/retrodeck/roms/wiiu
+- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
 
 ## SNK Neo Geo
@@ -359,38 +390,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 ## SNK Neo Geo Pocket Color
 - **Roms path:**<br>  ~/retrodeck/roms/ngpc
 - **Supported file extensions:**<br> .ngp .NGP .ngc .NGC .ngpc .NGPC .npc .NPC .7z .7Z .zip .ZIP
-
-
-
-
-## Nintendo SFC (Super Famicom)
-- **Roms path:**<br>  ~/retrodeck/roms/sfc
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
-
-
-
-## Nintendo Virtual Boy
-- **Roms path:**<br>  ~/retrodeck/roms/virtualboy
-- **Supported file extensions:**<br> .vb .VB .vboy .VBOY .bin .BIN .7z .7Z .zip .ZIP
-
-
-## Nintendo Wii
-- **Roms path:**<br>  ~/retrodeck/roms/wii
-- **Supported file extensions:**<br> .gcm .GCM .iso .ISO .wbfs .WBFS .wia .WIA .ciso .CISO .gcz .GCZ .elf .ELF .dol .DOL .dff .DFF .rvz .RVZ .tgc .TGC .wad .WAD .m3u .M3U .7z .7Z .zip .ZIP
-
-
-## Nintendo Wii U
-- **Roms path:**<br>  ~/retrodeck/roms/wiiu
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-## Nintendo SNES (Super Nintendo)
-- **Roms path:**<br>  ~/retrodeck/roms/snes
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
-
-
-## Nintendo SNES (Super Nintendo)
-- **Roms path:**<br>  ~/retrodeck/roms/snesna
-- **Supported file extensions:**<br> .bin .BIN .bml .BML .bs .BS .bsx .BSX .dx2 .DX2 .fig .FIG .gd3 .GD3 .gd7 .GD7 .mgd .MGD .sfc .SFC .smc .SMC .st .ST .swc .SWC .7z .7Z .zip .ZIP
 
 
 
