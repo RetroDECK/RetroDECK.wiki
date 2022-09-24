@@ -38,7 +38,7 @@
 
 
 ## Deckys - Plugin Loader
-Is a great piece of software that opens up the Steam Deck with custom plugins. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
+Is a great piece of software that allows custom plugins inside Steam Deck's gamemode. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
 
 [Deckys Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
 
