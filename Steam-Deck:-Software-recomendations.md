@@ -1,6 +1,6 @@
 # Any other recommended software?
 
-The following software works great with the Steam Deck and might enhance your RetroDECK experience.
+The following software works great with the Steam Deck and might enhance your RetroDECK experience (these are entirely optional to install). 
 
 ## Deckys - Plugin Loader
 Is a great piece of software that allows custom plugins inside Steam Deck's gamemode. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
