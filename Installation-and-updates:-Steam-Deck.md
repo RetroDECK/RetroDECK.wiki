@@ -40,12 +40,12 @@
 ## Deckys - Plugin Loader
 Is a great piece of software that opens up the Steam Deck with custom plugins. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
 
-[Decky's Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
+[Deckys Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
 
 ## NGnius - PowerTools
 If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations.
 
-[NGnius's PowerTools on Github ](https://github.com/NGnius/PowerTools)
+[NGnius PowerTools on Github ](https://github.com/NGnius/PowerTools)
 
 ## Flips
 Flips is a software that let you patch romhacks IPS & BPS files onto the rom files.
