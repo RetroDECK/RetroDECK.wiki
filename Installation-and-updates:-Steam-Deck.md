@@ -43,7 +43,7 @@ Is a great piece of software that allows custom plugins inside Steam Deck's game
 [Deckys Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
 
 ## NGnius - PowerTools
-If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations.
+If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations. But it requires you to find the knowledge of what setting works best for each game and/or emulator.
 
 [NGnius PowerTools on Github ](https://github.com/NGnius/PowerTools)
 
