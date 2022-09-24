@@ -231,7 +231,7 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .int .INT .bin .BIN .rom .ROM .7z .7Z .zip .ZIP
 
 
-## Infocom Z-machine 
+# Infocom Z-machine 
 - **Roms path:**<br>  ~/retrodeck/roms/zmachine
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
 
