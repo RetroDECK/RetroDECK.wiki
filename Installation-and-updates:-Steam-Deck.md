@@ -51,10 +51,10 @@ If you install the Plugin Loader above you can download the PowerTools applicati
 Flips is a software that let you patch romhacks IPS & BPS files onto the rom files.
 It's already in discover. 
 
-https://flathub.org/apps/details/com.github.Alcaro.Flips
+[Flips on Flathub](https://flathub.org/apps/details/com.github.Alcaro.Flips)
 
 ## BoilR
 
 BoilR will show games from other games platforms in your Steam library. It uses the Steam 3rd party shortcuts feature and does not require you to set up anything. You can also use BoilR to manually and automatically download custom art from SteamGridDB. It's already in discover.
 
-https://flathub.org/apps/details/io.github.philipk.boilr
+[BoilR on Flathub](https://flathub.org/apps/details/io.github.philipk.boilr)
