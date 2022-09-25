@@ -9,7 +9,7 @@ All information is subject to change
 > * New standalone emulator for the PSX: Duckstation.
 > * Two new themes added made by RetroDeck's [anthonycaccese](https://github.com/anthonycaccese):
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
-> * New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br> (Based on the original for Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
+> * New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br> (Based on the original Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
 
 
 ## Updates & minor additions: 0.5.0b
