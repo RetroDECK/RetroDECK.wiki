@@ -26,3 +26,4 @@ All information is subject to change
 
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
+> * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues)
