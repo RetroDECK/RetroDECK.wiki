@@ -4,7 +4,7 @@ All information is subject to change
 
 ## Major features: 0.5.0b
 
-> * New themes added: Alekfull-NX-Light for ES-DE.
+> * New themes added: Alekfull-NX-Light for ES-DE (This theme is made by RetroDECK's Antfortytwo based on the original Alekfull-NX for Batrocera made by FagnerPC with his blessing). 
 > * New default emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * New standalone emulator for the PSX: Duckstation.
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
