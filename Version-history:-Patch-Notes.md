@@ -5,7 +5,7 @@ All information is subject to change
 ## Major features: 0.5.0b
 
 * New themes added: Alekfull-NX-Light for ES-DE.
-* New default emulator for the PS2: PCSX2-QT (Former PCSX2 emulator is now called "PCSX2 (Legacy)").
+* New default emulator for the PS2: PCSX2-QT (the former PCSX2 emulator is now called "PCSX2 (Legacy)").
 * New standalone emulator for the PSX: Duckstation.
 * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 
