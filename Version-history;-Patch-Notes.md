@@ -1,7 +1,6 @@
-# Patch Notes
-This page is subject to changes and a work in progress.
+# 0.5.0b (Planned - currently in development)
 
-# 0.5.0b (Planed - in development)
+All information is subject to change
 
 ## Major features: 
 
