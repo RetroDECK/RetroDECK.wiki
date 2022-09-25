@@ -15,6 +15,7 @@ Some of these features can be configured by the users manually but work is being
 * Netplay
 * External controller support
 * External display resolution support
+* PS2 widescreen files for RetroArch
 
 ## Emulator issues
 
