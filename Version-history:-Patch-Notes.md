@@ -16,7 +16,7 @@ All information is subject to change
 > * Updated ES-DE from 1.2.4 to 1.2.6 
 > [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125) &
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
-> * Updated RetroArch and its cores from 1.10.2 to 1.10.3
+> * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
 > * Updated XEMU configurations and added its (free) assets
 > * Added several free assets for RetroArch, PPSSPP and BlueMSX (libretro)
