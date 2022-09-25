@@ -22,14 +22,14 @@ I don't support the cooker user side.
 ### Why the name cooker?
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
-## Are you related to Emudeck?
+## Are you related to EmuDeck?
 > No, the two projects are not releated.
 
-### So what's the difference between RetroDECK and Emudeck?
+### So what's the difference between RetroDECK and EmuDeck?
 > RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
 >
 > Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
-Emudeck it's a shell script that it's downloading all the seperate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
+EmuDeck it's a shell script that it's downloading all the seperate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 > 
 > RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
 This brings more safety and avoid that other applications will clash together.
@@ -43,15 +43,15 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > 
 > **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
 
-### Can I install RetroDECK if I have Emudeck already?
-> Yes, as RetroDECK is completely standalone, however I don´t know how Emudeck manages its roms folder and their structure may be not compatible with RetroDECK.
+### Can I install RetroDECK if I have EmuDeck already?
+> Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
 ## Are you related anyway to Batocera?
 > No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera none OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system). There are people who are in the RetroDECK community that also works on the Batocera project.
 
 ## Batocera or EmuDeck or RetroDECK i don't get it?
 >- Batocera is a retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you loose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great mature OS with a lot of features.
->- Emudeck it's a shell script that it's downloading all the seperate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
+>- EmuDeck it's a shell script that it's downloading all the seperate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 >- RetroDECK merges all emulators and configurations into ONE application you can download from flathub. You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
@@ -76,7 +76,7 @@ Some emulators may still not be available yet as we are adding them one by one.
 
 ## Do you include any games, firmware or BIOS?
 > No, this can never be done for legal reasons.
-
+d
 ## So can I launch RetroDECK from inside of the Steam Decks gamemode?
 > Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.
 
@@ -112,8 +112,8 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 ## Where can I find the logfiles?
 > In `~/retrodeck/logs/retrodeck.log`
 
-## Can I add a single game to my Steam Library as I do with Emudeck or Steam Rom Manager?
-> Not with RetroDECK, that's not the scope as previosuly mentioned.
+## Can I add a single game to my Steam Library as I do with EmuDeck or Steam Rom Manager?
+> Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
 
 # Emulation & Games questions:
