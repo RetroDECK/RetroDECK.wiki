@@ -8,10 +8,11 @@ All information is subject to change
 > Check out both of their github pages here: [Fagnerpc](https://github.com/fagnerpc) & [anthonycaccese](https://github.com/anthonycaccese)
 > * New default emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * New standalone emulator for the PSX: Duckstation.
-> * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
+
 
 ## Updates & minor additions: 0.5.0b
 
+> * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 > * Updated ES-DE from 1.2.4 to 1.2.6 
 > [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125) &
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
