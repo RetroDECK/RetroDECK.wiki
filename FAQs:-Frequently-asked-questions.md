@@ -59,7 +59,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 
 
 ## Will you support other SteamOS based hand held devices?
->Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but currently there are no plans.
+>Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
 
 
 # RetroDECK questions:
