@@ -9,7 +9,7 @@ All information is subject to change
 * New standalone emulator for the PSX: Duckstation standalone.
 * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 
-## Updates: 0.5.0b
+## Updates & minor additions: 0.5.0b
 
 * ES-DE from 1.2.4 to 1.2.6 
 [1.2.5 Patch Notes over at ES-DE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)
@@ -22,5 +22,5 @@ All information is subject to change
 
 ## Bugfixes: 0.5.0b
 
-* Removed the unavailable emulators from the ES-DE list to avoid confusion
+* Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
