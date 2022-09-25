@@ -7,7 +7,7 @@ All information is subject to change
 
 > * New default emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * New standalone emulator for the PSX: Duckstation.
-> * Two new themes added, made by RetroDECK's [anthonycaccese](https://github.com/anthonycaccese):
+> * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
 >
