@@ -20,8 +20,8 @@ All information is subject to change
 ## Updates & minor additions: 0.5.0b
 
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
-> * Updated ES-DE from 1.2.4 to 1.2.6 (please note not all ES-DE emulators are included in RetroDECK as of this moment)
-> [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125) &
+> * Updated ES-DE from 1.2.4 to 1.2.6 (please note not all the supported emulators in ES-DE are included in RetroDECK as of this moment)<br>
+> [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
 > * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
