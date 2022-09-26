@@ -3,7 +3,7 @@
 RetroDECK uses EmulationStation Desktop Edition (ES-DE) as its bundled interface.
 
 The official EmulationStation Desktop Edition user guide over at their gitlab.<br>
-[EmulationStation Desktop Edition Userguide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md)
+[EmulationStation Desktop Edition user guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md)
 
 Note that the guide is written in a general way for the application and not how RetroDECK handles certain configurations.
 
