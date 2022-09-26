@@ -11,10 +11,7 @@ All information is subject to change
 >
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
 >
-> ![Alekfull-NX](https://user-images.githubusercontent.com/1454947/182454981-2517ebe0-ab8f-4148-9a19-c710037f5f14.png)
->
 > * New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br> (Based on the original Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
-> ![Retrofix](https://user-images.githubusercontent.com/1454947/184063378-5de2ba90-88b4-4398-9e2c-cbafe54e4bf8.png)
 
 ## Updates & minor additions: 0.5.0b
 
