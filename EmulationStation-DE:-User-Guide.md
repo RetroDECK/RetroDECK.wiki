@@ -41,7 +41,7 @@ Various navigation for the game options menu.<br>
 ES-DE provides two types of collections, Automatic collections and Custom collections, the latter being defined by the user. Collections are as the name implies only collections of games already present in your actual game systems, so they're basically grouping of games into convenient views.<br>
 [Game collections](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-collections)
 
-## Scraping and editing metadata, images ect... 
+## Scraping and editing roms: metadata, images etc... 
 
 ### Scraper
 Contains the various options for the scraper, which is used to download metadata, images and videos for your games.<br>
