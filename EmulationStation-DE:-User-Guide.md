@@ -50,9 +50,15 @@ Various settings that affect the user interface.<br>
 These are mostly technical settings.<br>
 [Other UI settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
 
-### Video screensaver settings
-Options specific to the video screensaver.<br>
-[Video screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#video-screensaver-settings)
+### General navigation
+These are the buttons mappings automatically applied by ES-DE.<br>
+[General navigation](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#general-navigation)
+
+If you are using the Steam Deck look at RetroDECKs hotkeys:
+[Steam Deck: Hotkeys ](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys)
+
+
+## Game settings and filters
 
 ### Game options menu
 Various navigation for the game options menu.<br>
@@ -62,6 +68,12 @@ Various navigation for the game options menu.<br>
 ES-DE provides two types of collections, Automatic collections and Custom collections, the latter being defined by the user. Collections are as the name implies only collections of games already present in your actual game systems, so they're basically grouping of games into convenient views.<br>
 [Game collections](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-collections)
 
+## Media, Video and slideshow settings
+
+### Video screensaver settings
+Options specific to the video screensaver.<br>
+[Video screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#video-screensaver-settings)
+
 ### Media viewer settings
 Settings for the media viewer that is accessible from the gamelist views.<br>
 [Media viewer settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#media-viewer-settings)
@@ -70,9 +82,3 @@ Settings for the media viewer that is accessible from the gamelist views.<br>
 Options specific to the slideshow screensaver.<br>
 [Slideshow screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#slideshow-screensaver-settings)
 
-### General navigation
-These are the buttons mappings automatically applied by ES-DE.<br>
-[General navigation](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#general-navigation)
-
-If you are using the Steam Deck look at RetroDECKs hotkeys:
-[Steam Deck: Hotkeys ](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys)
