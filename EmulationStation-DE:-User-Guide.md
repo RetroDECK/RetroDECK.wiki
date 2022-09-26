@@ -12,6 +12,7 @@ _EmulationStation Desktop Edition (ES-DE) and it's guide is written by [Leon Sty
 
 # Recommended sections in the user guide:
 
+This list is a work in progress and there could be errors.
 
 ## General Interface
 
