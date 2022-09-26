@@ -4,6 +4,7 @@ All information is subject to change
 
 ## Major features: 0.5.0b
 
+> * Ability to log into your RetroAchivements account under - TOOLS
 > * New save folders hierarchy for future proofing (your saves should be moved automatically).  
 > * New emulator: CEMU for the WiiU
 > * New DEFAULT emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
