@@ -19,7 +19,7 @@ There is a software named flatpak-builder that is reading that manifest and down
 > More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
 I don't support the cooker user side.
 
-### Why the name cooker?
+### Why the name cooker? 🍲
 > That's what is on the pot in this moment. This name was used back in Linux Mandrake and Mandriva for the bleeding edge channel.
 
 ## Are you related to EmuDeck?
@@ -56,7 +56,6 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 >Maybe in the future, you can try to run the software right now if you download it from flathub. But the experience might not be that great. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. 
-
 
 ## Will you support other SteamOS based hand held devices?
 >Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
