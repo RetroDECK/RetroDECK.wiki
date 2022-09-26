@@ -26,7 +26,8 @@ Setup of ScreenScraper account.<br>
 Describes the content types to include in the scraping.<br>
 [Content settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#content-settings)
 
-### How to: Manually copy custom media files (images, videos etc..)<br>
+### How to: Manually copy custom media files (images, videos etc..)
+How to add custom media files to the ES-DE interface. For example you want other images then those on screenscraper or the game you add don't exists.<br>
 [How to: Manually copy custom media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
 
 ### Miximage settings
