@@ -44,7 +44,7 @@ In the metadata editor, you can modify the metadata, scrape for game info and me
 
 ### General UI Settings
 Various settings that affect the user interface.<br>
-[UI Settigns](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#ui-settings)
+[UI Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#ui-settings)
 
 ### Media viewer settings
 Settings for the media viewer that is accessible from the gamelist views.<br>
