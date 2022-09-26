@@ -4,9 +4,10 @@ All information is subject to change
 
 ## Major features: 0.5.0b
 
-
+> * New emulator: CEMU for the WiiU
 > * New default emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * New standalone emulator for the PSX: Duckstation.
+> * New configuration for XEMU (XBOX). 
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
@@ -30,4 +31,4 @@ All information is subject to change
 
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
-> * Various smaller bugfixes for a more detailed list check the [issues list](hhttps://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
+> * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
