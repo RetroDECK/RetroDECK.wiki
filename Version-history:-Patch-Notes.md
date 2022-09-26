@@ -6,10 +6,10 @@ All information is subject to change
 
 > * Ability to log into your RetroAchievements account under - TOOLS
 > * Added several free assets/fonts for RetroArch, PPSSPP and BlueMSX (libretro)
-> * New emulator: CEMU for the WiiU
-> * New DEFAULT emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
-> * New DEFAULT emulator for the PSX: Libretro-Swanstation Core
-> * New standalone emulator for the PSX: Duckstation.
+> * New Emulator: CEMU for the WiiU
+> * New DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
+> * New DEFAULT Emulator for the PSX: Libretro-Swanstation Core
+> * New Standalone Emulator for the PSX: Duckstation.
 > * New configuration for XEMU (XBOX). 
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
@@ -20,15 +20,15 @@ All information is subject to change
 ## Updates & minor additions: 0.5.0b
 
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
-> * Updated ES-DE from 1.2.4 to 1.2.6 <br>(please note that not all the supported emulators in ES-DE are included in RetroDECK as of this moment)<br>
+> * Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
 > For the full ES-DE patch notes follow these links:<br>
 > [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
 > * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
 > * Updated XEMU configurations and added its (free) assets
-> * Themes updated to latest version.
-> * New save folders hierarchy for future proofing (your saves should be moved automatically).  
+> * All themes updated to their latest version.
+> * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
 
 ## Bugfixes: 0.5.0b
 
