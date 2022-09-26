@@ -9,6 +9,62 @@ Note that the guide is written in a general way for the application and not how 
 
 _EmulationStation Desktop Edition (ES-DE) and it's guide is written by [Leon Styhre](https://gitlab.com/leonstyhre) and published under the MIT-Licence._
 
-## Recommended sections:
+# Recommended sections in the user guide:
+
+## Scraping and editing images, videos, metadata and other media for roms. 
+
+### Scraper
+Contains the various options for the scraper, which is used to download metadata, images and videos for your games.<br>
+[Scraper guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scraping)
+
+### Scraper account settings
+Setup of ScreenScraper account.
+[Scraper account settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#account-settings)
+
+### Content Settings
+Describes the content types to include in the scraping.<br>
+[Content settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#content-settings)
+
+### How to: Manually copy custom media files (images, videos etc..)<br>
+[How to: Manually copy custom media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+
+### Miximage settings
+These are the settings for the miximage generator, which can either be run from the scraper (single-game scraper or multi-scraper) or from the offline generator. The miximage combines the screenshot, marquee, box/cover and physical media images to make a composite picture that is displayed in the gamelist view. There are various settings for the generator.<br>
+
+[Miximage settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#miximage-settings)
+
+### Metadata editor
+In the metadata editor, you can modify the metadata, scrape for game info and media files, clear the entry which will delete all metadata and game media files, or delete the entire game which also removes its file on the filesystem. <br>
+[Metadata editor](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#metadata-editor)
+
+### Various other scraping settings.<br>
+[Other scraper settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings)
+
+## General Interface
+
+### General UI Settings
+Various settings that affect the user interface.<br>
+[UI Settigns](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#ui-settings)
+
+### Media viewer settings
+Settings for the media viewer that is accessible from the gamelist views.<br>
+[Media viewer settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#media-viewer-settings)
+
+### Slideshow screensaver settings
+Options specific to the slideshow screensaver.<br>
+[Slideshow screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#slideshow-screensaver-settings)
+
+### Other UI settings
+These are mostly technical settings.<br>
+[Other UI settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
+
+### Video screensaver settings
+Options specific to the video screensaver.<br>
+[Video screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#video-screensaver-settings)
+
+### Game options menu
+Various navigation for the game options menu
+[Game options menu](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-options-menu)
+
 
 
