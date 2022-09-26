@@ -26,7 +26,7 @@ All information is subject to change
 > * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
 > * Updated XEMU configurations and added its (free) assets
-> * Added several free assets for RetroArch, PPSSPP and BlueMSX (libretro)
+> * Added several free assets/fonts for RetroArch, PPSSPP and BlueMSX (libretro)
 > * Themes updated to latest version.
 
 
