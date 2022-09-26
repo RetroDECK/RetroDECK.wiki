@@ -7,6 +7,7 @@ All information is subject to change
 > * New save folders hierarchy for future proofing (your saves should be moved automatically).  
 > * New emulator: CEMU for the WiiU
 > * New default emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
+> * New default emulator for the PSX: Libretro-Swanstation Core
 > * New standalone emulator for the PSX: Duckstation.
 > * New configuration for XEMU (XBOX). 
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
