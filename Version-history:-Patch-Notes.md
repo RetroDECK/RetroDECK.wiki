@@ -4,7 +4,7 @@ All information is subject to change
 
 ## Major features: 0.5.0b
 
-> * Ability to log into your RetroAchievements account under - TOOLS
+> * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP and BlueMSX (libretro)
 > * New Emulator: CEMU for the WiiU
 > * New DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
