@@ -110,3 +110,7 @@ Resets all the standalone emulators configs at factory defaults:
 ```bash
 flatpak run net.retrodeck.retrodeck --reset-sa
 ```
+
+# Making your own ES-DE theme
+Please check the following link link over ES-DE (this is still in development)
+[Theme Development ](https://gitlab.com/es-de/emulationstation-de/-/blob/master/THEMES-DEV.md)
