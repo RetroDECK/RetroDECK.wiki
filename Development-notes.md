@@ -112,5 +112,5 @@ flatpak run net.retrodeck.retrodeck --reset-sa
 ```
 
 # Making your own ES-DE theme
-Please check the following link link over ES-DE (this is still in development)
+Please check the following link link over ES-DE (this is still in development)<br>
 [Theme Development ](https://gitlab.com/es-de/emulationstation-de/-/blob/master/THEMES-DEV.md)
