@@ -21,7 +21,7 @@ Various settings that affect the user interface.<br>
 
 ### Other UI settings
 These are mostly technical settings.<br>
-[Other UI settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
+[Other UI settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings)
 
 ### General navigation
 These are the buttons mappings automatically applied by ES-DE.<br>
