@@ -75,7 +75,7 @@ Some emulators may still not be available yet as we are adding them one by one.
 
 ## Do you include any games, firmware or BIOS?
 > No, this can never be done for legal reasons.
-d
+
 ## So can I launch RetroDECK from inside of the Steam Decks gamemode?
 > Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.
 
