@@ -46,14 +46,6 @@ In the metadata editor, you can modify the metadata, scrape for game info and me
 Various settings that affect the user interface.<br>
 [UI Settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#ui-settings)
 
-### Media viewer settings
-Settings for the media viewer that is accessible from the gamelist views.<br>
-[Media viewer settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#media-viewer-settings)
-
-### Slideshow screensaver settings
-Options specific to the slideshow screensaver.<br>
-[Slideshow screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#slideshow-screensaver-settings)
-
 ### Other UI settings
 These are mostly technical settings.<br>
 [Other UI settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
@@ -66,5 +58,21 @@ Options specific to the video screensaver.<br>
 Various navigation for the game options menu.<br>
 [Game options menu](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-options-menu)
 
+### Game collections
+ES-DE provides two types of collections, Automatic collections and Custom collections, the latter being defined by the user. Collections are as the name implies only collections of games already present in your actual game systems, so they're basically grouping of games into convenient views.<br>
+[Game collections](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-collections)
 
+### Media viewer settings
+Settings for the media viewer that is accessible from the gamelist views.<br>
+[Media viewer settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#media-viewer-settings)
 
+### Slideshow screensaver settings
+Options specific to the slideshow screensaver.<br>
+[Slideshow screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#slideshow-screensaver-settings)
+
+### General navigation
+These are the buttons mappings automatically applied by ES-DE.<br>
+[General navigation](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#general-navigation)
+
+If you are using the Steam Deck look at RetroDECKs hotkeys:
+[Steam Deck: Hotkeys ](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys)
