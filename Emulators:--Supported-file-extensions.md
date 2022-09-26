@@ -1,6 +1,6 @@
 # Supported file extenstions
 
-**This list is a work in progress**
+**Disclaimer: This list is a work in progress and might contain errors**
 
 Here is a list of each systems supported file exstensions and the path where to put the roms.
 
