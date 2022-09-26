@@ -18,7 +18,7 @@ Contains the various options for the scraper, which is used to download metadata
 [Scraper guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scraping)
 
 ### Scraper account settings
-Setup of ScreenScraper account.
+Setup of ScreenScraper account.<br>
 [Scraper account settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#account-settings)
 
 ### Content Settings
@@ -63,7 +63,7 @@ Options specific to the video screensaver.<br>
 [Video screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#video-screensaver-settings)
 
 ### Game options menu
-Various navigation for the game options menu
+Various navigation for the game options menu.<br>
 [Game options menu](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-options-menu)
 
 
