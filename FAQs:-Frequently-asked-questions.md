@@ -116,10 +116,10 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 However we are open to evaluate any contribution.
 
 ## I see ~ refereed in documentation and examples, what does it mean?
-> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.
+> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
 >
-> So for example the Steam Deck
-> ~ = /home/deck
+> So for example the Steam Deck<br>
+> ~ = /home/deck<br>
 > Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
 
 # Emulation & Games questions:
