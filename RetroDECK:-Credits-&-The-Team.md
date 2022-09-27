@@ -23,11 +23,6 @@ THIS PAGE IS NOT FINISHED!
 
 ### IceNine451
 
-## Additional credits:
-
-### MorGuux
-Made the RetroDECK - steamdb graphics
-
 # Collaborators:
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
@@ -38,6 +33,11 @@ Webmaster
 
 ### Draco
 Server Hosting & Administration
+
+# Additional credits:
+
+### MorGuux
+Made the RetroDECK - steamdb graphics
 
 # Special Thanks:
  We want give special thanks to: 
