@@ -5,7 +5,7 @@ THIS PAGE IS NOT FINISHED!
 
 # The Team
 
-## Project Owner & Creator:
+## Project Owner & Creator
 
 ### [XargonWan](https://github.com/XargonWan)
 
