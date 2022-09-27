@@ -13,7 +13,7 @@ THIS PAGE IS NOT FINISHED!
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Community Management & Information
-# [Lazorne](https://github.com/Lazorne)
+### [Lazorne](https://github.com/Lazorne)
 
 # Collaborators:
 
