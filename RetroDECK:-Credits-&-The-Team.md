@@ -1,8 +1,9 @@
 # Credits & The Team
 
 This is the page where we try to introduce the team and thank everyone who have contributed to the project so far.<br>
-THIS PAGE IS NOT FINISHED!<br>
-If you feel you have contributed to the project but lacks mention, please contact us on discord!
+If you feel you have contributed to the project but lacks mention, please contact us on discord! <br>>
+THIS PAGE IS NOT FINISHED AND IS A WORK IN PROGRESS!<br>
+
 
 # The Team
 
