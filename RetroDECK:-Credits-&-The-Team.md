@@ -13,9 +13,23 @@ THIS PAGE IS NOT FINISHED!
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Community Management
+### Atari 
 
 ## Information & Communication
 ### [Lazorne](https://github.com/Lazorne)
+
+## Developers & Testers
+### RavenKilit
+
+### IceNine451
+
+## Webmaster
+### Gabeboii
+
+## Other credits:
+
+### MorGuux
+Made the RetroDECK - steamdb graphics
 
 # Collaborators:
 
