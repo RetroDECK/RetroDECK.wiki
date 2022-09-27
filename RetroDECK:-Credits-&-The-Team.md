@@ -1,6 +1,6 @@
 # Credits & The Team
 
-This is the page where we try to introduce the team and thank everyone who have contributed to the project so far.
+This is the page where we try to introduce the team and thank everyone who have contributed to the project so far.<br>
 THIS PAGE IS NOT FINISHED!
 
 # The Team
