@@ -26,7 +26,7 @@ THIS PAGE IS NOT FINISHED!
 ## Webmaster
 ### Gabeboii
 
-## Other credits:
+## Additional credits:
 
 ### MorGuux
 Made the RetroDECK - steamdb graphics
