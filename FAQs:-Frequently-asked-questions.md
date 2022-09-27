@@ -74,8 +74,8 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ## When does the next version of RetroDECK come out?
 > When it's ready.
 
-### When does the next next version of RetroDECK come out?
-> After the next version.
+### When does the version after that version of RetroDECK come out?
+> After the upcoming version.
 
 # RetroDECK questions:
 
