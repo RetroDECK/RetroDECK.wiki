@@ -15,7 +15,8 @@ THIS PAGE IS NOT FINISHED!
 
 [Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
 
-## Art & Graphics:
+## Art, Graphics and Theme Design:
+[anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Other:
 
