@@ -12,7 +12,9 @@ THIS PAGE IS NOT FINISHED!
 ## Art, Graphics and Theme Design:
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
-## Community Management & Information
+## Community Management
+
+## Information & Communication
 ### [Lazorne](https://github.com/Lazorne)
 
 # Collaborators:
