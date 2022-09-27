@@ -71,6 +71,12 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 >ES-DE and RetroDECK are completely separate projects, but we collaborate to give the best possible user experience.<br>
 >[Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
 
+## When does the next version of RetroDECK come out?
+> When it's ready.
+
+### When does the next next version of RetroDECK come out?
+> After the next version.
+
 # RetroDECK questions:
 
 ## What can RetroDECK emulate?
