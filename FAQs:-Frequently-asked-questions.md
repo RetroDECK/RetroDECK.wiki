@@ -81,7 +81,7 @@ Some emulators may still not be available yet as we are adding them one by one.
 > Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
 
 ## How can I add more themes?
-> In the future I wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
+> In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
 
 ## Do you include any games, firmware or BIOS?
 > No, this can never be done for legal reasons.
