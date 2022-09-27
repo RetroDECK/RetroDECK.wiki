@@ -6,7 +6,7 @@ Here is a list of each systems supported file exstensions and the path where to 
 
 For the Steam Deck the ~/retrodeck/roms location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage or the SD Card.
 
-**What does ~ mean? **
+** What does ~ mean? **
 ~ (tilde charater) = the logged in users home directory in the unix world.<br>
 
 So for example the Steam Deck<br>
