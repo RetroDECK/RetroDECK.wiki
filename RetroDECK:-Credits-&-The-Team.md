@@ -9,8 +9,6 @@ THIS PAGE IS NOT FINISHED!
 
 ### [XargonWan](https://github.com/XargonWan)
 
-## Developers: 
-
 ## Art, Graphics and Theme Design:
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
@@ -21,12 +19,6 @@ EmulationStation Desktop Edition
 
 ### Draco
 Server Hosting & Administration
-
-# Credits:
-
-## Past Team members: 
-
-## Contributors:
 
 # Special Thanks:
  We want give special thanks to: 
