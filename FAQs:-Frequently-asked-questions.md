@@ -77,6 +77,9 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ### When does the version after the upcoming version come out?
 > After the upcoming version.
 
+### When does the version 1.0 of RetroDECK come out?
+> Some time in the future.
+
 # RetroDECK questions:
 
 ## What can RetroDECK emulate?
