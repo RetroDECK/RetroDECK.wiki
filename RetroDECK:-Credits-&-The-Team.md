@@ -23,9 +23,6 @@ THIS PAGE IS NOT FINISHED!
 
 ### IceNine451
 
-## Webmaster
-### Gabeboii
-
 ## Additional credits:
 
 ### MorGuux
@@ -35,6 +32,9 @@ Made the RetroDECK - steamdb graphics
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 EmulationStation Desktop Edition
+
+### Gabeboii
+Webmaster
 
 ### Draco
 Server Hosting & Administration
