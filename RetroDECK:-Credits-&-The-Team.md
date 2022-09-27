@@ -18,7 +18,8 @@ THIS PAGE IS NOT FINISHED!
 
 # Collaborators:
 
-### [Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
+### [Leon Styhre](https://gitlab.com/leonstyhre)
+Of EmulationStation Desktop Edition
 
 # Credits:
 
