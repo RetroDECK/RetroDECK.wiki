@@ -14,7 +14,7 @@ THIS PAGE IS NOT FINISHED!
 
 ## Community Management & Information
 ### [Lazorne](https://github.com/Lazorne)
-Lord of the Wiki.
+Wiki Lord
 
 # Collaborators:
 
