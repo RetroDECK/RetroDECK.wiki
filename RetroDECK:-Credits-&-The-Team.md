@@ -22,7 +22,6 @@ EmulationStation Desktop Edition
 # Credits:
 
 ## Past Team members: 
--
 
 ## Contributors:
 
