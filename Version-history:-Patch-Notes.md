@@ -1,6 +1,6 @@
 # 0.5.0b (Planned - currently in development)
 
-All information is subject to change
+All information is subject to change and not final
 
 ## Major features: 0.5.0b
 
