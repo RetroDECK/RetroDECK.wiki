@@ -548,11 +548,6 @@ For the Steam Deck the ~/retrodeck/roms location depends on where you choose to 
 - **Supported file extensions:**<br> .ps3 .PS3 .ps3dir .PS3DIR
 
 
-## Sony PlayStation 4
-- **Roms path:**<br>  ~/retrodeck/roms/ps4
-- **Supported file extensions:**<br> .7z .7Z .zip .ZIP
-
-
 ## Sony PlayStation Portable (PSP)
 - **Roms path:**<br>  ~/retrodeck/roms/psp
 - **Supported file extensions:**<br> .elf .ELF .iso .ISO .cso .CSO .prx .PRX .pbp .PBP .7z .7Z .zip .ZIP
