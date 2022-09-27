@@ -23,7 +23,7 @@ THIS PAGE IS NOT FINISHED!
 
 ### IceNine451
 
-# Collaborators:
+# Collaborators
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 EmulationStation Desktop Edition
