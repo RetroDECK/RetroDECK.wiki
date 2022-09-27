@@ -20,7 +20,7 @@ There is a software named flatpak-builder that is reading that manifest and down
 I don't support the cooker user side.
 
 ### Why the name cooker? 🍲
-> That's what cooking in the pot in this moment and not yet ready to be served.<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
+> That's what cooking in the pot at this moment and not yet ready to be served.<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
 
 ## Are you related to EmuDeck?
 > No, the two projects are not releated.
