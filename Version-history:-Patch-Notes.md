@@ -6,11 +6,10 @@ All information is subject to change and not final
 
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
-> * New Emulator: CEMU for the WiiU
-> * Added new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
+> * Added a new Emulator: CEMU for the WiiU
+> * Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * Changed the DEFAULT Emulator for the PSX: Libretro-Swanstation Core
-> * Added new Standalone Emulator for the PSX: Duckstation.
-> * New configuration for XEMU (XBOX). 
+> * Added a new Standalone Emulator for the PSX: Duckstation.
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
@@ -28,6 +27,7 @@ All information is subject to change and not final
 > * Updated all the standalone emulators to their latest stable releases
 > * All themes updated to their latest version.
 > * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
+> * New configuration for XEMU (XBOX). 
 
 ## Bugfixes: 0.5.0b
 
