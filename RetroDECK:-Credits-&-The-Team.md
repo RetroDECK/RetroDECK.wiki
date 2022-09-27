@@ -14,8 +14,6 @@ THIS PAGE IS NOT FINISHED!
 ## Art, Graphics and Theme Design:
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
-## Other:
-
 # Collaborators:
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
