@@ -60,6 +60,12 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ## Will you support other SteamOS based hand held devices?
 >Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
 
+## I see ~ refereed in documentation and examples, what does it mean?
+> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
+>
+> So for example the Steam Deck<br>
+> ~ = /home/deck<br>
+> Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
 
 # RetroDECK questions:
 
@@ -115,12 +121,6 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
 
-## I see ~ refereed in documentation and examples, what does it mean?
-> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
->
-> So for example the Steam Deck<br>
-> ~ = /home/deck<br>
-> Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
 
 # Emulation & Games questions:
 
