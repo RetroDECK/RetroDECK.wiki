@@ -11,14 +11,14 @@ THIS PAGE IS NOT FINISHED!
 
 ## Developers: 
 
-## Collaborators:
-
-### [Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
-
 ## Art, Graphics and Theme Design:
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Other:
+
+# Collaborators:
+
+### [Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
 
 # Credits:
 
