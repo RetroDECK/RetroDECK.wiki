@@ -5,7 +5,7 @@ All information is subject to change and not final
 ## Major features: 0.5.0b
 
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
-> * Added several free assets/fonts for RetroArch, PPSSPP and BlueMSX (libretro)
+> * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX (libretro)
 > * New Emulator: CEMU for the WiiU
 > * Added new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * Changed the DEFAULT Emulator for the PSX: Libretro-Swanstation Core
@@ -26,7 +26,6 @@ All information is subject to change and not final
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
 > * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
-> * Updated XEMU configurations and added its (free) assets
 > * All themes updated to their latest version.
 > * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
 
