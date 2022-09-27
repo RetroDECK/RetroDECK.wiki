@@ -7,13 +7,13 @@ THIS PAGE IS NOT FINISHED!
 
 ## Project owner & Creator:
 
-[XargonWan](https://github.com/XargonWan)
+### [XargonWan](https://github.com/XargonWan)
 
 ## Developers: 
 
 ## Collaborators:
 
-[Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
+### [Leon Styhre](https://gitlab.com/leonstyhre) of ES-DE 
 
 ## Art & Graphics:
 
