@@ -26,7 +26,7 @@ THIS PAGE IS NOT FINISHED!
 ## Contributors:
 
 # Special Thanks:
- We want give special thanks 
+ We want give special thanks to: 
 * Our Patreons that keeps the build servers running
 * All people that have put both time and money into emulation projects
 * All the users who help others with support, guidance and good spirit.
