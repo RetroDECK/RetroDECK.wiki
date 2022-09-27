@@ -27,8 +27,10 @@ THIS PAGE IS NOT FINISHED!
 
 # Special Thanks:
  We want give special thanks to: 
-* Our Patreons that keeps the build servers running
-* All people that have put both time and money into emulation projects
+* Our Patreons that keeps the build servers running and provide feedback.
+* All people that have put both time and money into emulation projects.
 * All the users who help others with support, guidance and good spirit.
+* All the users who help with testing and reporting issues.
+* All the community creators who creates various art and assets for the community.
 
 You are the once that makes this project possible.
