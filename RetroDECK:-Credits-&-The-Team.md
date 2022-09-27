@@ -19,7 +19,7 @@ THIS PAGE IS NOT FINISHED!
 # Collaborators:
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
-Of EmulationStation Desktop Edition
+EmulationStation Desktop Edition
 
 # Credits:
 
