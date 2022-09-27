@@ -68,7 +68,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
 
 ## How is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
->ES-DE and are completely separate projects, but we collaborate to give the best possible user experience.<br>
+>ES-DE and RetroDECK are completely separate projects, but we collaborate to give the best possible user experience.<br>
 >[Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
 
 # RetroDECK questions:
