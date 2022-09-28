@@ -32,3 +32,10 @@ BoilR will show games from other games platforms in your Steam library. It uses 
 _Made by Philipk_
 
 [BoilR on Flathub](https://flathub.org/apps/details/io.github.philipk.boilr)
+
+## Discover Overlay 
+If you use Discord this is a program that adds Discord integration into the Steam Deck's gamemode UI.
+It's already in discover and you need to install Discord as well.
+
+_Made by trigg_ 
+[Discover Overlay](https://trigg.github.io/Discover/)
