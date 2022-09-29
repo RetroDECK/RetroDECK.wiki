@@ -19,7 +19,7 @@ Bottom: A<br>
 ### Nintendo Layout
 Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. <br>
 
-Nintendo button layout:
+Nintendo - button layout:
 
 Top: X<br>
 Left: Y<br>
@@ -29,9 +29,10 @@ Bottom: B<br>
 **Example:**<br>
 So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button on the Steam Deck so button B.
 
-### Sony PlayStation Layout.
+### Sony PlayStation Layout
 The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 
+Sony PlayStation - button layout:<br>
 Top: Triangle<br>
 Left: Square<br>
 Right: Circle<br>
