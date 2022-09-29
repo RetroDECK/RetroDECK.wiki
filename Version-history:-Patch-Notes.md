@@ -1,6 +1,5 @@
 # 0.5.0b (Planned - currently in development)
 
-The b stands for BETA
 All information is subject to change and not final
 
 ## Major features: 0.5.0b
