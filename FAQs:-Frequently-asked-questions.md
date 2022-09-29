@@ -80,7 +80,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 ### When does the version 1.0 of RetroDECK come out?
 > Some time in the future.
 
-### Why are games call ROMs?
+## Why are games call ROMs?
 > ROM stands for "Read Only Memory" and was a common method to store games.<br> 
 > The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
 > Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
