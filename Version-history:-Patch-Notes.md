@@ -26,7 +26,7 @@ All information is subject to change and not final
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
 > * Updated RetroArch and all cores from 1.10.2 to 1.10.3
 > * Updated all the standalone emulators to their latest stable releases
-> * All themes updated to their latest version.
+> * All included themes updated to their latest version.
 > * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
 
 
