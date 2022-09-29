@@ -5,6 +5,8 @@ If you are unsure how to install the controller layout please check Step 3 on th
 
 Please note that these layouts are based on the physical buttons of the Steam Deck and not the emulators controller of the corresponding  game system.
 
+## Different controller layouts in games
+
 ### Xbox layout - Steam Deck 
 The Steam Deck uses the Xbox button layout as it's physical buttons.
 
