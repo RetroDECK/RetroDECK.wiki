@@ -40,10 +40,10 @@ Server Hosting & Administration
 # Additional credits:
 
 ### MorGuux
-Made the RetroDECK - steamdb graphics
+Made the RetroDECK steamdb graphics for the old logo
 
 ### Pixelguin
-Made the new logo
+Made the new logo and steamdb graphics
 
 # Special Thanks:
  We want give special thanks to: 
