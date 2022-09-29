@@ -8,8 +8,7 @@ Please note that these layouts are based on the physical buttons of the Steam De
 ### Xbox layout - Steam Deck 
 The Steam Deck uses the Xbox button layout as it's physical buttons.
 
-Xbox/Steam Deck button layout:
-
+**Xbox/Steam Deck button layout:**<br>
 Top: Y<br>
 Left: X<br>
 Right: B<br>
@@ -19,8 +18,7 @@ Bottom: A<br>
 ### Nintendo Layout
 Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. <br>
 
-Nintendo - button layout:
-
+**Nintendo - button layout:**<br>
 Top: X<br>
 Left: Y<br>
 Right: A<br>
@@ -32,7 +30,7 @@ So if you are emulating a Nintendo game that calls for the button A to be presse
 ### Sony PlayStation Layout
 The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 
-Sony PlayStation - button layout:<br>
+**Sony PlayStation - button layout:**<br>
 Top: Triangle<br>
 Left: Square<br>
 Right: Circle<br>
