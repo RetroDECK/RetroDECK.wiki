@@ -31,7 +31,7 @@ THIS PAGE IS NOT FINISHED AND IS A WORK IN PROGRESS!<br>
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 EmulationStation Desktop Edition
 
-### Gabeboii
+### [Gabeboii](https://github.com/gabeeeboii)
 Webmaster
 
 ### Draco
