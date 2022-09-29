@@ -16,7 +16,8 @@ THIS PAGE IS NOT FINISHED AND IS A WORK IN PROGRESS!<br>
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 
 ## Community Management
-### Atari 
+### [Atari](https://github.com/Hew-ux)
+Also part of the [Batocera project](https://batocera.org/). 
 
 ## Information & Communication
 ### [Lazorne](https://github.com/Lazorne)
