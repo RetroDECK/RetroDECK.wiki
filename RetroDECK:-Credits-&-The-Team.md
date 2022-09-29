@@ -42,6 +42,9 @@ Server Hosting & Administration
 ### MorGuux
 Made the RetroDECK - steamdb graphics
 
+### Pixelguin
+Made the new logo
+
 # Special Thanks:
  We want give special thanks to: 
 * Our [Patreons](https://www.patreon.com/RetroDECK) that keeps the build servers running and provide feedback.
