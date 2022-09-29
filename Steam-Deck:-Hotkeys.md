@@ -1,7 +1,49 @@
+# Hotkey Information
 Be sure to have the official controller layout for RetroDECK made by Xargon selected, if not some hotkeys will not function correctly.
 
-If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page [Installation and updates: Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck).
+If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[Installation and updates: Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Installation-and-updates:-Steam-Deck)
 
+Please note that these layouts are based on the physical buttons of the Steam Deck and not the emulators controller of the corresponding  game system.
+
+### Xbox layout - Steam Deck 
+The Steam Deck uses the Xbox button layout as it's physical buttons.
+
+Xbox/Steam Deck button layout:
+
+Top: Y<br>
+Left: X<br>
+Right: B<br>
+Bottom: A<br>
+
+
+### Nintendo Layout
+Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. <br>
+
+Nintendo button layout:
+
+Top: X<br>
+Left: Y<br>
+Right: A<br>
+Bottom: B<br>
+
+**Example:**<br>
+So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button on the Steam Deck so button B.
+
+### Sony PlayStation Layout.
+The Sony PlayStation uses it's icon glyphs to represent it's buttons.
+
+Top: Triangle<br>
+Left: Square<br>
+Right: Circle<br>
+Bottom: Cross<br>
+
+**Example:**<br>
+So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
+
+## Everything is customizable
+You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller Layout profile and make your own to better suit your needs. But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
+
+# Hotkeys
 
 ## RetroArch
 L3+R3 = RetroArch menu<br/>
