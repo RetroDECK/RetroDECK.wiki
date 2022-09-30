@@ -69,14 +69,6 @@ The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
 3. Login to your screenscraper account inside RetroDECK and start scraping. 
 4. Look at your nice pretty games.
 
-## Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!
-You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
-You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
-
-## Help! My system storage ran out!
-Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
-
-### But I still want them!
-
-Delete something else or buy more storage.
- 
+Also read:
+1. [Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-i-got-some-weird-error-message-after-scraping-in-a-foreign-language-from-screenscraperfr-and-its-scary)
+2. [Help! My system storage ran out after scraping!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-my-system-storage-ran-out-after-scraping) 
