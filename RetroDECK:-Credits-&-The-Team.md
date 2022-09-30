@@ -25,7 +25,7 @@ Also part of the [Batocera project](https://batocera.org/).
 ## Developers & Testers
 ### RavenKilit
 
-### IceNine451
+### [IceNine451](https://github.com/icenine451)
 
 # Collaborators
 
