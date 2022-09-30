@@ -1,23 +1,65 @@
 # Getting started 
 
-This a short guide to how to get started RetroDECK
+This a guide to how to get started RetroDECK
 
+[What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
-## Step 0: Prerequisites
+WORK IN PROGRESS
 
+# Step 0: Prerequisites
+
+## What do I need?
 You need the following things before you start this guide.
 
 * First read up on the [FAQs page: Do you include any games, firmware or BIOS?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#do-you-include-any-games-firmware-or-bios)
 * Have related BIOS & Firmware ready
 * Have backup rom files of the games you want to play ready
 
-## Step 1: Installation 
+# Step 1: Installation 
 
-* Read the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
+## Steam Deck - Installation<br>
+Read the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
+Note that `Step 2: BIOS & Firmware` and `Step 3: ROMs` of this guide needs to be done in desktop mode.
 
-## Step 2: BIOS & Firmware
-* Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
-* The BIOS & Firmware files go into the ~/retrodeck/bios/ 
+# Step 2: BIOS & Firmware
 
-**Example:**
-You have a BIOS for the PSX called exampleBIOSPSX.bin, you just put that file into the ~/retrodeck/bios/ 
+## Information
+Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
+
+* The BIOS & Firmware files go into the `~/retrodeck/bios/` directory <br>
+
+
+**Example:**<br>
+You have a BIOS for the PSX called `exampleBIOSPSX.bin`, you just put that file into the `~/retrodeck/bios/` 
+
+# Step 3: ROMs 
+
+## On ROMs
+Rom files needs to be put in their corresponding system directory inside the `roms` folder.<br>
+Note that the `roms` folder location can be different depending on where you choose to put it during the installation process. The following options are available during the installation:
+
+### **Choice: Internal**<br>
+If during the installation of RetroDECK you choose the Internal option for the ROMS folder:<br>
+The roms folder is here:`~/retrodeck/bios/` 
+
+### **Choice: SDCard**<br>
+If during the installation of RetroDECK you choose the SDCard option for the ROMS folder:<br>
+The roms folder is here: `<sdcard>/retrodeck/roms`<br>
+
+(Please note that the `<sdcard>` is an example and not called so inside your Linux/SteamOS system but rather your unique per SDCard ID number).<br>
+
+## Let's get started on ROMS:
+
+* Read up on [Emulators: Folders & File extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators:-Folders-&-File-extensions) to see what folder each system has. 
+* Put the corresponding roms inside the corresponding system folder
+
+**Example:**<br>
+You have an example NES game caleld `ExampleNESGame.nes`, you put that game into the `/retrodeck/roms/nes` folder.
+
+# Step 4: Playing the ROMs
+
+## Steam Deck - Gamemode
+Return to gamemode on the Steam Deck and start up RetroDECK. Now the systems you put rom files for should be shown and be able to be played. 
+
+**Example:**<br>
+The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
