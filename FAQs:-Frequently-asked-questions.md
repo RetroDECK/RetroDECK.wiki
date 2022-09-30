@@ -142,8 +142,8 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
 
-## I got some weird error message after scraping in a foreign language from screenscraper.fr!
-The error message mentions something about Quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
+## I got some weird error message about quota after scraping in a foreign language from screenscraper.fr!
+The error message mentions something about quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
 You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
 
 ### The error message says something about server or service
