@@ -70,5 +70,5 @@ The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
 4. Look at your nice pretty games.
 
 Also read:
-1. [Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-i-got-some-weird-error-message-after-scraping-in-a-foreign-language-from-screenscraperfr-and-its-scary)
-2. [Help! My system storage ran out after scraping!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-my-system-storage-ran-out-after-scraping) 
+* [Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-i-got-some-weird-error-message-after-scraping-in-a-foreign-language-from-screenscraperfr-and-its-scary)
+* [Help! My system storage ran out after scraping!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-my-system-storage-ran-out-after-scraping) 
