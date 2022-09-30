@@ -6,6 +6,9 @@
 ## Do you include any games, firmware or BIOS?
 > No, this can never be done for legal reasons.
 
+### Can you at least point me towards where I can get them?
+> No
+
 ## Flatpak, what is it?
 
 > Retrodeck IS a flatpak so, what is a flatpak?<br/>
