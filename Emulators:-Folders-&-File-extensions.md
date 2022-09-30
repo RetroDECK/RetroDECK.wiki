@@ -5,7 +5,8 @@
 Here is a list of each systems supported file exstensions and the path where to put the roms.
 
 **NOTE:**<br>
-For the Steam Deck the `roms` folder location depends on where you choose to install the roms folder during the RetroDECK installation process it's either on the internal storage: `~/retrodeck/roms` or the SDCard: `<sdcard>/retrodeck/roms`<br>
+For the Steam Deck the `roms` folder location depends on where you choose to install the roms folder during the RetroDECK installation process.<br> 
+It's either on the internal storage: `~/retrodeck/roms` or the SDCard: `<sdcard>/retrodeck/roms`<br>
 
 
 [What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
