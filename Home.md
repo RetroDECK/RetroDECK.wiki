@@ -8,7 +8,8 @@ Use the side bar to select the desired page.
 
 **This wiki is currently under construction!**
 
-
+## How do I start using RetroDECK?
+Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
 
 ## RetroDECK is currently in active development and not a full release!
 - What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that breaks, change, ad or remove features until we have a more stable codebase past the 1.0 version stable release.
@@ -38,6 +39,3 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 - Or just help us by doing bug reports on all the issues you find (please check old issues first before submitting a new one).
 - By joining the ✨-new-helpers-start-here channel on [Discord](discord.gg/Dz3szYsP8g) and keeping an eye on the [issues](https://github.com/XargonWan/RetroDECK/issues) tab as well as the [Roadmap](https://github.com/XargonWan/RetroDECK/milestones) tab, you can be up to speed on the latest developments on RetroDECK.
 - We have a [Patreon](https://www.patreon.com/RetroDECK) page if you want to help us keep our build servers running or just buy us a beverage.
-
-## How do I start using RetroDECK?
-Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
