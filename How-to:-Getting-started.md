@@ -2,8 +2,6 @@
 
 This is a guide on how to get started with RetroDECK
 
-)
-
 # Step 0: Prerequisites
 
 ## What do I need?
@@ -12,7 +10,7 @@ You need the following things before you start this guide.
 1. First read up on the FAQs pages: <br>
 [Do you include any games, firmware or BIOS?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#do-you-include-any-games-firmware-or-bios)<br>
 [Where can I get them?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#can-you-at-least-point-me-towards-where-i-can-get-them)<br>
-[What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean
+[What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 2. Have related BIOS & Firmware ready
 3. Have backup rom files of the games you want to play ready
 
