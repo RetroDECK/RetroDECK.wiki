@@ -13,7 +13,7 @@ You need the following things before you start this guide.
 2. Have related BIOS & Firmware ready
 3. Have backup rom files of the games you want to play ready
 
-# Step 1: Installation 
+# Step 1: Installation & Configuration
 
 ## Steam Deck - Installation<br>
 Read and follow the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
