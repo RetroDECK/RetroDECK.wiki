@@ -1,6 +1,6 @@
 # Getting started 
 
-This a guide to how to get started RetroDECK
+This is a guide on how to get started with RetroDECK
 
 [What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
