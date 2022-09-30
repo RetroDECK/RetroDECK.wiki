@@ -1,5 +1,5 @@
 # General information
-The goal is to add more emulators/cores over course of the development cycle.
+The goal is to add more emulators/cores over course of the development cycle.<br>
 Please note that RetroDECK is still under development and some emulators might not be configured properly. 
 
 # RetroArch
