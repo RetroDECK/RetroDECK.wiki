@@ -64,6 +64,7 @@ The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
 
 # Step 5: Making the games "pretty"
 
+Do the following:
 1. Make an account on https://www.screenscraper.fr/
 2. Read up on scraping on the [ES-DE Guide](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-User-Guide#scraping-and-editing-roms-metadata-images-etc)
 3. Login to your screenscraper account inside RetroDECK and start scraping. 
