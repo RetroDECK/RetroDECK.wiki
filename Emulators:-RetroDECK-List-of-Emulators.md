@@ -1,7 +1,9 @@
-# RetroArch
-
-RetroArch cores that are included in RetroDECK the goal is to add more emulators/cores over time.
+# General information
+The goal is to add more emulators/cores over course of the development cycle.
 Please note that RetroDECK is still under development and some emulators might not be configured properly. 
+
+# RetroArch
+The following RetroArch cores are included in RetroDECK:
 
 `2048_libretro`<br>
 `3dengine_libretro`<br>
