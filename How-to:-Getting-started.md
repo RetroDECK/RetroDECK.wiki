@@ -18,7 +18,10 @@ You need to meet the following prerequisites before you start following this gui
 # Step 1: Installation & Configuration
 
 ## Steam Deck - Installation<br>
-Read and follow the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
+Read and follow the:
+
+* [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
+
 Note that `Step 2: BIOS & Firmware` and `Step 3: ROMs` of this guide needs to be done in desktop mode.
 
 # Step 2: BIOS & Firmware
