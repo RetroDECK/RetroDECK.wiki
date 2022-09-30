@@ -142,6 +142,17 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
 
+## Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!
+You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
+You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
+
+## Help! My system storage ran out after scraping!
+Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
+
+### But I still want them!
+
+Delete something else or buy more storage.
+
 
 # Emulation & Games questions:
 
