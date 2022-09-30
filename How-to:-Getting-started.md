@@ -19,8 +19,8 @@ For this guide we will use an example game for the Nintendo Entertainment System
 * Read the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
 
 ## Step 2: BIOS & Firmware
-Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
-The BIOS & Firmware files go into the ~/retrodeck/bios/ 
+* Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
+* The BIOS & Firmware files go into the ~/retrodeck/bios/ 
 
 **Example:**
 You have a BIOS for the PSX called exampleBIOSPSX.bin, you just put that file into the ~/retrodeck/bios/ 
