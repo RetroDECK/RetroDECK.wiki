@@ -5,7 +5,7 @@ This is a guide on how to get started with RetroDECK
 # Step 0: Prerequisites
 
 ## What do I need?
-You need to meet the following prerequisites before you starting this guide:
+You need to meet the following prerequisites before you start following this guide:
 
 * You need to have a device to install RetroDECK on (we currently only support the Steam Deck).
 * Read up on the FAQs pages: <br>
