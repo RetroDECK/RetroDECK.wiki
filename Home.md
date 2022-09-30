@@ -27,7 +27,7 @@ The long term vision and goals of the project is ONE application to manage your 
 - Easy to manage your collections of roms, mods and romhacks.
 - Should be secure, safe and stable.
 - Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
-- Should provide a "Batocera-like" experience without leaving your desktop.
+- Should provide a "Batocera-like" experience without you having to exit your desktop.
 
 
 ## Can I contribute to the project?
