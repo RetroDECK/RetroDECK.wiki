@@ -37,22 +37,23 @@ Rom files needs to be put in their corresponding system directory inside the `ro
 Note that the `roms` folder location can be different depending on where you choose to put it during the installation process. The following options are available during the installation:
 
 ### **Choice: Internal**<br>
-If during the installation of RetroDECK you choose the Internal option for the ROMS folder:<br>
+If during the installation of RetroDECK you choose the Internal option for the roms folder:<br>
 The roms folder is:`~/retrodeck/bios/` 
 
 ### **Choice: SDCard**<br>
-If during the installation of RetroDECK you choose the SDCard option for the ROMS folder:<br>
+If during the installation of RetroDECK you choose the SDCard option for the roms folder:<br>
 The roms folder is: `<sdcard>/retrodeck/roms`<br>
 
 (Please note that the `<sdcard>` is an example and not called so inside your Linux/SteamOS system but rather your unique per SDCard ID number).<br>
 
-## Let's get started on ROMS:
+## Let's get started on ROMs:
 
 Read up on [Emulators: Folders & File extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators:-Folders-&-File-extensions) to see what folder each system has. 
 * Put the corresponding roms inside the corresponding system folder
 
 **Example:**<br>
-You have an example NES game called `ExampleNESGame.nes`, you put that game into the `/retrodeck/roms/nes` folder.
+You have an example ROM file backup of a NES game called `ExampleNESGame.nes` <br>
+You have to put that game into the `/retrodeck/roms/nes` folder.
 
 # Step 4: Playing the ROMs
 
