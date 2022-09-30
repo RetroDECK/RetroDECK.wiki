@@ -5,9 +5,8 @@ This is a guide on how to get started with RetroDECK
 # Step 0: Prerequisites
 
 ## What do I need?
-You need the following things before you start this guide.
-
-* A device to install RetroDECK on (we currently only support the Steam Deck).
+You need the following things before you start this guide and you need to have a device to install RetroDECK on (we currently only support the Steam Deck).
+ 
 * First read up on the FAQs pages: <br>
 [Do you include any games, firmware or BIOS?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#do-you-include-any-games-firmware-or-bios)<br>
 [Where can I get them?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#can-you-at-least-point-me-towards-where-i-can-get-them)<br>
