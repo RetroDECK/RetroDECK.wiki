@@ -28,7 +28,7 @@ Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-
 
 
 **Example:**<br>
-You have a BIOS for the PSX called `exampleBIOSPSX.bin`, you just put that file into the `~/retrodeck/bios/` 
+You have a BIOS for the PSX called `exampleBIOSPSX.bin`, you just put that file into the `~/retrodeck/bios/` folder.
 
 # Step 3: ROMs 
 
