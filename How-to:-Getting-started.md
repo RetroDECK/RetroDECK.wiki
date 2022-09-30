@@ -52,7 +52,7 @@ Read up on [Emulators: Folders & File extensions](https://github.com/XargonWan/R
 * Put the corresponding roms inside the corresponding system folder
 
 **Example:**<br>
-You have an example ROM file backup of a NES game called `ExampleNESGame.nes` <br>
+You have an example NES game called `ExampleNESGame.nes` <br>
 You have to put that game into the `/retrodeck/roms/nes` folder.
 
 # Step 4: Playing the ROMs
