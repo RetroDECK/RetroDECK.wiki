@@ -63,7 +63,7 @@ Return to gamemode on the Steam Deck and start up RetroDECK. Now the systems you
 **Example:**<br>
 The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
 
-# Step 5: Making the games "pretty"
+# Step 5: Making the games "pretty" with videos, images and art.
 
 Do the following:
 1. Make an account on https://www.screenscraper.fr/
