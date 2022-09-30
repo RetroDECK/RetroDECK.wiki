@@ -9,7 +9,7 @@ Use the side bar to select the desired page.
 **This wiki is currently under construction!**
 
 ## How do I start using RetroDECK?
-Please read the [Installation and update instructions for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
+Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
 
 ## RetroDECK is currently in active development and not a full release!
 - What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that breaks, change, ad or remove features until we have a more stable codebase past the 1.0 version stable release.
