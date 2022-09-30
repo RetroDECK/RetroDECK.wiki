@@ -72,5 +72,5 @@ Do the following:
 4. Look at your nice pretty games.
 
 Also read:
-* [Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-i-got-some-weird-error-message-after-scraping-in-a-foreign-language-from-screenscraperfr-and-its-scary)
-* [Help! My system storage ran out after scraping!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#help-my-system-storage-ran-out-after-scraping) 
+* [I got some weird error message after scraping in a foreign language from screenscraper.fr](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-got-some-weird-error-message-after-scraping-in-a-foreign-language-from-screenscraperfr)
+* [My system storage ran out after scraping!](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#my-system-storage-ran-out-after-scraping) 
