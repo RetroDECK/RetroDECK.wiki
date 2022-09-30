@@ -11,9 +11,6 @@ You need the following things before you start this guide.
 * Have related BIOS & Firmware ready
 * Have backup rom files of the games you want to play ready
 
-Note:
-For this guide we will use an example game for the Nintendo Entertainment System (NES). 
-
 ## Step 1: Installation 
 
 * Read the [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)
