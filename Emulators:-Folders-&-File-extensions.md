@@ -2,7 +2,7 @@
 
 **Disclaimer: This list is a work in progress and might contain errors**
 
-Here is a list of each systems supported file exstensions and the path to the folder where to put the roms.
+What follows is a list of each systems supported file extensions and the path to the folder where to put the roms.
 
 **NOTE: Steam Deck**<br>
 For the Steam Deck the `roms` folder location depends on where you choose to install the roms folder during the RetroDECK installation process.<br> 
