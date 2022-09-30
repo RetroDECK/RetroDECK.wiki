@@ -50,7 +50,7 @@ The roms folder is here: `<sdcard>/retrodeck/roms`<br>
 
 ## Let's get started on ROMS:
 
-* Read up on [Emulators: Folders & File extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators:-Folders-&-File-extensions) to see what folder each system has. 
+Read up on [Emulators: Folders & File extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators:-Folders-&-File-extensions) to see what folder each system has. 
 * Put the corresponding roms inside the corresponding system folder
 
 **Example:**<br>
