@@ -38,6 +38,7 @@ You have a BIOS for the PSX called `exampleBIOSPSX.bin`, you just put that file 
 # Step 3: ROMs 
 
 ## On ROMs
+[Trivia: Why are games called ROMs ](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-are-games-call-roms)<br>
 Rom files needs to be put in their corresponding system directory inside the `roms` folder.<br>
 Note that the `roms` folder location can be different depending on where you choose to put it during the installation process. The following options are available during the installation:
 
@@ -50,7 +51,7 @@ If during the installation of RetroDECK you choose the SDCard option for the rom
 The roms folder is: `<sdcard>/retrodeck/roms`<br>
 
 (Please note that the `<sdcard>` is an example and not called so inside your Linux/SteamOS system but rather your unique per SDCard ID number).<br>
-[Trivia: Why are games called ROMs ](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-are-games-call-roms)
+
 
 ## Let's get started on ROMs:
 
