@@ -11,7 +11,7 @@ WORK IN PROGRESS
 ## What do I need?
 You need the following things before you start this guide.
 
-* First read up on the [FAQs page: Do you include any games, firmware or BIOS?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#do-you-include-any-games-firmware-or-bios)
+* First read up on the [FAQs page: Do you include any games, firmware or BIOS?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#do-you-include-any-games-firmware-or-bios) & [Where can I get them](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#can-you-at-least-point-me-towards-where-i-can-get-them)
 * Have related BIOS & Firmware ready
 * Have backup rom files of the games you want to play ready
 
