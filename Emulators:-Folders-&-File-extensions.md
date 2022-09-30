@@ -1,4 +1,4 @@
-# Supported file extenstions
+# General information
 
 **Disclaimer: This list is a work in progress and might contain errors**
 
