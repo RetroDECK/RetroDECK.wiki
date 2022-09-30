@@ -1,6 +1,7 @@
 # RetroArch
 
-RetroArch cores that are included in RetroDECK:
+RetroArch cores that are included in RetroDECK the goal is to add more emulators/cores over time.
+Please note that RetroDECK is still under development and some emulators might not be configured properly. 
 
 `2048_libretro`<br>
 `3dengine_libretro`<br>
@@ -174,3 +175,15 @@ RetroArch cores that are included in RetroDECK:
 `xrick_libretro`<br>
 `yabasanshiro_libretro`<br>
 `yabause_libretro`<br>
+
+# Standalone Emulators
+The following standalone emulators are included
+
+## Yuzu (Switch)
+## Citra (3DS)
+## PCSX2 (PS2)
+## Dolphin (GameCube/Wii)
+## Xemu (XBOX)
+## MelondDS (DS)
+## RPCS3 (PS3)
+## PPSSPP (PSP)
