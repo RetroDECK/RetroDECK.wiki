@@ -61,3 +61,22 @@ Return to gamemode on the Steam Deck and start up RetroDECK. Now the systems you
 
 **Example:**<br>
 The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
+
+# Step 5: Making the games "pretty"
+
+1. Make an account on https://www.screenscraper.fr/
+2. Read up on scraping on the [ES-DE Guide](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-User-Guide#scraping-and-editing-roms-metadata-images-etc)
+3. Login to your screenscraper account inside RetroDECK and start scraping. 
+4. Look at your nice pretty games.
+
+## Help! I got some weird error message after scraping in a foreign language from screenscraper.fr and it's scary!
+You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
+You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
+
+## Help! My system storage ran out!
+Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
+
+### But I still want them!
+
+Delete something else or buy more storage.
+ 
