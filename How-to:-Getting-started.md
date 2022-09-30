@@ -4,8 +4,6 @@ This a guide to how to get started RetroDECK
 
 [What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
-WORK IN PROGRESS
-
 # Step 0: Prerequisites
 
 ## What do I need?
