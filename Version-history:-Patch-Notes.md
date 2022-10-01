@@ -4,6 +4,7 @@ All information is subject to change and not final
 
 ## Major features: 0.5.0b
 
+> * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
 > * Added a new Emulator: CEMU for the WiiU
