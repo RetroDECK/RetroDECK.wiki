@@ -1,5 +1,6 @@
 # On themes
 
+## How to switch between themes?
 * On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 
 ## How do I add additional themes?
