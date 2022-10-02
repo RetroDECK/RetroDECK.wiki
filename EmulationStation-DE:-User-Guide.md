@@ -74,7 +74,7 @@ In the metadata editor, you can modify the metadata, scrape for game info and me
 [Other scraper settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings)
 
 
-## Media, Video and slideshow settings
+## Media, video, themes and slideshow settings
 
 ### Video screensaver settings
 Options specific to the video screensaver.<br>
@@ -87,3 +87,7 @@ Settings for the media viewer that is accessible from the gamelist views.<br>
 ### Slideshow screensaver settings
 Options specific to the slideshow screensaver.<br>
 [Slideshow screensaver settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#slideshow-screensaver-settings)
+
+### Theme settings
+Tells you how to use themes.<br>
+[Themes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes)
