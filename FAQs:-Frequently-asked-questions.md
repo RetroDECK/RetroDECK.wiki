@@ -62,7 +62,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
->Maybe in the future, you can try to run the software right now if you download it from flathub. But the experience might not be that great. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. 
+>Technically it is working, but the user experience might not be that great and could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. 
 
 ## Will you support other SteamOS based hand held devices?
 >Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
