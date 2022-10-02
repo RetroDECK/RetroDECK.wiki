@@ -9,6 +9,12 @@ RetroDECK uses [ES-DE](https://www.es-de.org) for its frontend so any theme that
 
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory).  You can switch to your downloaded theme by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select it.
 
+## FAQs: Frequently asked questions on Themes
+
+["Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-does-the-theme-i-am-using-not-work-or-why-does-the-layout-look-broken-black-screen-with-blue-text)
+
+[Why does the theme layout look squished?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-does-the-theme-layout-look-squished)
+
 # RetroDECK: Included Themes
 
 The themes listed below are included by default in RetroDECK.
@@ -79,10 +85,3 @@ Modern-DE is based on ES-Theme-Switch for RetroPie, a light weight Switch inspir
 Source: [Modern-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE)<br>
 Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
 Inspired by: [ES-Theme-Switch](https://github.com/lilbud/es-theme-switch) 
-
-
-# FAQs: Frequently asked questions
-
-["Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-does-the-theme-i-am-using-not-work-or-why-does-the-layout-look-broken-black-screen-with-blue-text)
-
-[Why does the theme layout look squished?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-does-the-theme-layout-look-squished)
