@@ -25,7 +25,7 @@ All information is subject to change and not final
 > For the full ES-DE patch notes follow these links:<br>
 > [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
-> * Updated RetroArch, all cores and added cores from 1.10.2 to 1.11.0<br>
+> * Updated RetroArch, updated all cores and added new cores from 1.10.2 to 1.11.0<br>
 > [1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
 > [1.11.0 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest stable releases
