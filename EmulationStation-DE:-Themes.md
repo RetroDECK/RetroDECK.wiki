@@ -32,6 +32,24 @@ The themes listed below are included by default in RetroDECK.
 * Ported from: https://github.com/20GotoTen/es-theme-retrofix (originally created by [20GotoTen](https://github.com/20GotoTen))
 * Ported by: [anthonycaccese](https://github.com/anthonycaccese)
 
+## Slate-DE
+
+| System View | Gamelist View |
+|----|----|
+| ![rd-SlateDE-SystemView](https://user-images.githubusercontent.com/1454947/193464197-14cb8c12-77ea-4b8b-965f-fa51a5d004b9.jpeg) | ![rd-SlateDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464213-b73f18a3-840d-4cab-bac2-268bc51fbc03.jpeg) |
+
+* Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE
+* Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
+
+## Modern-DE
+
+| System View | Gamelist View |
+|----|----|
+| ![rd-ModernDE-SystemView](https://user-images.githubusercontent.com/1454947/193464329-938c5b68-6ae9-4ab6-8ac7-e7312e9698c5.jpeg) | ![rd-ModernDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464333-890444ed-dd85-4322-8056-c3be8df6cad2.jpeg) |
+
+* Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE
+* Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
+
 # Adding Additional Themes
 
 * RetroDECK uses [ES-DE](https://www.es-de.org) for its frontend so any theme that is compatible with ES-DE can also be used with RetroDECK
