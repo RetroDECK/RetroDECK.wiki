@@ -12,7 +12,7 @@ Use the side bar to select the desired page.
 Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
 
 ## RetroDECK is currently in active development and not a full release!
-- What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that breaks, change, ad or remove features until we have a more stable codebase past the 1.0 version stable release.
+- What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that change, ad or remove features until on the road towards 1.0 version release.
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time towards the goal of a version 1.0 stable release. Please check the [Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information. 
 - RetroDECK as of pre 1.0 development only officially supports the Steam Deck hardware with SteamOS installed for more information see the related questions on the wiki [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions).
 - The "b" in the versioning stands for BETA.
@@ -23,11 +23,10 @@ The long term vision and goals of the project is ONE application to manage your 
 - Already configured and should just work with your games.
 - Has disaster recovery and multi device support: with cloud saves and syncs.
 - Easy to install with one click installation.
-- Easy to use and provide a "Console-like" user experience. 
+- Easy to use and provide a "Console-like / Batocera-like" featured user experience. 
 - Easy to manage your collections of roms, mods and romhacks.
 - Should be secure, safe and stable.
 - Should be plug and play and fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house. Just dock into the TV and get going!
-- Should provide a "Batocera-like" featured experience without you having to exit your desktop.
 
 
 ## Can I contribute to the project?
