@@ -56,7 +56,7 @@ Slate-DE is based on the community created theme "recalbox-multi" for Recalbox.
 |----|----|
 | ![rd-ModernDE-SystemView](https://user-images.githubusercontent.com/1454947/193464329-938c5b68-6ae9-4ab6-8ac7-e7312e9698c5.jpeg) | ![rd-ModernDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464333-890444ed-dd85-4322-8056-c3be8df6cad2.jpeg) |
 
-Modern-DE is tries to be as close to a Nintendo Switch like experience as possible. 
+Modern-DE is tries to be a very light Nintendo Switch like experience.  
 
 * Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE
 * Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
