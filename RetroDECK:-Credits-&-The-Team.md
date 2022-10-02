@@ -8,10 +8,11 @@ If you feel you have contributed to the project but lacks mention, please contac
 ## Project Owner & Creator
 
 ### [XargonWan](https://github.com/XargonWan)
-Is one of the founding members of [AmberELEC](https://amberelec.org/)
+Is one of the founding members and admin on [AmberELEC](https://amberelec.org/)
 
 ## Art, Graphics and Theme Design:
 ### [anthonycaccese](https://github.com/anthonycaccese/)
+Is a theme creator on [AmberELEC](https://amberelec.org/)
 
 ## Community Management
 ### [Atari](https://github.com/Hew-ux)
@@ -22,6 +23,7 @@ Is part of the [Batocera](https://batocera.org/) project.
 
 ## Developers & Testers
 ### RavenKilit
+Is one of the developers of [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
 
