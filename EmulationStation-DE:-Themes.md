@@ -42,7 +42,7 @@ Alekfull NX was inspired by the straightforward and intuitive interface of the N
 
 Source: [Alekfull NX (Light)](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light)<br>
 Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
-Ported from: [Alekfull-NX](https://github.com/fagnerpc/Alekfull-NX)<br>
+Ported from: [Alekfull-NX for Batocera](https://github.com/fagnerpc/Alekfull-NX)<br>
 Original creator: [fagnerpc](https://github.com/fagnerpc)
 
 ## Retrofix Revisited
@@ -56,7 +56,7 @@ Retrofix Revisited is a theme where the goal is to showcase that the art of vide
 
 Source: [Retrofix Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie)<br>
 Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
-Ported from: [ES Theme Retrofix](https://github.com/20GotoTen/es-theme-retrofix)<br>
+Ported from: [ES Theme Retrofix for Batocera](https://github.com/20GotoTen/es-theme-retrofix)<br>
 Original creator: [20GotoTen](https://github.com/20GotoTen)<br>
 
 
