@@ -54,7 +54,7 @@ Original creator: [fagnerpc](https://github.com/fagnerpc)
 **Description:** <br>
 Retrofix Revisited is a theme where the goal is to showcase that the art of video games can be more interesting than the games themselves.
 
-Source: [Retrofix Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) 
+Source: [Retrofix Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie)<br>
 Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
 Ported from: [ES Theme Retrofix](https://github.com/20GotoTen/es-theme-retrofix)<br>
 Original creator: [20GotoTen](https://github.com/20GotoTen)<br>
