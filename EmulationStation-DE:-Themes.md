@@ -15,7 +15,6 @@ The themes listed below are included by default in RetroDECK.
 Art Book Next is a theme that tries to emulate the feeling of flipping trough your game library as if they where pages of a coffee table book.
 
 Source: [Art Book Next on Github](https://github.com/anthonycaccese/art-book-next-retropie)<br>
-
 Created by: [anthonycaccese](https://github.com/anthonycaccese)
 
 ## Alekfull NX (Light)
@@ -27,7 +26,6 @@ Created by: [anthonycaccese](https://github.com/anthonycaccese)
 Alekfull NX was inspired by the straightforward and intuitive interface of the Nintendo Switch and offers a similar experience but with a light retro twist.
 
 Source: [Alekfull NX (Light)](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light)<br>
-
 Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
 Ported from: [Alekfull-NX](https://github.com/fagnerpc/Alekfull-NX)<br>
 Original creator: [fagnerpc](https://github.com/fagnerpc)
@@ -41,7 +39,6 @@ Original creator: [fagnerpc](https://github.com/fagnerpc)
 Retrofix Revisited is a theme where the goal is to showcase that the art of video games can be more interesting than the games themselves.
 
 Source: [Retrofix Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) 
-
 Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
 Ported from: [ES Theme Retrofix](https://github.com/20GotoTen/es-theme-retrofix)<br>
 Original creator: [20GotoTen](https://github.com/20GotoTen)<br>
@@ -56,7 +53,6 @@ Original creator: [20GotoTen](https://github.com/20GotoTen)<br>
 Slate-DE is based on the community created theme Recalbox-Multi for Recalbox.
 
 Source: [slate-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE) 
-
 Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
 Inspired by: [Recalbox-Multi](https://gitlab.com/recalbox/recalbox-themes/-/tree/master/themes/recalbox-multi) 
 
