@@ -66,7 +66,7 @@ Inspired by: [Recalbox-Multi](https://gitlab.com/recalbox/recalbox-themes/-/tree
 |----|----|
 | ![rd-ModernDE-SystemView](https://user-images.githubusercontent.com/1454947/193464329-938c5b68-6ae9-4ab6-8ac7-e7312e9698c5.jpeg) | ![rd-ModernDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464333-890444ed-dd85-4322-8056-c3be8df6cad2.jpeg) |
 
-Modern-DE is based on ES-Theme-Switch for RetroPie a light weight Switch inspired theme.  
+Modern-DE is based on ES-Theme-Switch for RetroPie, a light weight Switch inspired theme.  
 
 Source: [Modern-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE)<br>
 Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
