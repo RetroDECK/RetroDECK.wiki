@@ -45,5 +45,7 @@ _Made by trigg_
 A Mame and Retrogaming Rom Manager. <br>
 This more complex application allows you to manage and verify your roms. It's already in on flathub and downloadable in Discover.
 
-[JRomManager](https://flathub.org/apps/details/com.github.optyfr.JRomManager)<br>
 _Made by optyfr_
+
+[JRomManager](https://flathub.org/apps/details/com.github.optyfr.JRomManager)<br>
+
