@@ -53,8 +53,11 @@ Retrofix Revisited is a theme that showcase that the art of video games can be m
 |----|----|
 | ![rd-ModernDE-SystemView](https://user-images.githubusercontent.com/1454947/193464329-938c5b68-6ae9-4ab6-8ac7-e7312e9698c5.jpeg) | ![rd-ModernDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464333-890444ed-dd85-4322-8056-c3be8df6cad2.jpeg) |
 
+Modern-DE is tries to be as close to a Nintendo Switch like experience as possible. 
+
 * Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE
 * Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
+* Inspired by: https://github.com/lilbud/es-theme-switch
 
 # Adding Additional Themes
 
