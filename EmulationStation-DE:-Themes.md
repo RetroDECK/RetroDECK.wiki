@@ -32,7 +32,7 @@ Alekfull NX was inspired by the straightforward and intuitive interface of the N
 |----|----|
 | ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) | ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) |
 
-Retrofix Revisited is a theme that showcase that the art of video games can be more interesting than the games themselves.
+Retrofix Revisited is a theme where the goal is to showcase that the art of video games can be more interesting than the games themselves.
 
 * Source: https://github.com/anthonycaccese/retrofix-revisited-retropie
 * Ported from: https://github.com/20GotoTen/es-theme-retrofix (originally created by [20GotoTen](https://github.com/20GotoTen))
