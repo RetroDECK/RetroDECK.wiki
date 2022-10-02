@@ -40,3 +40,10 @@ It's already in on flathub and downloadable in Discover. Note that you need to i
 _Made by trigg_
 
 [Discover Overlay](https://trigg.github.io/Discover/)
+
+## JRomManager
+A Mame and Retrogaming Rom Manager. <br>
+This more complex application allows you to manage and verify your roms. It's already in on flathub and downloadable in Discover.
+
+[JRomManager](https://flathub.org/apps/details/com.github.optyfr.JRomManager)
+_Made by optyfr_
