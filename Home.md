@@ -28,7 +28,7 @@ The long term vision and goals of the project is ONE application to manage your 
 - Should be plug and play.
 - Should be secure, safe and stable.
 - Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
-- Should provide a "Batocera-like" experience without you having to exit your desktop.
+- Should provide a "Batocera-like" featured experience without you having to exit your desktop.
 
 
 ## Can I contribute to the project?
