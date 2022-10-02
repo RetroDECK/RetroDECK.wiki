@@ -7,14 +7,14 @@ Is a great piece of software that allows custom plugins inside Steam Deck's game
 
 _Made by Deckys_
 
-[Deckys Plugin Loader on Github](https://github.com/SteamDeckHomebrew/decky-loader)
+[Plugin Loader](https://github.com/SteamDeckHomebrew/decky-loader)
 
 ## PowerTools 
 If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations. But it requires you to find the knowledge of what setting works best for each game and/or emulator.
 
 _Made by NGnius_
 
-[NGnius PowerTools on Github ](https://github.com/NGnius/PowerTools)
+[PowerTools](https://github.com/NGnius/PowerTools)
 
 
 ## Flips 
@@ -23,7 +23,7 @@ It's already in discover.
 
 _Made by Alcaro_
 
-[Flips on Flathub](https://flathub.org/apps/details/com.github.Alcaro.Flips)
+[Flips](https://flathub.org/apps/details/com.github.Alcaro.Flips)
 
 ## BoilR 
 
@@ -31,7 +31,7 @@ BoilR will show games from other games platforms in your Steam library. It uses 
 
 _Made by Philipk_
 
-[BoilR on Flathub](https://flathub.org/apps/details/io.github.philipk.boilr)
+[BoilR](https://flathub.org/apps/details/io.github.philipk.boilr)
 
 ## Discover Overlay 
 If you use Discord this is a program that adds Discord integration into the Steam Deck's gamemode UI.
