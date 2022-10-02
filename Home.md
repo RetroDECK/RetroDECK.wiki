@@ -23,9 +23,9 @@ The long term vision and goals of the project is ONE application to manage your 
 - Already configured and should just work with your games.
 - Has disaster recovery and multi device support: with cloud saves and syncs.
 - Easy to install with one click installation.
-- Easy to use.
+- Easy to use and provide a "Console-like" user experience. 
 - Easy to manage your collections of roms, mods and romhacks.
-- Should be plug and play
+- Should be plug and play.
 - Should be secure, safe and stable.
 - Should fill the need for a portable retro gaming solution that you can bring on the go to a friends/family/others house and just need to dock into the TV to get going.
 - Should provide a "Batocera-like" experience without you having to exit your desktop.
