@@ -11,8 +11,9 @@ The themes listed below are included by default in RetroDECK.
 
 Art Book Next is a theme that tries to emulate the feeling of flipping trough your game library as if they where pages of a coffee table book.
 
-* Source: [Art Book Next on Github](https://github.com/anthonycaccese/art-book-next-retropie)
-* Created by: [anthonycaccese](https://github.com/anthonycaccese)
+Source: [Art Book Next on Github](https://github.com/anthonycaccese/art-book-next-retropie)<br>
+
+Created by: [anthonycaccese](https://github.com/anthonycaccese)
 
 ## Alekfull NX (Light)
 
@@ -20,11 +21,13 @@ Art Book Next is a theme that tries to emulate the feeling of flipping trough yo
 |----|----|
 | ![rd-theme-AlekfullNXLight-SystemView](https://user-images.githubusercontent.com/1454947/193457765-e56875cd-a34d-4675-8267-56d04d4d1c32.jpeg) | ![rd-theme-AlekfullNXLight-GamelistView](https://user-images.githubusercontent.com/1454947/193457762-4d997ca3-d77c-4993-81bb-0c1a78f240a1.jpeg) |
 
-Alekfull NX was inspired by the straightforward and intuitive interface of the Nintendo Switch and offers a similar experience but with a retro twist.
+Alekfull NX was inspired by the straightforward and intuitive interface of the Nintendo Switch and offers a similar experience but with a light retro twist.
 
-* Source: https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light
-* Ported from: https://github.com/fagnerpc/Alekfull-NX (originally created by [fagnerpc](https://github.com/fagnerpc))
-* Ported by: [anthonycaccese](https://github.com/anthonycaccese)
+Source: [Alekfull NX (Light)](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light)<br>
+
+Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
+Ported from: [Alekfull-NX](https://github.com/fagnerpc/Alekfull-NX)<br>
+Original creator: [fagnerpc](https://github.com/fagnerpc)
 
 ## Retrofix Revisited
 
@@ -34,9 +37,12 @@ Alekfull NX was inspired by the straightforward and intuitive interface of the N
 
 Retrofix Revisited is a theme where the goal is to showcase that the art of video games can be more interesting than the games themselves.
 
-* Source: https://github.com/anthonycaccese/retrofix-revisited-retropie
-* Ported from: https://github.com/20GotoTen/es-theme-retrofix (originally created by [20GotoTen](https://github.com/20GotoTen))
-* Ported by: [anthonycaccese](https://github.com/anthonycaccese)
+Source: [Retrofix Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) 
+
+Ported and remixed by: [anthonycaccese](https://github.com/anthonycaccese)<br>
+Ported from: [ES Theme Retrofix](https://github.com/20GotoTen/es-theme-retrofix)<br>
+Original creator: [20GotoTen](https://github.com/20GotoTen)<br>
+
 
 ## Slate-DE
 
@@ -44,11 +50,12 @@ Retrofix Revisited is a theme where the goal is to showcase that the art of vide
 |----|----|
 | ![rd-SlateDE-SystemView](https://user-images.githubusercontent.com/1454947/193464197-14cb8c12-77ea-4b8b-965f-fa51a5d004b9.jpeg) | ![rd-SlateDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464213-b73f18a3-840d-4cab-bac2-268bc51fbc03.jpeg) |
 
-Slate-DE is based on the community created theme "recalbox-multi" for Recalbox.
+Slate-DE is based on the community created theme Recalbox-Multi for Recalbox.
 
-* Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE
-* Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
-* Inspired by: https://gitlab.com/recalbox/recalbox-themes/-/tree/master/themes/recalbox-multi
+Source: [slate-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE) 
+
+Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
+Inspired by: [Recalbox-Multi](https://gitlab.com/recalbox/recalbox-themes/-/tree/master/themes/recalbox-multi) 
 
 ## Modern-DE
 
@@ -56,11 +63,11 @@ Slate-DE is based on the community created theme "recalbox-multi" for Recalbox.
 |----|----|
 | ![rd-ModernDE-SystemView](https://user-images.githubusercontent.com/1454947/193464329-938c5b68-6ae9-4ab6-8ac7-e7312e9698c5.jpeg) | ![rd-ModernDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464333-890444ed-dd85-4322-8056-c3be8df6cad2.jpeg) |
 
-Modern-DE is tries to be a very light Nintendo Switch like experience.  
+Modern-DE is based on ES-Theme-Switch for RetroPie a light weight Switch inspired theme.  
 
-* Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE
-* Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
-* Inspired by: https://github.com/lilbud/es-theme-switch
+Source: [Modern-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE)<br>
+Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
+Inspired by: [ES-Theme-Switch](https://github.com/lilbud/es-theme-switch) 
 
 # How do I add additional themes?
 
