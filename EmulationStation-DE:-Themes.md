@@ -1,7 +1,10 @@
+# On themes
+
+* On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+
 # RetroDECK: Included Themes
 
 The themes listed below are included by default in RetroDECK.
-* On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 
 ## Art Book Next
 
