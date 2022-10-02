@@ -48,6 +48,7 @@ Slate-DE is based on the community created theme "recalbox-multi" for Recalbox.
 
 * Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE
 * Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
+* Inspired by: https://gitlab.com/recalbox/recalbox-themes/-/tree/master/themes/recalbox-multi
 
 ## Modern-DE
 
