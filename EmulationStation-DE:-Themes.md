@@ -59,7 +59,7 @@ Modern-DE is tries to be as close to a Nintendo Switch like experience as possib
 * Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
 * Inspired by: https://github.com/lilbud/es-theme-switch
 
-# Adding Additional Themes
+# How do I add additional themes?
 
 * RetroDECK uses [ES-DE](https://www.es-de.org) for its frontend so any theme that is compatible with ES-DE can also be used with RetroDECK
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory).  You can switch to your downloaded theme by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select it.
