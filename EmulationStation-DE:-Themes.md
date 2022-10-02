@@ -44,6 +44,8 @@ Retrofix Revisited is a theme where the goal is to showcase that the art of vide
 |----|----|
 | ![rd-SlateDE-SystemView](https://user-images.githubusercontent.com/1454947/193464197-14cb8c12-77ea-4b8b-965f-fa51a5d004b9.jpeg) | ![rd-SlateDE-GamelistView](https://user-images.githubusercontent.com/1454947/193464213-b73f18a3-840d-4cab-bac2-268bc51fbc03.jpeg) |
 
+Slate-DE is based on the community created theme "recalbox-multi" for Recalbox.
+
 * Source: https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/slate-DE
 * Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)
 
