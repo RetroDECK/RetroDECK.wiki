@@ -90,4 +90,4 @@ Options specific to the slideshow screensaver.<br>
 
 ### Theme settings
 Tells you how to use themes.<br>
-[Themes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes)
+[Theme settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes)
