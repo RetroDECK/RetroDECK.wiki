@@ -20,7 +20,8 @@ Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK
 
 
 ## Whats the long term vision and goals?
-The long term vision and goals of the project is ONE application to manage your entire retro games library that is: 
+The long term vision and goals of the project is a all-in-one application to manage your entire retro games library that is: 
+
 - Already configured and should just work with your games.
 - Has disaster recovery and multi device support: with cloud saves and syncs.
 - Easy to install with one click installation.
