@@ -9,7 +9,7 @@ The themes listed below are included by default in RetroDECK.
 |----|----|
 | ![rd-theme-ArtBookNext-SystemView](https://user-images.githubusercontent.com/1454947/193457029-9a7a1207-fe05-4cd1-8b18-eb4112e903e9.jpeg)| ![rd-theme-ArtBookNext-GamelistView](https://user-images.githubusercontent.com/1454947/193457123-505ccd23-6477-43d8-baaa-1360ed3c250e.jpeg) |
 
-* Source: https://github.com/anthonycaccese/art-book-next-retropie/tree/retro-deck-esde-1.x
+* Source: [Art Book Next on Github](https://github.com/anthonycaccese/art-book-next-retropie)
 * Created by: [anthonycaccese](https://github.com/anthonycaccese)
 
 ## Alekfull NX (Light)
