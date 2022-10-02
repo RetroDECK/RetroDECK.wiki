@@ -37,7 +37,7 @@
 * RetroDECK uses [ES-DE](https://www.es-de.org) for its frontend so any theme that is compatible with ES-DE can also be used with RetroDECK
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory)
 
-# FAQ
+# FAQs: Frequently asked questions
 
 * "Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)
   * Please make sure you are specifically using a theme that is compatible with [ES-DE](https://www.es-de.org).  If you are trying to use a theme that was built for Batocera it will likely not be compatible.  ES-DE uses a unique theme engine so themes are not directly portable from Batocera.  Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes) for more details.
