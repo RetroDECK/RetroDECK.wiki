@@ -7,9 +7,8 @@ All information is subject to change and not final
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
-> * Added a new Emulator: CEMU for the WiiU
 > * Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
-> * Changed the DEFAULT Emulator for the PSX: Libretro-Swanstation Core
+> * Changed the DEFAULT Emulator for the PSX: Swanstation (Libretro) Core
 > * Added a new Standalone Emulator for the PSX: Duckstation.
 > * New configuration for XEMU (XBOX). 
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
