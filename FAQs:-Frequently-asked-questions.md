@@ -29,10 +29,10 @@ I don't support the cooker user side.
 > That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
->Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. We plan to do more to support the general desktop in the future.
+>Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.
 
 ## Will you support other SteamOS based hand held devices?
->Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+>Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
 
 ## I see ~ refereed in documentation and examples, what does it mean?
 > The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
@@ -82,7 +82,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 > Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK.
 
 ## Are you related anyway to Batocera?
-> No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera none OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).
+> No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).
 
 ## Batocera or EmuDeck or RetroDECK I still don't get it?
 >- Batocera is a retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you lose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great mature OS with a lot of features.
@@ -91,7 +91,7 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
 
 ## What is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
-> ES-DE and RetroDECK are completely separate projects, but we collaborate to give the best possible user experience.<br>
+> ES-DE and RetroDECK are separate projects, but we collaborate to give the best possible user experience.<br>
 > We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features.  
 > [Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
 
@@ -102,7 +102,7 @@ You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that on
 Some emulators may still not be available yet as we are adding them one by one.
 
 ## Will you implement X/Y/Z emulator?
-> Our goal is to implement and preconfigure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+> Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
 
 ## How can I add more themes?
 > In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
