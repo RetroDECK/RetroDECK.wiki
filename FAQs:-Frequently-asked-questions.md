@@ -55,7 +55,7 @@ I don't support the cooker user side.
 > The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
 > Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
 
-# On other emulation solutions
+# Other Emulation Solutions
 
 ## Are you related to EmuDeck?
 > No, the two projects are not related.
