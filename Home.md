@@ -16,7 +16,7 @@ Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.<br>
  Please check the [Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information. 
 - RetroDECK as of pre 1.0 development only officially supports the Steam Deck hardware with SteamOS installed for more information see the related questions on the wiki [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions).
-- The "b" in the versioning stands for BETA but RetroDECK is perfectibility fine for daily use even during the beta phase, even tho some features are missing.
+- The "b" in the versioning stands for BETA but RetroDECK is perfectibility fine for daily use even during the beta phase, even tho some features are missing. To see what features are missing check the: [Known Issues page](https://github.com/XargonWan/RetroDECK/wiki/Known-Issues).  
 
 
 ## Whats the long term vision and goals?
