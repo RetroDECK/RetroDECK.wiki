@@ -28,22 +28,51 @@ I don't support the cooker user side.
 ### Why the name cooker? 🍲
 > That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
 
+## Will you support the general Linux desktop and not only the Steam Deck?
+>Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. We plan to do more to support the general desktop in the future.
+
+## Will you support other SteamOS based hand held devices?
+>Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+
+## I see ~ refereed in documentation and examples, what does it mean?
+> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
+>
+> So for example the Steam Deck<br>
+> ~ = /home/deck<br>
+> Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
+
+## When does the next version of RetroDECK come out?
+> When it's ready.
+
+### When does the version after the upcoming version come out?
+> After the upcoming version.
+
+### When does the version 1.0 of RetroDECK come out?
+> Some time in the future.
+
+## Why are games call ROMs?
+> ROM stands for "Read Only Memory" and was a common method to store games.<br> 
+> The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
+> Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
+
+# On other emulation solutions
+
 ## Are you related to EmuDeck?
-> No, the two projects are not releated.
+> No, the two projects are not related.
 
 ### So what's the difference between RetroDECK and EmuDeck?
-> RetroDECK is more for the usecase where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
+> RetroDECK is more for the use case where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
 >
 > Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
-EmuDeck it's a shell script that it's downloading all the seperate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
+EmuDeck it's a shell script that it's downloading all the separate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 > 
 > RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
 This brings more safety and avoid that other applications will clash together.
 In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
 > 
-> Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be ereased as Valve officialy endorse the flatpak distribution.
+> Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be erased as Valve officially endorse the flatpak distribution.
 > 
-> In the beginning I was using a similar approach as Emudeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
+> In the beginning I was using a similar approach as EmuDeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 > 
@@ -61,37 +90,10 @@ However from a flatpak you cannot install another flatpak, so it must be integra
 >- RetroDECK is an all-in-one application that already provides everything you need without to many extra steps for the user.It is on flathub and thus allows the users to update the application via standard safe operative system update methods. 
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
 
-## Will you support the general Linux desktop and not only the Steam Deck?
->Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else you might need to install it. We plan to do more to support the general desktop in the future.
-
-## Will you support other SteamOS based hand held devices?
->Right now our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
-
-## I see ~ refereed in documentation and examples, what does it mean?
-> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
->
-> So for example the Steam Deck<br>
-> ~ = /home/deck<br>
-> Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
-
 ## What is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
 > ES-DE and RetroDECK are completely separate projects, but we collaborate to give the best possible user experience.<br>
 > We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features.  
 > [Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
-
-## When does the next version of RetroDECK come out?
-> When it's ready.
-
-### When does the version after the upcoming version come out?
-> After the upcoming version.
-
-### When does the version 1.0 of RetroDECK come out?
-> Some time in the future.
-
-## Why are games call ROMs?
-> ROM stands for "Read Only Memory" and was a common method to store games.<br> 
-> The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
-> Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
 
 # RetroDECK questions:
 
