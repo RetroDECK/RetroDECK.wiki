@@ -12,7 +12,7 @@ Use the side bar to select the desired page.
 Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
 
 ## RetroDECK is currently in active development and not a full release!
-- What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that change, add or remove features.
+- What does "active development and not a full release" mean? <br> It means that the software is still under heavy development and big updates can be made that change, add, or remove features.
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.<br>
  Please check the [Known Issues](https://github.com/XargonWan/RetroDECK/wiki/Known-Issues) page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information. 
 - RetroDECK as of pre 1.0 development only officially supports the Steam Deck hardware with SteamOS installed for more information see the related questions on the wiki [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions).
