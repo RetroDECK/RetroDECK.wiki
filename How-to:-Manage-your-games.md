@@ -38,7 +38,10 @@ Let's use the Final Fantasy VII example as written above.
 
 ### Step 1: Make a .m3u sub-folder
 Make a new sub-folder inside the PSX roms directory where you store the Final Fantasy VII files with a .m3u file extension in the end. 
-So the name of the folder will be Final Fantasy VII.m3u 
+The name of the folder will be Final Fantasy VII.m3u and the full file path will be:
+
+`~/retrodeck/roms/psx/Final Fantasy VII.m3u`
+
 
 ### Step 2: Make a .m3u file inside the folder.m3u
 Following the example above. Make an empty file inside the Final Fantasy VII.m3u folder called the exact same thing as the folder name
