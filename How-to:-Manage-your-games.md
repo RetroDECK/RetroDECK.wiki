@@ -37,15 +37,16 @@ In this case the folder will be viewed as a single game and it will launch `Fina
 Let's use the Final Fantasy VII example as written above.
 
 ### Step 1: Make a .m3u sub-folder
-Make a new sub-folder inside the PSX roms directory where you store the Final Fantasy VII files with a .m3u file extension in the end. 
+Make a new sub-folder inside the PSX roms directory where you move and store the Final Fantasy VII files with a .m3u file extension in the end. 
 The name of the folder will be Final Fantasy VII.m3u and the full file path will be:
 
 `~/retrodeck/roms/psx/Final Fantasy VII.m3u`
 
 
 ### Step 2: Make a .m3u file inside the folder.m3u
-Following the example above. Make an empty file inside the Final Fantasy VII.m3u folder called the exact same thing as the folder name
-Final Fantasy VII.m3u 
+Following the example above, make an empty file inside the Final Fantasy VII.m3u folder called the exact same thing as the folder name in this case: `Final Fantasy VII.m3u`. Now the full file path to the newly created .m3u file should be like this:
+
+`~/retrodeck/roms/psx/Final Fantasy VII.m3u/Final Fantasy VII.m3u`
 
 ### Step 3: Populate the .m3u file 
 
