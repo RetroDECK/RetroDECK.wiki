@@ -22,7 +22,7 @@ Is part of the [Batocera](https://batocera.org/) project.
 ### [Lazorne](https://github.com/Lazorne)
 
 ## Developers & Testers
-### RavenKilit
+### [RavenKilit](https://github.com/RavenKilit)
 Contributed to [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
