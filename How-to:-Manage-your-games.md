@@ -1,4 +1,4 @@
-## Supported extensions
+# Supported extensions
 In order to check which file extensions are supported check the page [Emulators: Folders & File extensions](https://github.com/XargonWan/RetroDECK/wiki/Emulators:-Folders-&-File-extensions)
 
 ## Special ROMs formats
@@ -8,27 +8,54 @@ Some emulators are working only with specific rips, here is what I gather.
 **NDS**, needs a decrypted dump<br/>
 **3DS**, needs a decrypted dump<br/>
 
-## RetroAchievements
+# RetroAchievements
 Until we don't implement a proper menu, the RetroAchievements must be enabled from RetroArch:<br/>
 `Tools` -> `Start RetroArch` -> `Settings` -> `Achievements`<br/>
 Here you have to insert your username and password that you used to register to [RetroAchievements](https://retroachievements.org), then [save your RetroArch config](https://github.com/XargonWan/RetroDECK/wiki/FAQs---Frequently-asked-questions#i-configured-retroarch-but-the-configuration-was-not-saved).<br/><br/>
 **NOTE:** not all the games are supported; your game [hash](https://docs.retroachievements.org/FAQ/#what-is-an-ra-hash) must be checked on [RetroAchievements website](https://retroachievements.org).
 
-## Multidisk/file games: Directories interpreted as files
+# Multidisk/file games: Directory interpreted as files
 You can put all the game files inside a sub-folder in order to keep you game list clean, these folder will be seen as the game itself from RetroDECK and not as an actual folder, more info [here](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files) on the official ES-DE Documentation. The folder needs to have the corresponding .m3u file and the folder needs to be renamed to the exact filename of the .m3u 
 
 Example on how a structure could be:
 ```
 ─── Final Fantasy VII.m3u
-    ├── Final Fantasy VII - Disk1.iso
-    ├── Final Fantasy VII - Disk2.iso
-    ├── Final Fantasy VII - Disk3.iso
+    ├── Final Fantasy VII - Disk1.chd
+    ├── Final Fantasy VII - Disk2.chd
+    ├── Final Fantasy VII - Disk3.chd
     └── Final Fantasy VII.m3u
 ```
 In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
 
+## How do I create a Multidisk Folders? 
 
-## SteamDeck compatibility lists
+Let's use the Final Fantasy VII example as written above.
+
+### Step 1: Make a .m3u sub-folder
+Make a new sub-folder inside the PSX roms directory where you store the Final Fantasy VII files with a .m3u file extension in the end. 
+So the name of the folder will be Final Fantasy VII.m3u 
+
+### Step 2: Make a .m3u file inside the folder.m3u
+Following the example above. Make an empty file inside the Final Fantasy VII.m3u folder called the exact same thing as the folder name
+Final Fantasy VII.m3u 
+
+### Step 3: Populate the .m3u file 
+
+Open a text editor and write the filenames of all files contained in the folder, one per line.
+In the above example the file will look like the following:
+
+The inside of the file Final Fantasy VII.m3u :
+
+`Final Fantasy VII - Disk1.chd`<br>
+`Final Fantasy VII - Disk2.chd`<br>
+`Final Fantasy VII - Disk3.chd`
+
+Note this also works with other files types like `.bin` `.iso` `.cue` `.bin` etc.. You just need to make sure that all the files in the folders are written inside the .m3u file.
+
+### Step 4: Launch RetroDECK
+The ES-DE interface that RetroDECK uses should now pick up on the game as one file and you can change disks inside RetroArch.
+
+# SteamDeck compatibility lists
 Here is a collection of games that were tested on SteamDeck, not on RetroDECK specifically.
 If you find some inconsistences please report them on our `#support` channel on Discord.<br/><br/>
 [RPCS3](https://docs.google.com/spreadsheets/d/1EzTcNoKiBaMS4orZrGEOKwMpFOZEFKVSOZjLRJqzEkA/)
