@@ -15,9 +15,9 @@ Here you have to insert your username and password that you used to register to 
 **NOTE:** not all the games are supported; your game [hash](https://docs.retroachievements.org/FAQ/#what-is-an-ra-hash) must be checked on [RetroAchievements website](https://retroachievements.org).
 
 ## Multidisk/file games: Directories interpreted as files
-You can put all the game files inside a subfolder in order to keep you game list clean, these folder will be seen as the game itself from RetroDECK and not as an actual folder, more info [here](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files) on the official ES-DE Documentation.
+You can put all the game files inside a sub-folder in order to keep you game list clean, these folder will be seen as the game itself from RetroDECK and not as an actual folder, more info [here](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files) on the official ES-DE Documentation. The folder needs to have the corresponding .m3u file and the folder needs to be renamed to the exact filename of the .m3u 
 
-Example:
+Example on how a structure could be:
 ```
 ─── Final Fantasy VII.m3u
     ├── Final Fantasy VII - Disk1.iso
@@ -26,6 +26,7 @@ Example:
     └── Final Fantasy VII.m3u
 ```
 In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
+
 
 ## SteamDeck compatibility lists
 Here is a collection of games that were tested on SteamDeck, not on RetroDECK specifically.
