@@ -50,10 +50,8 @@ Following the example above, make an empty file inside the Final Fantasy VII.m3u
 
 ### Step 3: Populate the .m3u file 
 
-Open a text editor and write the filenames of all files contained in the folder, one per line.
-In the above example the file will look like the following:
-
-The inside of the file Final Fantasy VII.m3u :
+Open the `Final Fantasy VII.m3u` file with an text editor and write the filenames of all files contained in the folder, one per line.
+When you are done, the structure  of the file should look something like this:  
 
 `Final Fantasy VII - Disk1.chd`<br>
 `Final Fantasy VII - Disk2.chd`<br>
