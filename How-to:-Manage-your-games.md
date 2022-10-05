@@ -11,7 +11,7 @@ Some emulators are working only with specific rips, here is what I gather.
 **3DS**: needs a decrypted dump<br/>
 
 **PS3**: are folders that need to be with the `.ps3` file extension in the end. <br/>
-Example `Gran Turismo 5.ps3`
+Example: `Gran Turismo 5.ps3`
 
 # RetroAchievements
 Until we don't implement a proper menu, the RetroAchievements must be enabled from RetroArch:<br/>
