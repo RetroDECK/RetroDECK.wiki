@@ -46,6 +46,7 @@ Some emulators, like yuzu, needs this path, here for example is even symlinked t
 
 ### `/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/files`
 This is mapped as the `/app` folder in flatpak, this folder is inside the read only file system and so all this tree is immutable (actually can be edited by root for develop purposes).
+FYI: you can edit the with KWrite, it justs ask you for the root password when saving.
 
 ### `/app/bin`
 All the binary files, like `retrodeck.sh`, the main program (wrapper).
