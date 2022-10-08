@@ -34,7 +34,7 @@ All information is subject to change and not final
 > [1.11.0 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest stable releases
 > * All included themes updated to their latest version.
-
+> * Migrated the RetroDECK project to buildstream
 
 
 ## Bugfixes: 0.5.0b
