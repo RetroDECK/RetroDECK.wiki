@@ -4,6 +4,7 @@ All information is subject to change and not final
 
 ## Major features: 0.5.0b
 
+> * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
@@ -19,8 +20,10 @@ All information is subject to change and not final
 > * New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br> (Based on the original Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
 > ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
 > ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
+
 ## Updates & minor additions: 0.5.0b
 
+> * Implemented first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 > * Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
 > For the full ES-DE patch notes follow these links:<br>
@@ -31,7 +34,7 @@ All information is subject to change and not final
 > [1.11.0 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest stable releases
 > * All included themes updated to their latest version.
-> * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
+
 
 
 ## Bugfixes: 0.5.0b
