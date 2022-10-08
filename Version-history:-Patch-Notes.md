@@ -2,9 +2,12 @@
 
 All information is subject to change and not final
 
+## New save folders structure 
+
+
 ## Major features: 0.5.0b
 
-> * New save folders hierarchy and structure for future proofing (your saves should be moved automatically).  
+> * New save folders structure (your saves should be moved automatically).  
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
