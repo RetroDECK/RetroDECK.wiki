@@ -2,7 +2,7 @@
 
 All information is subject to change and not final
 
-## New save folders structure 
+## New save folders structure in 0.5.0b
 
 ### Why are you changing the save folder structure? 
 
@@ -14,7 +14,7 @@ All information is subject to change and not final
 
 ### Why could not all saves be moved automatically? 
 
-## Major features: 0.5.0b
+## Major features
 
 > * New save folders structure see above.  
 > * New logo made by Pixelguin
@@ -33,7 +33,7 @@ All information is subject to change and not final
 > ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
 > ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
 
-## Updates & minor additions: 0.5.0b
+## Updates & minor additions
 
 > * Implemented first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
@@ -48,7 +48,7 @@ All information is subject to change and not final
 > * All included themes updated to their latest version.
 
 
-## Bugfixes: 0.5.0b
+## Bugfixes
 
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
