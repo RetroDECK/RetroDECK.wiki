@@ -6,6 +6,8 @@ All information is subject to change and not final
 
 ### Why are you changing the save folder structure? 
 
+### How will it work?
+
 ### Where will my saves be moved to? 
 
 ### Where can I find saves that could not be moved?
