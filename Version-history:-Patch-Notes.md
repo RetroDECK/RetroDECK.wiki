@@ -4,10 +4,17 @@ All information is subject to change and not final
 
 ## New save folders structure 
 
+### Why are you changing the save folder structure? 
+
+### Where will my saves be moved to? 
+
+### Where can I find saves that could not be moved?
+
+### Why could not all saves be moved? 
 
 ## Major features: 0.5.0b
 
-> * New save folders structure (your saves should be moved automatically).  
+> * New save folders structure see above.  
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
