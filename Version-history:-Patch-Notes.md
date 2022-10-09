@@ -46,7 +46,6 @@ All information is subject to change and not final
 > [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest stable releases
 > * All included themes updated to their latest version.
-> * Migrated the RetroDECK project to buildstream
 
 
 ## Bugfixes: 0.5.0b
@@ -54,3 +53,6 @@ All information is subject to change and not final
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
 > * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
+
+## Other
+> * Migrated the development of the RetroDECK project to buildstream
