@@ -14,6 +14,8 @@ All information is subject to change and not final
 
 ### Why could not all saves be moved automatically? 
 
+### How do I move them manually? 
+
 ## Major features
 
 > * New save folders structure see above.  
