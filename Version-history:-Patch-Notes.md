@@ -41,7 +41,7 @@ All information is subject to change and not final
 > [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
 > * Updated RetroArch, updated all cores and added new cores from 1.10.2 to 1.11.1<br>
 > [1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
-> [1.11.0 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
+> [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest stable releases
 > * All included themes updated to their latest version.
 > * Migrated the RetroDECK project to buildstream
