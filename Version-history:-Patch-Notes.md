@@ -12,7 +12,7 @@ All information is subject to change and not final
 
 ### Where can I find saves that could not be moved?
 
-### Why could not all saves be moved? 
+### Why could not all saves be moved automatically? 
 
 ## Major features: 0.5.0b
 
