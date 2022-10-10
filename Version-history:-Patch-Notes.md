@@ -9,6 +9,7 @@ All information is subject to change and not final
 
 [I see ~ refereed in documentation and examples, what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
+**Saves = Gamesaves and Savestates**
 For the sake of the, the word "saves" is used to reference both save files and state files. Both files are treated in the same manner, the only difference is that saves are located at. 
 
 **PLEASE NOTE:** <br>
