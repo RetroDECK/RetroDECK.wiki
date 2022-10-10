@@ -32,7 +32,7 @@ _Example: Structure of the `~/retrodeck/saves/` folder_
 
     ~/retrodeck/saves/Sonic the Hedgehog.save
 
-    ~/retrodeck/saves/Super Mario Bros. 3.savestate`
+    ~/retrodeck/saves/Super Mario Bros. 3.save`
 
 **How saves are stored in RetroDECK post 0.5.0b:**
 
@@ -42,7 +42,7 @@ _Example: Structure of the `~/retrodeck/saves/` folder and with new sub-folders_
 
     ~/retrodeck/saves/genesis/Sonic the Hedgehog.save
 
-    ~/retrodeck/states/snes/Final Fantasy 3.savestate`
+    ~/retrodeck/saves/snes/Final Fantasy 3.save`
 
 Since RetroArch will be looking for your saves in new locations, RetroDECK will do its best to sort your saves into the new structure automatically, so you likely won't need to do anything except enjoy knowing your saves are safer than ever.
 
