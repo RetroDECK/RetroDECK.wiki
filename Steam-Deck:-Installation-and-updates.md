@@ -11,7 +11,7 @@
 - After the installation is finished, launch RetroDECK from Discover or in the program menu under `Games > RetroDECK`.
 - Follow the first time setup instructions and choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
 - Open Steam while still in desktop mode.
-- Inside Steam go to the tab `Games` press the `Add non Steam game to My library` and select RetroDECK to add it into your library.
+- Inside Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library.
 - After this is done you can now see RetroDECK in Steam Deck's gamemode after you return to it from desktop mode.
 
 ### Step 3: Configure the official controller layout
