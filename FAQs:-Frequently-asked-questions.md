@@ -191,73 +191,110 @@ flatpak run net.retrodeck.retrodeck --reset-sa
 </details>
 
 ## Where is my scraped data?
-> In `~/retrodeck/downloaded_media`
+<details><summary>Click here to see the answer</summary>
+In `~/retrodeck/downloaded_media`
+</details>
 
 ## Where can I find the logfiles?
+<details><summary>Click here to see the answer</summary>
 > In `~/retrodeck/logs/retrodeck.log`
+</details>
 
 ## Can I add a single game to my Steam Library as I do with EmuDeck or Steam Rom Manager?
+<details><summary>Click here to see the answer</summary>
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
+</details>
 
 ## I got some weird error message about quota after scraping in a foreign language from screenscraper.fr!
+<details><summary>Click here to see the answer</summary>
+
 The error message mentions something about quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
 You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
+</details>
 
 ### The error message says something about server or service
+<details><summary>Click here to see the answer</summary>
 
 The website is down, check screenscraper.fr when they get back up.
+</details>
 
 ## My system storage ran out after scraping!
+<details><summary>Click here to see the answer</summary>
 Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
+</details>
 
 ### But I still want them!
-
+<details><summary>Click here to see the answer</summary>
 Delete something else or buy more storage.
-
+</details>
 
 # Emulation & Games questions:
 
 ## Game X/Y/Z is not working or showing black screen
-> Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
+<details><summary>Click here to see the answer</summary>
+Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
+
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
 Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
+</details>
 
 ## PS2 games are not working or buggy
-> It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.
-> Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
+<details><summary>Click here to see the answer</summary>
+It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
+Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
+</details>
 
 ## XBOX games are slow on the Steam Deck
-> Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest. 
+<details><summary>Click here to see the answer</summary>
+Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest.
+</details> 
 
 ## The games are stuck at 30FPS!
-> Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
+<details><summary>Click here to see the answer</summary>
+Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
+</details> 
 
 ## Fast forwarding is slow
-> Same as above: Check the Power menu Framerate Limit.
+<details><summary>Click here to see the answer</summary>
+Same as above: Check the Power menu Framerate Limit.
+</details> 
 
 ## I configured RetroArch but the configuration was not saved.
-> Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
+<details><summary>Click here to see the answer</summary>
+Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
 The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
+</details>
 
 ## Can I manually add custom game images/videos/media for games that I can not scrape?
-> Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
-> [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+<details><summary>Click here to see the answer</summary>
+Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
+[Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+</details>
 
 # Theme questions:
 
 ## How do you switch between themes inside of RetroDECK?
+<details><summary>Click here to see the answer</summary>
 > On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+</details>
 
 ## "Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)?
-> Please make sure you are specifically using a theme that is compatible with [ES-DE](https://www.es-de.org). <br>
+<details><summary>Click here to see the answer</summary>
+Please make sure you are specifically using a theme that is compatible with [ES-DE](https://www.es-de.org). <br>
 If you are trying to use a theme that was built for Batocera it will likely not be compatible.<br>
 ES-DE uses a unique theme engine so themes are not directly portable from Batocera. <br>
 Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes) for more details.
+</details>
+
 
 ## Why does the theme layout look squished?
-> The Steam Deck has a screen aspect ratio of `16:10` and most themes that you will find are built for an aspect ratio of `16:9`.  Depending on the theme's design this may cause the layout to appear squished when using it on the Steam Deck's display. <br> 
-> All of the included themes are built for 16:10 aspect ratio so you should not see this issue with any of them; however if you are downloading a theme from another source there is a chance this can occur for you. <br>
-> There are 2 ways to fix this if it does occur: (1) see if a specific version was built for `16:10` aspect ratio and use that instead or (2) edit the theme to make it compatible with that aspect ratio.
+<details><summary>Click here to see the answer</summary>
+* The Steam Deck has a screen aspect ratio of `16:10` and most themes that you will find are built for an aspect ratio of `16:9`.  Depending on the theme's design this may cause the layout to appear squished when using it on the Steam Deck's display. <br> 
+
+* All of the included themes are built for 16:10 aspect ratio so you should not see this issue with any of them; however if you are downloading a theme from another source there is a chance this can occur for you. <br>
+
+* There are 2 ways to fix this if it does occur: (1) see if a specific version was built for `16:10` aspect ratio and use that instead or (2) edit the theme to make it compatible with that aspect ratio.
+</details>
