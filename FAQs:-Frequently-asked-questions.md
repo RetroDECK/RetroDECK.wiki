@@ -140,20 +140,6 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 
 # RetroDECK questions:
 
-## What can RetroDECK emulate?
-<details><summary>Click here to see the answer</summary>
-Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
-Some emulators may still not be available yet as we are adding them one by one.<br>
-You are also bound by the hardware constraints of your device for example the Steam Deck.</details>
-
-## Will you implement X/Y/Z emulator?
-<details><summary>Click here to see the answer</summary>
-Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).</details>
-
-## How can I add more themes?
-<details><summary>Click here to see the answer</summary>
-In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.</details>
-
 ## So can I launch RetroDECK from inside of the Steam Decks gamemode?
 <details><summary>Click here to see the answer</summary>
 Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
@@ -234,6 +220,17 @@ Delete something else or buy more storage.
 
 # Emulation & Games questions:
 
+
+## What can RetroDECK emulate?
+<details><summary>Click here to see the answer</summary>
+Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
+Some emulators may still not be available yet as we are adding them one by one.<br>
+You are also bound by the hardware constraints of your device for example the Steam Deck.</details>
+
+## Will you implement X/Y/Z emulator?
+<details><summary>Click here to see the answer</summary>
+Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).</details>
+
 ## Game X/Y/Z is not working or showing black screen
 <details><summary>Click here to see the answer</summary>
 Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
@@ -279,6 +276,10 @@ Yes, check the file structure over at Emulationstation DE's user guide on gitlab
 </details>
 
 # Theme questions:
+
+## How can I add more themes?
+<details><summary>Click here to see the answer</summary>
+In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.</details>
 
 ## How do you switch between themes inside of RetroDECK?
 <details><summary>Click here to see the answer</summary>
