@@ -145,13 +145,14 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 ## Major features of 0.5.0b
 
 > * New save sub-folders structure for RetroArch.  
-> * New logo made by Pixelguin
+> * Implemented first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
 > * Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * Changed the DEFAULT Emulator for the PSX: Swanstation (Libretro) Core
 > * Added a new Standalone Emulator for the PSX: Duckstation.
 > * New configuration for XEMU (XBOX). 
+> * New logo made by Pixelguin
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
 > * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
@@ -163,7 +164,6 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 
 ## Updates & minor additions of 0.5.0b
 
-> * Implemented first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 > * Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
 > For the full ES-DE patch notes follow these links:<br>
