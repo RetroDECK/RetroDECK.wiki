@@ -21,7 +21,10 @@
 - Go into the `Controller Layouts` and press `Community Layouts`
 - Add the official test layout for RetroDECK currently called: `TEST RetroDECK Offical Controller Config` created by Xargon.
 - You can now use RetroDECK
-- **NOTE:** Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) or [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) pages on this wiki.  
+- **NOTE:** Some Emulators requires BIOS and/or Firmware to run.<BR>
+Please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) 
+or 
+[How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) pages on this wiki.  
 
 ### Step 4 (Optional): Extras
 - Read up on the [Steam Deck: Hotkeys](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys) to ease your navigation.
