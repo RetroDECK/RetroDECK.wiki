@@ -208,7 +208,7 @@ You can pay them to get a bit more daily quota and show your support or just wai
 The website is down, check screenscraper.fr when they get back up.
 </details>
 
-## My system storage ran out after scraping!
+## My systems storage ran out after scraping!
 <details><summary>Click here to see the answer</summary>
 Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
 </details>
