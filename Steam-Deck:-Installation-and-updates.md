@@ -4,8 +4,9 @@
 - Put the Steam Deck into Desktop Mode `Steam button` - `Power` - `Switch to Desktop`
 
 ### Step 2: Install from Discover
-- **NOTE:** Depending on what language you have set in Desktop mode your Discover application can be named differently.
+
 - Open the Discover application.
+- **NOTE:** Depending on what language you have set in Desktop mode your Discover application can be named differently.
 - Inside Discover search for RetroDECK and press the install button.
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
 - Follow the first time setup instructions and choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
