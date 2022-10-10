@@ -55,18 +55,9 @@ Since RetroArch will be looking for your saves in new locations, RetroDECK will 
 
 * **NOTE:** If a match can't be found (for instance if you have a save for Mortal Kombat 3 and have both the SNES and Genesis editions in your ROM library) the save will be left alone and will need to be sorted manually, since only you will know for sure what system you were playing that game on. 
 
-
-~/retrodeck/saves
-and state files are located at
-~/retrodeck/states
-The process for manually sorting files will be the same inside these two folders.
-
-
-
-
 ### Where will my saves be moved to? 
 
- he saves will still be in the ~/retrodeck/saves folder, but will also be moved into a new folder that matches what system the associated game is on.
+The saves will still be in the `~/retrodeck/saves` folder, but will also be moved into a new folder that matches what system the associated game is on.
 
  _Example: Super Mario Bros 3 on the NES_<br>
 
@@ -89,17 +80,17 @@ A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 Two roms with the same name exist
 
-    `/genesis/Mortal Kombat 3.rom`
+    `~/retrodeck/roms/genesis/Mortal Kombat 3.rom`
 
-    `/snes/Mortal Kombat 3.rom`
+    `~/retrodeck/roms/snes/Mortal Kombat 3.rom`
 
 If you have playing on the SNES, the save will need to be moved to:
 
-`saves/snes/Mortal Kombat 3.save`
+`/retrodeck/saves/snes/Mortal Kombat 3.save`
 
 If you have been playing on the Genesis/Megadrive, the save will need to be moved to:
 
-`saves/genesis/Mortal Kombat 3.save`
+`/retrodeck/saves/genesis/Mortal Kombat 3.save`
 
 That's it, you'll be back to crushing skulls in no time!
 
@@ -113,7 +104,7 @@ In the interest of ultimate safety for your saves, we only sort files we can be 
 
 ### How do I move them manually? 
 
-The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode. 
+The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode to the corresponding sub-folder inside `/retrodeck/saves/"system sub-folder"`. 
 
 ## Major features
 
