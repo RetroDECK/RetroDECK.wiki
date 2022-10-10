@@ -69,6 +69,7 @@ The process for manually sorting files will be the same inside these two folders
  he saves will still be in the ~/retrodeck/saves folder, but will also be moved into a new folder that matches what system the associated game is on.
 
  _Example: Super Mario Bros 3 on the NES_<br>
+
 `~/retrodeck/saves/Super Mario Bros 3.save`
 
  will be moved to
@@ -77,25 +78,28 @@ The process for manually sorting files will be the same inside these two folders
 
 ### Where can I find saves that could not be moved?
 
-If you see a message after the migration process saying some of your saves could not be sorted automatically, they will be found where they have always been, in ~/retrodeck/saves. 
+If you see a message after the migration process saying some of your saves could not be sorted automatically, they will be found where they have always been, in `~/retrodeck/saves`. 
 
-In the ~/retrodeck folder there will also be a file called manual_sort_needed.log listing every save that could not be sorted automatically with a reason it was not moved. In order to be used again, these files will need to be moved into the folder matching the name of the system that the game the save belongs to runs on.
+In the `~/retrodeck` folder there will also be a file called `manual_sort_needed.log` listing every save that could not be sorted automatically with a reason it was not moved. In order to be used again, these files will need to be moved into the folder matching the name of the system that the game the save belongs to runs on.
 
-For example, this save file could not be sorted automatically, because there are multiple ROMs in the library with the same name:
+For example, this save file could not be sorted automatically, because there are multiple ROMs in the library with the same name.
 
-saves/Mortal Kombat 3.save
+_Example:_<br> 
+A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
-roms
-    /genesis/Mortal Kombat 3.game
-   /snes/Mortal Kombat 3.game
+Two roms with the same name exist
 
-If you have been getting fatalities on SNES, the save will need to be moved to
+    `/genesis/Mortal Kombat 3.rom`
 
-saves/snes/Mortal Kombat 3.save
+    `/snes/Mortal Kombat 3.rom`
 
-or, if you have been using the blood codes on Genesis, the save will need to be moved to
+If you have playing on the SNES, the save will need to be moved to:
 
-saves/genesis/Mortal Kombat 3.save
+`saves/snes/Mortal Kombat 3.save`
+
+If you have been playing on the Genesis/Megadrive, the save will need to be moved to:
+
+`saves/genesis/Mortal Kombat 3.save`
 
 That's it, you'll be back to crushing skulls in no time!
 
