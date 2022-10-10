@@ -131,24 +131,29 @@ You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that on
 
 ## What is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
 <details><summary>Click here to see the answer</summary>
+
 ES-DE and RetroDECK are separate projects, but we collaborate to give the best possible user experience.<br>
-We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features.  
+We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features. <br>
 [Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck) </details>
 
 # RetroDECK questions:
 
 ## What can RetroDECK emulate?
-> Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported).
-Some emulators may still not be available yet as we are adding them one by one.
+<details><summary>Click here to see the answer</summary>
+Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported).
+Some emulators may still not be available yet as we are adding them one by one.</details>
 
 ## Will you implement X/Y/Z emulator?
-> Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+<details><summary>Click here to see the answer</summary>
+Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).</details>
 
 ## How can I add more themes?
-> In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.
+<details><summary>Click here to see the answer</summary>
+In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.</details>
 
 ## So can I launch RetroDECK from inside of the Steam Decks gamemode?
-> Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.
+<details><summary>Click here to see the answer</summary>
+Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
 
 ## Do I have to uninstall the previous version before installing the newest via terminal?
 > Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
