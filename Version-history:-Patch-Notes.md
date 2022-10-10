@@ -2,7 +2,7 @@
 
 All information is subject to change and not final
 
-## Important: New save folders structure for RetroArch
+## Important: New save sub-folders structure for RetroArch
 
 **General information:**
 
@@ -113,7 +113,7 @@ The saves can be moved like any other file, using the Dolphin file manager inclu
 
 ## Major features
 
-> * New save folders structure for RetroArch see above.  
+> * New save sub-folders structure for RetroArch.  
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
