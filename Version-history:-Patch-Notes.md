@@ -23,7 +23,7 @@ RetroArch has no way of telling the difference between a save for Mortal Kombat 
 
 **How saves are stored in RetroDECK pre 0.5.0b:**
 
-_Example: Structure of the `/retrodeck/saves/` folder_
+_Example: Structure of the `~/retrodeck/saves/` folder_
     
     ~/retrodeck/saves/Final Fantasy 3.save
 
