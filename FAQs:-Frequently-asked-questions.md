@@ -271,7 +271,8 @@ If you find some better configurations however, you may contribute by sharing it
 ## Can I manually add custom game images/videos/media for games that I can not scrape?
 <details><summary>Click here to see the answer</summary>
 Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
-[Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+
+## [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
 </details>
 
 # Theme questions:
