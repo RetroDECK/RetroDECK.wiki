@@ -140,13 +140,13 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 
 # RetroDECK questions:
 
-## So can I launch RetroDECK from inside of the Steam Decks gamemode?
+## Can I launch RetroDECK from inside of the Steam Decks gamemode?
 <details><summary>Click here to see the answer</summary>
 Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
 
-## Do I have to uninstall the previous version before installing the newest via terminal?
+## If I installed RetroDECK from outside of discover, do I need to uninstall the application to update?
 <details><summary>Click here to see the answer</summary>
-Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).</details>
+If you previously installed from outside of Discover, you can find the instructions here to [install from discover](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates) or here [to install .flatpak file](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).</details>
 
 ## After installing RetroDECK manually, Discover is not opening or giving me some errors?
 <details><summary>Click here to see the answer</summary>
