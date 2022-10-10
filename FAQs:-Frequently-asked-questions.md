@@ -33,18 +33,22 @@ I don't support the cooker user side.</details>
 
 ### Why the name cooker? 🍲
 <details><summary>Click here to see the answer</summary> 
+
 That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.</details> 
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
+
 Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.</details> 
 
 ## Will you support other SteamOS based hand held devices?
 <details><summary>Click here to see the answer</summary> 
+
 >Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.</details> 
 
 ## I see ~ refereed in documentation and examples, what does it mean?
 <details><summary>Click here to see the answer</summary> 
+
 The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
 
 So for example the Steam Deck<br>
@@ -59,41 +63,54 @@ Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details>
 > When it's ready.</details> 
 
 ### When does the version after the upcoming version come out?
-> After the upcoming version.
+<details><summary>Click here to see the answer</summary>
+
+After the upcoming version.</details> 
 
 ### When does the version 1.0 of RetroDECK come out?
-> Some time in the future.
+<details><summary>Click here to see the answer</summary>
+
+Some time in the future.</details> 
 
 ## Why are games call ROMs?
-> ROM stands for "Read Only Memory" and was a common method to store games.<br> 
-> The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
-> Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
+<details><summary>Click here to see the answer</summary>
+
+ROM stands for "Read Only Memory" and was a common method to store games.<br> 
+The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
+Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) </details> 
 
 # Other Emulation Solutions
 
 ## Are you related to EmuDeck?
-> No, the two projects are not related.
+<details><summary>Click here to see the answer</summary>
+
+No, the two projects are not related. </details> 
 
 ### So what's the difference between RetroDECK and EmuDeck?
-> RetroDECK is more for the use case where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
->
-> Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
+<details><summary>Click here to see the answer</summary>
+
+RetroDECK is more for the use case where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
+
+Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
 EmuDeck it's a shell script that it's downloading all the separate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
-> 
-> RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
+
+RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
 This brings more safety and avoid that other applications will clash together.
 In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
-> 
-> Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be erased as Valve officially endorse the flatpak distribution.
-> 
-> In the beginning I was using a similar approach as EmuDeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
+ 
+Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be erased as Valve officially endorse the flatpak distribution.
+ 
+In the beginning I was using a similar approach as EmuDeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
+
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
-> 
-> **TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
+
+**TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.</details> 
 
 ### Can I install RetroDECK if I have EmuDeck already?
-> Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK.
+<details><summary>Click here to see the answer</summary>
+
+Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK. </details> 
 
 ## Are you related anyway to Batocera?
 > No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).
