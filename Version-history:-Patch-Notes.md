@@ -109,7 +109,7 @@ In the interest of ultimate safety for your saves, we only sort files we can be 
 
 ### How do I move them manually? 
 
-The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode to the corresponding sub-folder inside `/retrodeck/saves/"system sub-folder"`. 
+The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode to the corresponding sub-folder inside `/retrodeck/saves/(system sub-folder)`. 
 
 ## Major features
 
