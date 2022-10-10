@@ -279,7 +279,7 @@ Yes, check the file structure over at Emulationstation DE's user guide on gitlab
 ## How do you switch between themes inside of RetroDECK?
 <details><summary>Click here to see the answer</summary>
 
-On the Steam Deck: you can switch between them by pressing the `(☰)` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+On the Steam Deck: you can switch between them by pressing the `☰` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 </details>
 
 ## "Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)?
