@@ -34,9 +34,9 @@ or
 
 
 # How do I update RetroDECK on the Steam Deck?
-- Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
-- Open the Discover application (depending on what language you use Discover can be named differently).
+- Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
+- Open the Discover application.
 - Click on the updates tab.
 - If there are any updates available it will be shown here.
-- Click the "Update" button or "Update all" button.
+- Click on the `Update` or `Update all` buttons.
 - **NOTE:** In the future Valve might implement a way to update flatpaks inside of gamemode.
