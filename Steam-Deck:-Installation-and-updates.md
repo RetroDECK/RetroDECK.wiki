@@ -1,7 +1,7 @@
 # How do I install RetroDECK?
 
 ### Step 1: Go to Desktop Mode
-- Put the Steam Deck into Desktop Mode `Steam button` - `Power` - `Switch to Desktop`
+- Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
 
 ### Step 2: Install from Discover
 
