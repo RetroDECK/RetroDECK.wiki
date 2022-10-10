@@ -278,15 +278,20 @@ Yes, check the file structure over at Emulationstation DE's user guide on gitlab
 
 ## How do you switch between themes inside of RetroDECK?
 <details><summary>Click here to see the answer</summary>
-> On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+
+On the Steam Deck: you can switch between them by pressing the `(☰)` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 </details>
 
 ## "Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)?
 <details><summary>Click here to see the answer</summary>
-Please make sure you are specifically using a theme that is compatible with [ES-DE](https://www.es-de.org). <br>
-If you are trying to use a theme that was built for Batocera it will likely not be compatible.<br>
-ES-DE uses a unique theme engine so themes are not directly portable from Batocera. <br>
-Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes) for more details.
+
+* Please make sure you are specifically using a theme that is compatible with [ES-DE](https://www.es-de.org). <br>
+
+* If you are trying to use a theme that was built for Batocera it will likely not be compatible.<br>
+
+* ES-DE uses a unique theme engine so themes are not directly portable from Batocera. <br>
+
+* Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes) for more details.
 </details>
 
 
