@@ -2,7 +2,7 @@
 
 All information is subject to change and not final
 
-## Important: New save sub-folders structure for RetroArch in 0.5.0b
+## Important: New save folder structure for RetroArch in 0.5.0b
 
 **General information:**
 
