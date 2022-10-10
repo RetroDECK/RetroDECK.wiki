@@ -36,7 +36,7 @@ _Example: Structure of the `~/retrodeck/saves/` folder_
 
 **How saves are stored in RetroDECK post 0.5.0b:**
 
-_Example: Structure of the `/retrodeck/saves/` folder and with new sub-folders_
+_Example: Structure of the `~/retrodeck/saves/` folder and with new sub-folders_
 
     ~/retrodeck/saves/nes/Super Mario Bros. 3.save
 
