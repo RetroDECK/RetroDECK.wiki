@@ -73,7 +73,7 @@ Since RetroArch will be looking for your saves in new locations, RetroDECK will 
 
 The saves will still be in the `~/retrodeck/saves` folder, but will also be moved into a new folder that matches what system the associated game is on.
 
- _Example: Super Mario Bros 3 on the NES_<br>
+ _Example: Game save - The Legend of Zelda on the NES_<br>
 
 `~/retrodeck/saves/The Legend of Zelda.save`
 
@@ -81,7 +81,7 @@ The saves will still be in the `~/retrodeck/saves` folder, but will also be move
 
  `~/retrodeck/saves/nes/The Legend of Zelda.save`
 
- _Example 2 : Super Mario Bros 3 on the NES_<br>
+ _Example 2: Save state - Super Mario Bros 3 on the NES_<br>
 
 `~/retrodeck/state/Super Mario Bros 3.savestate`
 
