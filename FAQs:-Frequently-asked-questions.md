@@ -32,20 +32,27 @@ This is creating the RetroDECK.flatpak file that can be distributed as a file or
 I don't support the cooker user side.</details> 
 
 ### Why the name cooker? 🍲
-> That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
+<details><summary>Click here to see the answer</summary> 
+That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.</details> 
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
->Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.
+<details><summary>Click here to see the answer</summary> 
+Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.</details> 
 
 ## Will you support other SteamOS based hand held devices?
->Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+<details><summary>Click here to see the answer</summary> 
+>Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.</details> 
 
 ## I see ~ refereed in documentation and examples, what does it mean?
-> The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
->
-> So for example the Steam Deck<br>
-> ~ = /home/deck<br>
-> Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)
+<details><summary>Click here to see the answer</summary> 
+The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
+
+So for example the Steam Deck<br>
+
+~ = /home/deck<br>
+
+Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details> 
+
 
 ## When does the next version of RetroDECK come out?
 > When it's ready.
