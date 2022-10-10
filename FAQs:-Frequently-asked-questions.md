@@ -13,7 +13,14 @@ No, this can never be done for legal reasons.</details>
 ### Can you at least point me towards where I can get them?
 <details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.</details>
 
-## Retrodeck IS a flatpak, what is it?
+## Why are games call ROMs?
+<details><summary>Click here to see the answer</summary>
+
+ROM stands for "Read Only Memory" and was a common method to store games.<br> 
+The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
+Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) </details> 
+
+## Retrodeck is a flatpak, what is it?
 
 <details><summary>Click here to see the answer</summary>
 
@@ -24,7 +31,7 @@ This is creating the RetroDECK.flatpak file that can be distributed as a file or
 
 [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.</details>
 
-## What is cooker?
+## What is RetroDECK cooker?
 <details><summary>Click here to see the answer</summary>
 
  Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
@@ -73,12 +80,7 @@ After the upcoming version.</details>
 
 Some time in the future.</details> 
 
-## Why are games call ROMs?
-<details><summary>Click here to see the answer</summary>
 
-ROM stands for "Read Only Memory" and was a common method to store games.<br> 
-The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
-Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) </details> 
 
 # Other Emulation Solutions
 
