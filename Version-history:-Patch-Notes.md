@@ -72,6 +72,18 @@ The saves will still be in the `~/retrodeck/saves` folder, but will also be move
 
  `~/retrodeck/saves/nes/Super Mario Bros 3.save`
 
+### Why could not all saves be moved automatically? 
+
+If you have a large ROM library, it is likely you will have multiple versions of the same game across multiple systems.
+
+RetroArch creates save files that have the same name as the original ROM file. If there are multiple ROM files with the same name as a save, there is no way to tell which system the save belongs to.
+
+In the interest of ultimate safety for your saves, we only sort files we can be sure of. It is unfortunate that some saves may need to be sorted manually for some users, but this is a one time process that will keep your saves safer in the long run.
+
+### How do I move them manually? 
+
+The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode to the corresponding sub-folder inside `/retrodeck/saves/(system sub-folder)`. 
+
 ### Where can I find saves that could not be moved?
 
 If you see a message after the migration process saying some of your saves could not be sorted automatically, they will be found where they have always been, in `~/retrodeck/saves`. 
@@ -99,17 +111,6 @@ A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 That's it, you'll be back to crushing skulls in no time!
 
-### Why could not all saves be moved automatically? 
-
-If you have a large ROM library, it is likely you will have multiple versions of the same game across multiple systems.
-
-RetroArch creates save files that have the same name as the original ROM file. If there are multiple ROM files with the same name as a save, there is no way to tell which system the save belongs to.
-
-In the interest of ultimate safety for your saves, we only sort files we can be sure of. It is unfortunate that some saves may need to be sorted manually for some users, but this is a one time process that will keep your saves safer in the long run.
-
-### How do I move them manually? 
-
-The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode to the corresponding sub-folder inside `/retrodeck/saves/(system sub-folder)`. 
 
 ## Major features
 
