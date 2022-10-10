@@ -129,7 +129,7 @@ A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 That's it, you'll be back to crushing skulls in no time!
 
 
-## Major features
+## Major features of 0.5.0b
 
 > * New save sub-folders structure for RetroArch.  
 > * New logo made by Pixelguin
@@ -148,7 +148,7 @@ That's it, you'll be back to crushing skulls in no time!
 > ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
 > ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
 
-## Updates & minor additions
+## Updates & minor additions of 0.5.0b
 
 > * Implemented first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
@@ -163,11 +163,11 @@ That's it, you'll be back to crushing skulls in no time!
 > * All included themes updated to their latest version.
 
 
-## Bugfixes
+## Bugfixes in 0.5.0b
 
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
 > * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
 
-## Other
+## Other changes
 > * Migrated the development of the RetroDECK project to buildstream
