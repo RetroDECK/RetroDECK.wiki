@@ -46,7 +46,7 @@ Note that the `roms` folder location can be different depending on where you cho
 
 ### **Choice: Internal**<br>
 If during the installation of RetroDECK you choose the Internal option for the roms folder:<br>
-The roms folder is:`~/retrodeck/bios/` 
+The roms folder is:`~/retrodeck/roms/` 
 
 ### **Choice: SDCard**<br>
 If during the installation of RetroDECK you choose the SDCard option for the roms folder:<br>
