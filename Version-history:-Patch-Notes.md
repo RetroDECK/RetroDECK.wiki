@@ -114,9 +114,9 @@ A game save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
 
-    `~/retrodeck/roms/genesis/Mortal Kombat 3.rom`
+    ~/retrodeck/roms/genesis/Mortal Kombat 3.rom
 
-    `~/retrodeck/roms/snes/Mortal Kombat 3.rom`
+    ~/retrodeck/roms/snes/Mortal Kombat 3.rom
 
 If you have playing on the SNES, the save will need to be moved to:
 
@@ -131,9 +131,9 @@ A save state from Street Fighter 2: `states/Street Fighter 2.savestate`
 
 Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
 
-    `~/retrodeck/roms/genesis/Street Fighter 2.rom`
+    ~/retrodeck/roms/genesis/Street Fighter 2.rom
 
-    `~/retrodeck/roms/snes/Street Fighter 2.rom`
+    ~/retrodeck/roms/snes/Street Fighter 2.rom
 
 If you have playing on the SNES, the save will need to be moved to:
 
