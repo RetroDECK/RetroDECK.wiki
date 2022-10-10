@@ -15,7 +15,7 @@
 - After this is done you can now see RetroDECK in Steam Deck's gamemode after you return to it from desktop mode.
 
 ### Step 3: Configure the official controller layout
-- Go back into gamemode 
+- Go back into gamemode by pressing the return to gamemode icon on the desktop.
 - Go to RetroDECK on the Steam Grid under Library - Non-Steam
 - Press the controller icon 
 - Go into the Controller Layouts and press "Community Layouts" 
