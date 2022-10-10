@@ -1,32 +1,35 @@
 # General questions:
 
-
-
 ## What is the scope of this project?</summary>
-<details><summary>Click here to see the answer</summary>  The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the 
+<details><summary>Click here to see the answer</summary> 
+
+The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the 
 "Whats the long term vision and goals on the Home page of this wiki". </details>
 
 ## Do you include any games, firmware or BIOS?
-> No, this can never be done for legal reasons.
+<details><summary>Click here to see the answer</summary> No, this can never be done for legal reasons.</details>
 
 ### Can you at least point me towards where I can get them?
-> Again...no, this can never be done for legal reasons.
+<details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.</details>
 
-## Flatpak, what is it?
+## Retrodeck IS a flatpak, what is it?
 
-> Retrodeck IS a flatpak so, what is a flatpak?<br/>
-> A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
+<details><summary>Click here to see the answer</summary>
+
+A flatpak is generated from a manifest, our manifest is this: https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
 There is a software named flatpak-builder that is reading that manifest and downloads and builds everything that is needed.<br/>
-> 
-> This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.<br/>
-> 
-> [Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
+
+This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.<br/>
+
+[Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.</details>
 
 ## What is cooker?
-> Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
+<details><summary>Click here to see the answer</summary>
+
+ Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
 > As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
 > More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
-I don't support the cooker user side.
+I don't support the cooker user side.</details> 
 
 ### Why the name cooker? 🍲
 > That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
