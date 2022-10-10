@@ -21,14 +21,12 @@
 - Add the official test layout for RetroDECK created by Xargon currently called: "TEST RetroDECK Offical Controller Config"
 - You can now use RetroDECK
 - **NOTE:** Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
-- Enjoy!
 
 ### Step 4 (Optional): Extras
 - Read up on the [Steam Deck: Hotkeys](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys) to ease your navigation.
 - Read up on the [EmulationStation DE: User Guide](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-User-Guide)
 - Check out our other Software recommendations [Steam Deck: Software recomendations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Software-recomendations).
 - Get RetroDECK logo with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
-
 
 # How do I update RetroDECK?
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
