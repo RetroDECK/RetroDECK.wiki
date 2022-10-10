@@ -142,8 +142,9 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 
 ## What can RetroDECK emulate?
 <details><summary>Click here to see the answer</summary>
-Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported).
-Some emulators may still not be available yet as we are adding them one by one.</details>
+Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
+Some emulators may still not be available yet as we are adding them one by one.<br>
+You are also bound by the hardware constraints of your device for example the Steam Deck.</details>
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
