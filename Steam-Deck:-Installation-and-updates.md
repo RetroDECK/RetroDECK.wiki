@@ -8,7 +8,7 @@
 - Open the Discover application.
 - **NOTE:** Depending on what language you have set in Desktop mode your Discover application can be named differently.
 - Inside Discover search for RetroDECK and press the install button.
-- After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
+- After the installation is finished, launch RetroDECK from Discover or in the program menu under `Games > RetroDECK`.
 - Follow the first time setup instructions and choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
 - Open Steam while still in desktop mode.
 - Inside Steam go to the tab Games - press the "Add non Steam game to My library" and select RetroDECK to add it into your library.
