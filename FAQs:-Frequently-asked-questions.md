@@ -128,9 +128,10 @@ You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that on
 </details>
 
 ## What is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
-> ES-DE and RetroDECK are separate projects, but we collaborate to give the best possible user experience.<br>
-> We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features.  
-> [Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
+<details><summary>Click here to see the answer</summary>
+ES-DE and RetroDECK are separate projects, but we collaborate to give the best possible user experience.<br>
+We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features.  
+[Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck) </details>
 
 # RetroDECK questions:
 
