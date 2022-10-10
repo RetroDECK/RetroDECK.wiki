@@ -83,7 +83,7 @@ For example, this save file could not be sorted automatically, because there are
 _Example:_<br> 
 A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
-**Two roms with the same name exist one for the SNES and one for the Genesis/Megadrive:**
+**Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:**
 
     `~/retrodeck/roms/genesis/Mortal Kombat 3.rom`
 
