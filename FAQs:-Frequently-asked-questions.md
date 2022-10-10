@@ -292,6 +292,7 @@ Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/b
 
 ## Why does the theme layout look squished?
 <details><summary>Click here to see the answer</summary>
+
 * The Steam Deck has a screen aspect ratio of `16:10` and most themes that you will find are built for an aspect ratio of `16:9`.  Depending on the theme's design this may cause the layout to appear squished when using it on the Steam Deck's display. <br> 
 
 * All of the included themes are built for 16:10 aspect ratio so you should not see this issue with any of them; however if you are downloading a theme from another source there is a chance this can occur for you. <br>
