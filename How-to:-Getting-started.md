@@ -50,7 +50,7 @@ The roms folder is:`~/retrodeck/roms/`
 
 ### **Choice: SDCard**<br>
 If during the installation of RetroDECK you choose the SDCard option for the roms folder:<br>
-The roms folder is: `<sdcard>/retrodeck/roms`<br>
+The roms folder is: `<sdcard>/retrodeck/roms/`<br>
 
 (Please note that the `<sdcard>` is an example and not called so inside your Linux/SteamOS system but rather your unique per SDCard ID number).<br>
 
