@@ -18,7 +18,7 @@
 - Go back into gamemode by pressing the return to gamemode icon on the desktop.
 - Go to RetroDECK on the Steam Grid under `Library > Non-Steam`
 - Press the `Controller Icon`
-- Go into the `Controller Layouts` and press `Community Layouts`
+- Go into `Controller Layouts` and press `Community Layouts`
 - Add the official test layout for RetroDECK currently called: `TEST RetroDECK Offical Controller Config` created by Xargon.
 - You can now use RetroDECK
 - **NOTE:** Some Emulators requires BIOS and/or Firmware to run.<BR>
