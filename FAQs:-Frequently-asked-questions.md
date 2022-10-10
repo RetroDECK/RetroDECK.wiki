@@ -49,13 +49,14 @@ The tilde character ~  is the a short way of saying the logged in users home dir
 
 So for example the Steam Deck<br>
 
-~ = /home/deck<br>
+`~ = /home/deck`<br>
 
 Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details> 
 
 
 ## When does the next version of RetroDECK come out?
-> When it's ready.
+<details><summary>Click here to see the answer</summary>
+> When it's ready.</details> 
 
 ### When does the version after the upcoming version come out?
 > After the upcoming version.
