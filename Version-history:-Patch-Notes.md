@@ -22,9 +22,9 @@ In the long run, it is about the safety of your saves and we feel it's better to
 
 By default, RetroArch (which handles emulation of most older systems) puts all your saves together in one folder. <br>
 This is normally not an issue, but what you if you want to play the same game but different versions of it across multiple systems? <br>
-RetroArch has no way of telling the difference between a save for `Mortal Kombat 3` on the Sega Genesis and on the Super Nintendo when the saves are all bundled together. RetroDECK is moving to a save storage structure where every save file is in a per system sub-folder inside of the `~/retrodeck/saves/saves` folder.
+RetroArch has no way of telling the difference between a save for `Mortal Kombat 3` on the Sega Genesis and on the Super Nintendo when the saves are all bundled together. RetroDECK is moving to a save storage structure where every save file is in a per system sub-folder inside of the `~/retrodeck/saves/` for game saves or `~/retrodeck/states/` for save states.
 
-**How saves are stored in RetroDECK pre 0.5.0b:**
+### How saves are stored in RetroDECK pre 0.5.0b:
 
 _Example: Structure of the `~/retrodeck/saves/` folder_
     
@@ -32,9 +32,14 @@ _Example: Structure of the `~/retrodeck/saves/` folder_
 
     ~/retrodeck/saves/Sonic the Hedgehog.save
 
-    ~/retrodeck/saves/Super Mario Bros. 3.save`
+_Example: Structure of the `~/retrodeck/states/` folder_
+    
+    ~/retrodeck/saves/Final Fantasy VI.savestate
 
-**How saves are stored in RetroDECK post 0.5.0b:**
+    ~/retrodeck/saves/Sonic the Hedgehog 2.savestate
+
+
+### How saves are stored in RetroDECK post 0.5.0b:
 
 _Example: Structure of the `~/retrodeck/saves/` folder and with new sub-folders_
 
@@ -42,7 +47,11 @@ _Example: Structure of the `~/retrodeck/saves/` folder and with new sub-folders_
 
     ~/retrodeck/saves/genesis/Sonic the Hedgehog.save
 
-    ~/retrodeck/saves/snes/Final Fantasy 3.save`
+_Example: Structure of the `~/retrodeck/states/` folder_
+    
+    ~/retrodeck/states/snes/Final Fantasy VI.savestate
+
+    ~/retrodeck/states/genesis/Sonic the Hedgehog 2.savestate
 
 Since RetroArch will be looking for your saves in new locations, RetroDECK will do its best to sort your saves into the new structure automatically, so you likely won't need to do anything except enjoy knowing your saves are safer than ever.
 
@@ -66,11 +75,19 @@ The saves will still be in the `~/retrodeck/saves` folder, but will also be move
 
  _Example: Super Mario Bros 3 on the NES_<br>
 
-`~/retrodeck/saves/Super Mario Bros 3.save`
+`~/retrodeck/saves/The Legend of Zelda.save`
 
  will be moved to
 
- `~/retrodeck/saves/nes/Super Mario Bros 3.save`
+ `~/retrodeck/saves/nes/The Legend of Zelda.save`
+
+ _Example 2 : Super Mario Bros 3 on the NES_<br>
+
+`~/retrodeck/state/Super Mario Bros 3.savestate`
+
+ will be moved to
+
+ `~/retrodeck/state/nes/Super Mario Bros 3.savestate`
 
 ### Why could not all saves be moved automatically? 
 
