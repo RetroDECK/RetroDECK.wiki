@@ -110,7 +110,7 @@ The saves can be moved like any other file, using the Dolphin file manager inclu
 
 ## Major features
 
-> * New save folders structure see above.  
+> * New save folders structure for RetroArch see above.  
 > * New logo made by Pixelguin
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
