@@ -1,12 +1,14 @@
 # General questions:
 
-<details><summary>What is the scope of this project?</summary>
+## What is the scope of this project?
+<details><summary>Click here to see the answer</summary>
 
 The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the 
 "Whats the long term vision and goals on the Home page of this wiki". </details>
 
 ## Do you include any games, firmware or BIOS?
-<details><summary>Click here to see the answer</summary> No, this can never be done for legal reasons.</details>
+<details><summary>Click here to see the answer</summary>
+No, this can never be done for legal reasons.</details>
 
 ### Can you at least point me towards where I can get them?
 <details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.</details>
