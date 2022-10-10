@@ -171,20 +171,24 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin` </d
 Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.</details>
 
 ## Is there a way to reset RetroDECK?
-> Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
->
-> Resets the whole RetroDECK at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset
-> ```
-> Resets RetroArch configs at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset-ra
-> ```
-> Resets all the standalone emulators configs at factory defaults:
-> ```bash
-> flatpak run net.retrodeck.retrodeck --reset-sa
-> ```
+<details><summary>Click here to see the answer</summary> 
+
+Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
+
+
+Resets the whole RetroDECK at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset
+```
+Resets RetroArch configs at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset-ra
+```
+Resets all the standalone emulators configs at factory defaults:
+```bash
+flatpak run net.retrodeck.retrodeck --reset-sa
+```
+</details>
 
 ## Where is my scraped data?
 > In `~/retrodeck/downloaded_media`
