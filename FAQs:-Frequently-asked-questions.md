@@ -144,7 +144,6 @@ Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Ste
 To add it into Steam please check 
 [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
 
-#
 
 ## Can I move the ROMs folder to another place?
 <details><summary>Click here to see the answer</summary> 
@@ -210,7 +209,7 @@ Images and videos takes a lot of space, you can clean some out under `~/retrodec
 Delete something else or buy more storage.
 </details>
 
-# If I installed RetroDECK from outside of discover, do I need to uninstall the application to update?
+## If I installed RetroDECK from outside of discover, do I need to uninstall the application to update?
 <details><summary>Click here to see the answer</summary>
 If you previously installed from outside of Discover, you can find the instructions here to
  
