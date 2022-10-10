@@ -287,7 +287,9 @@ Yes, check the file structure over at Emulationstation DE's user guide on gitlab
 
 ## How can I add more themes?
 <details><summary>Click here to see the answer</summary>
-In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: `~/retrodeck/themes`.</details>
+In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: <br>
+~/retrodeck/themes
+</details>
 
 ## How do you switch between themes inside of RetroDECK?
 <details><summary>Click here to see the answer</summary>
