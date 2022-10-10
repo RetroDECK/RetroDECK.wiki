@@ -112,17 +112,17 @@ For example, this save file could not be sorted automatically, because there are
 _Example: Game saves_<br> 
 A game save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
-**Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:**
+Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
 
     `~/retrodeck/roms/genesis/Mortal Kombat 3.rom`
 
     `~/retrodeck/roms/snes/Mortal Kombat 3.rom`
 
-**If you have playing on the SNES, the save will need to be moved to:**
+If you have playing on the SNES, the save will need to be moved to:
 
 `/retrodeck/saves/snes/Mortal Kombat 3.save`
 
-**If you have been playing on the Genesis/Megadrive, the save will need to be moved to:**
+If you have been playing on the Genesis/Megadrive, the save will need to be moved to:
 
 `/retrodeck/saves/genesis/Mortal Kombat 3.save`
 
@@ -131,17 +131,17 @@ A game save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 _Example 2: Save states _<br> 
 A save state from Street Fighter 2: `states/Street Fighter 2.savestate`
 
-**Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:**
+Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
 
     `~/retrodeck/roms/genesis/Street Fighter 2.rom`
 
     `~/retrodeck/roms/snes/Street Fighter 2.rom`
 
-**If you have playing on the SNES, the save will need to be moved to:**
+If you have playing on the SNES, the save will need to be moved to:
 
 `/retrodeck/states/snes/Street Fighter 2.savestate`
 
-**If you have been playing on the Genesis/Megadrive, the save will need to be moved to:**
+If you have been playing on the Genesis/Megadrive, the save will need to be moved to:
 
 `/retrodeck/states/genesis/Street Fighter 2.savestate`
 
