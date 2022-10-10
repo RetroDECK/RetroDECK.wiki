@@ -22,7 +22,7 @@ In the long run, it is about the safety of your saves and we feel it's better to
 
 By default, RetroArch (which handles emulation of most older systems) puts all your saves together in one folder. <br>
 This is normally not an issue, but what you if you want to play the same game but different versions of it across multiple systems? <br>
-RetroArch has no way of telling the difference between a save for Mortal Kombat 3 on the Sega Genesis and on the Super Nintendo when the saves are all bundled together. RetroDECK is moving to a save storage structure where every save file is in a per system sub-folder inside of the `/saves` and `/states` folder.
+RetroArch has no way of telling the difference between a save for `Mortal Kombat 3` on the Sega Genesis and on the Super Nintendo when the saves are all bundled together. RetroDECK is moving to a save storage structure where every save file is in a per system sub-folder inside of the `/saves` folder.
 
 **How saves are stored in RetroDECK pre 0.5.0b:**
 
