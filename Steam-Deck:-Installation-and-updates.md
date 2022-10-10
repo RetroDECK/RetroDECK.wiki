@@ -4,7 +4,7 @@
 - Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
 
 ### Step 2: Install from Discover
-- [NOTE] Depending on what language you have set in Desktop mode your Discover application can be named differently.
+- **NOTE:** Depending on what language you have set in Desktop mode your Discover application can be named differently.
 - Open the Discover application.
 - In Discover search for RetroDECK and press the install button.
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
@@ -20,7 +20,7 @@
 - Go into the Controller Layouts and press "Community Layouts" 
 - Add the official test layout for RetroDECK created by Xargon currently called: "TEST RetroDECK Offical Controller Config"
 - You can now use RetroDECK
-- [NOTE] Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
+- **NOTE:** Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
 - Enjoy!
 
 ### Step 4 (Optional): Extras
@@ -37,4 +37,4 @@
 - If there are any updates available it will be shown here.
 - Click the "Update" button or "Update all" button.
 - Done
-- [NOTE] In the future Valve might implement a way to update Flatpaks inside of gamemode.
+- **NOTE:** In the future Valve might implement a way to update flatpaks inside of gamemode.
