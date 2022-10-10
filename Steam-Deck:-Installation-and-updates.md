@@ -1,24 +1,24 @@
 # How do I install RetroDECK?
 
 ### Step 1: Go to Desktop Mode
-- Put the Steam Deck into Desktop Mode (Steam button - Power - Switch to Desktop)
+- Put the Steam Deck into Desktop Mode `Steam button` - `Power` - `Switch to Desktop`
 
 ### Step 2: Install from Discover
 - **NOTE:** Depending on what language you have set in Desktop mode your Discover application can be named differently.
 - Open the Discover application.
-- In Discover search for RetroDECK and press the install button.
+- Inside Discover search for RetroDECK and press the install button.
 - After the installation is finished, launch RetroDECK from Discover or the program menu (under Games - RetroDECK).
-- Follow the first time setup instructions and choose where RetroDECK should create the roms folders (Internal or SDCard).
+- Follow the first time setup instructions and choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
 - Open Steam while still in desktop mode.
 - Inside Steam go to the tab Games - press the "Add non Steam game to My library" and select RetroDECK to add it into your library.
-- After this is done you can now see RetroDECK in Steam Deck's Gamemode after you return to it from Desktop Mode.
+- After this is done you can now see RetroDECK in Steam Deck's gamemode after you return to it from desktop mode.
 
 ### Step 3: Configure the official controller layout
 - Go back into gamemode 
 - Go to RetroDECK on the Steam Grid under Library - Non-Steam
 - Press the controller icon 
 - Go into the Controller Layouts and press "Community Layouts" 
-- Add the official test layout for RetroDECK created by Xargon currently called: "TEST RetroDECK Offical Controller Config"
+- Add the official test layout for RetroDECK created by Xargon currently called: `TEST RetroDECK Offical Controller Config`
 - You can now use RetroDECK
 - **NOTE:** Some Emulators requires BIOS and/or Firmware to run please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) on this wiki
 
