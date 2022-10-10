@@ -156,14 +156,19 @@ In the future we wish to include a themes browser and downloader, but for the mo
 Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. To add it into Steam please check [Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
 
 ## Do I have to uninstall the previous version before installing the newest via terminal?
-> Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).
+<details><summary>Click here to see the answer</summary>
+Only if you previously not installed from Discover, you can find the instructions [here](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates) and [here](https://github.com/XargonWan/RetroDECK/wiki/Developer-notes#managing-retrodeck-flatpak-file).</details>
 
 ## After installing RetroDECK manually, Discover is not opening or giving me some errors?
-> This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
-However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
+<details><summary>Click here to see the answer</summary>
 
-## Can I move the ROMs folder to another place? 
-> Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.
+This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
+However you can run this to fix it: `flatpak remote-delete retrodeck-origin` </details>
+
+## Can I move the ROMs folder to another place?
+<details><summary>Click here to see the answer</summary> 
+
+Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.</details>
 
 ## Is there a way to reset RetroDECK?
 > Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
