@@ -83,11 +83,11 @@ The saves will still be in the `~/retrodeck/saves` folder, but will also be move
 
  _Example 2: Save state - Super Mario Bros 3 on the NES_<br>
 
-`~/retrodeck/state/Super Mario Bros 3.savestate`
+`~/retrodeck/states/Super Mario Bros 3.savestate`
 
  will be moved to
 
- `~/retrodeck/state/nes/Super Mario Bros 3.savestate`
+ `~/retrodeck/states/nes/Super Mario Bros 3.savestate`
 
 ### Why could not all saves be moved automatically? 
 
