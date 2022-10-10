@@ -88,7 +88,7 @@ Also read:
 RetroDECK comes with several themes built in for the ES-DE interface.
 
 ## How to switch between themes?
-* On the Steam Deck: you can switch between them by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use. 
+* On the Steam Deck: you can switch between them by pressing the `☰` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use. 
 
 ## How to add more themes?
 [More information on themes and how to add more](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-Themes)
