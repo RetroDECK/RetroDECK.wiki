@@ -4,15 +4,14 @@ All information is subject to change and not final
 
 ## Important: New save folders structure for RetroArch
 
+[I see ~ refereed in documentation and examples, what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
+
 **NOTE:**<br>
 For the sake of the, the word "saves" is used to reference both save files and state files. Both files are treated in the same manner, the only difference is that saves are located at. 
 
 **PLEASE NOTE:** <br>
 During the migration process PLEASE BE PATIENT. <br>
 If you have a large ROM library this migration process can take several minutes, but only needs to happen once. 
-
-
-[I see ~ refereed in documentation and examples, what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
 ### Why are you changing the save folder structure?
 
