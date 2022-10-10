@@ -201,7 +201,7 @@ The website is down, check screenscraper.fr when they get back up.
 
 ## My systems storage ran out after scraping!
 <details><summary>Click here to see the answer</summary>
-Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
+Images and videos takes a lot of space, you can clean some out under ~/retrodeck/downloaded_media
 </details>
 
 ### But I still want them!
