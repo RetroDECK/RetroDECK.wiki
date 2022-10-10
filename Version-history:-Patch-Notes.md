@@ -110,7 +110,7 @@ In the `~/retrodeck` folder there will also be a file called `manual_sort_needed
 For example, this save file could not be sorted automatically, because there are multiple ROMs in the library with the same name.
 
 _Example:_<br> 
-A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
+A game save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 **Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:**
 
@@ -126,7 +126,24 @@ A save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 `/retrodeck/saves/genesis/Mortal Kombat 3.save`
 
-That's it, you'll be back to crushing skulls in no time!
+
+
+_Example: 2_<br> 
+A save state from Street Fighter 2: `states/Street Fighter 2.savestate`
+
+**Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:**
+
+    `~/retrodeck/roms/genesis/Street Fighter 2.rom`
+
+    `~/retrodeck/roms/snes/Street Fighter 2.rom`
+
+**If you have playing on the SNES, the save will need to be moved to:**
+
+`/retrodeck/states/snes/Street Fighter 2.savestate`
+
+**If you have been playing on the Genesis/Megadrive, the save will need to be moved to:**
+
+`/retrodeck/states/genesis/Street Fighter 2.savestate`
 
 
 ## Major features of 0.5.0b
