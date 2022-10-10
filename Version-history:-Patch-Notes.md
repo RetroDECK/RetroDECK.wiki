@@ -2,19 +2,112 @@
 
 All information is subject to change and not final
 
-## New save folders structure in 0.5.0b
+## Important: New save folders structure for RetroArch
 
-### Why are you changing the save folder structure? 
+**IMPORTANT NOTE:**<br>
+For the sake of the, the word "saves" is used to reference both save files and state files. Both files are treated in the same manner, the only difference is that saves are located at. 
+
+During the migration process PLEASE BE PATIENT. If you have a large ROM library this migration process can take several minutes, but only needs to happen once. 
+
+### Why are you changing the save folder structure?
+
+In the long run, it is about the safety of your saves and we feel it's better to tackle this now during the beta period then later. 
+
+By default, RetroArch (which handles emulation of most older systems) puts all your saves together in one folder. <br>
+This is normally not an issue, but what you if you want to play the same game but different versions of it across multiple systems? <br>
+RetroArch has no way of telling the difference between a save for Mortal Kombat 3 on the Sega Genesis and on the Super Nintendo when the saves are all bundled together. RetroDECK is moving to a save storage structure where every save file is in a per system sub-folder inside of the `/saves` and `/states` folder.
+
+**How saves are stored in RetroDECK pre 0.5.0b:**
+
+_Example: Structure of the `saves/` folder_
+    
+    ~/retrodeck/saves/Final Fantasy 3.save
+
+    ~/retrodeck/saves/Sonic the Hedgehog.save
+
+    ~/retrodeck/saves/Super Mario Bros. 3.savestate`
+
+**How saves are stored in RetroDECK post 0.5.0b:**
+
+_Example: Structure of the `saves/` folder and with new sub-folders_
+
+    ~/retrodeck/saves/nes/Super Mario Bros. 3.save
+
+    ~/retrodeck/saves/genesis/Sonic the Hedgehog.save
+
+    ~/retrodeck/states/snes/Final Fantasy 3.savestate`
+
+Since RetroArch will be looking for your saves in new locations, RetroDECK will do its best to sort your saves into the new structure automatically, so you likely won't need to do anything except enjoy knowing your saves are safer than ever.
 
 ### How will it work?
 
+* The fist time you run RetroDECK after upgrading from a previews version to 0.5.0b a new dialog prompt will appear letting you that the migration process will start after pressing `OK`.
+
+* The migration process matches up all of your saves with all of your ROMs. 
+
+* Once a match is found, the save is moved to where the sub-folder it needs to be in. 
+
+* At the end of the process RetroDECK will let you know if any saves could not be sorted automatically.
+
+* **NOTE:** Only saves created by RetroArch need to be sorted, standalone emulators such as Yuzu and Citra already use their own folder structure and don't need to go through this process.
+
+* **NOTE:** If a match can't be found (for instance if you have a save for Mortal Kombat 3 and have both the SNES and Genesis editions in your ROM library) the save will be left alone and will need to be sorted manually, since only you will know for sure what system you were playing that game on. 
+
+
+~/retrodeck/saves
+and state files are located at
+~/retrodeck/states
+The process for manually sorting files will be the same inside these two folders.
+
+
+
+
 ### Where will my saves be moved to? 
+
+ he saves will still be in the ~/retrodeck/saves folder, but will also be moved into a new folder that matches what system the associated game is on.
+
+ _Example: Super Mario Bros 3 on the NES_<br>
+`~/retrodeck/saves/Super Mario Bros 3.save`
+
+ will be moved to
+
+ `~/retrodeck/saves/nes/Super Mario Bros 3.save`
 
 ### Where can I find saves that could not be moved?
 
+If you see a message after the migration process saying some of your saves could not be sorted automatically, they will be found where they have always been, in ~/retrodeck/saves. 
+
+In the ~/retrodeck folder there will also be a file called manual_sort_needed.log listing every save that could not be sorted automatically with a reason it was not moved. In order to be used again, these files will need to be moved into the folder matching the name of the system that the game the save belongs to runs on.
+
+For example, this save file could not be sorted automatically, because there are multiple ROMs in the library with the same name:
+
+saves/Mortal Kombat 3.save
+
+roms
+    /genesis/Mortal Kombat 3.game
+   /snes/Mortal Kombat 3.game
+
+If you have been getting fatalities on SNES, the save will need to be moved to
+
+saves/snes/Mortal Kombat 3.save
+
+or, if you have been using the blood codes on Genesis, the save will need to be moved to
+
+saves/genesis/Mortal Kombat 3.save
+
+That's it, you'll be back to crushing skulls in no time!
+
 ### Why could not all saves be moved automatically? 
 
+If you have a large ROM library, it is likely you will have multiple versions of the same game across multiple systems.
+
+RetroArch creates save files that have the same name as the original ROM file. If there are multiple ROM files with the same name as a save, there is no way to tell which system the save belongs to.
+
+In the interest of ultimate safety for your saves, we only sort files we can be sure of. It is unfortunate that some saves may need to be sorted manually for some users, but this is a one time process that will keep your saves safer in the long run.
+
 ### How do I move them manually? 
+
+The saves can be moved like any other file, using the Dolphin file manager included in the Steam Deck desktop mode. 
 
 ## Major features
 
