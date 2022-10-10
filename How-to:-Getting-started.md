@@ -22,9 +22,9 @@ Read and follow the:
 
 * [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
 
-Note that `Step 2: BIOS & Firmware` and `Step 3: ROMs` of this guide needs to be done in desktop mode.
-
 # Step 2: BIOS & Firmware
+
+**NOTE:** On the Steam Deck this step needs to be done in Desktop Mode
 
 ## Information
 Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
@@ -36,6 +36,8 @@ Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-
 You have a BIOS for the PSX called `exampleBIOSPSX.bin`, you just put that file into the `~/retrodeck/bios/` folder.
 
 # Step 3: ROMs 
+
+**NOTE:** On the Steam Deck this step needs to be done in Desktop Mode
 
 ## On ROMs
 
