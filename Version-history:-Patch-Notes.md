@@ -10,7 +10,8 @@ For the sake of the, the word "saves" is used to reference both save files and s
 **PLEASE NOTE:** <br>
 During the migration process PLEASE BE PATIENT. <br>
 If you have a large ROM library this migration process can take several minutes, but only needs to happen once. 
-<br>
+
+
 [I see ~ refereed in documentation and examples, what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
 ### Why are you changing the save folder structure?
