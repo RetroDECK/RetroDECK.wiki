@@ -4,7 +4,7 @@ All information is subject to change and not final
 
 ## Important: New save folders structure for RetroArch
 
-**IMPORTANT NOTE:**<br>
+**NOTE:**<br>
 For the sake of the, the word "saves" is used to reference both save files and state files. Both files are treated in the same manner, the only difference is that saves are located at. 
 
 **PLEASE NOTE:** During the migration process PLEASE BE PATIENT. <br>
