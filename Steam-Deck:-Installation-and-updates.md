@@ -27,7 +27,7 @@ or
 [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) pages on this wiki.  
 
 ### Step 4 (Optional): Extras
-- Get RetroDECK logo with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Read up on the [Steam Deck: Hotkeys](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys) to ease your navigation.
 - Read up on the [EmulationStation DE: User Guide](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-User-Guide)
 - Check out our other software recommendations [Steam Deck: Software recomendations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Software-recomendations).
