@@ -184,4 +184,4 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
 
 ## Other changes
-> * Migrated the development of the RetroDECK project to buildstream
+> * Rewritten build and pubblication workflows
