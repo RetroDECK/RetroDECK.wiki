@@ -177,11 +177,11 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > * Updated all included themes to their latest version.
 
 
-## Bugfixes in 0.5.0b
+## Bug fixes in 0.5.0b
 
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
-> * Various smaller bugfixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
+> * Various smaller bug fixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
 
 ## Other changes
-> * Rewritten build and pubblication workflows
+> * Rewritten build and publication workflows
