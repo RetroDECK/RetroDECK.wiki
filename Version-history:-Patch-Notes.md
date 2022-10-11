@@ -2,7 +2,7 @@
 
 ## Important: New save folder structure and migration for RetroArch in 0.5.0b
 
-### General information:
+### General information
 
 
 [I see ~ refereed in documentation and examples, what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
