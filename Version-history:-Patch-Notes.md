@@ -173,7 +173,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > * Updated RetroArch, updated all cores and added new cores from 1.10.2 to 1.11.1<br>
 > [1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
 > [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
-> * Updated all the standalone emulators to their latest stable releases
+> * Updated all the standalone emulators to their latest releases
 > * All included themes updated to their latest version.
 
 
