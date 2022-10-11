@@ -174,7 +174,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > [1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
 > [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest releases
-> * All included themes updated to their latest version.
+> * Updated all included themes to their latest version.
 
 
 ## Bugfixes in 0.5.0b
