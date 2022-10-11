@@ -145,7 +145,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 
 ## Major features in 0.5.0b
 
-> * New save sub-folders structure for RetroArch.  
+> * New save sub-folders structure.  
 > * Implemented the first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
 > * Ability to log into your RetroAchievements account under the TOOLS menu.
 > * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
