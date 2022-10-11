@@ -143,7 +143,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 `/retrodeck/states/genesis/Street Fighter 2.savestate`
 
 
-## Major features of 0.5.0b
+## Major features in 0.5.0b
 
 > * New save sub-folders structure for RetroArch.  
 > * Implemented the first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
@@ -163,7 +163,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
 > ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
 
-## Updates & minor additions of 0.5.0b
+## Updates & minor additions in 0.5.0b
 
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
 > * Rewritten build and publication workflows
