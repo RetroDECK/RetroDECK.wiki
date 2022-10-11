@@ -1,4 +1,4 @@
-# 0.5.0b (Imminent - currently in development)
+# 0.5.0b (Imminent)
 
 ## Important: New save folder structure for RetroArch in 0.5.0b
 
