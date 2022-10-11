@@ -166,6 +166,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 ## Updates & minor additions of 0.5.0b
 
 > * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
+> * Rewritten build and publication workflows
 > * Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
 > For the full ES-DE patch notes follow these links:<br>
 > [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
@@ -182,6 +183,3 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
 > * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
 > * Various smaller bug fixes for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
-
-## Other changes
-> * Rewritten build and publication workflows
