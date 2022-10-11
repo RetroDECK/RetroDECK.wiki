@@ -11,8 +11,8 @@
 The word "saves" is used to reference both save files and save state files in this wiki article. Both files are treated in the same manner, the only difference is that saves are located at. 
 
 **PLEASE NOTE:** <br>
-During the migration process PLEASE BE PATIENT. <br>
-If you have a large ROM library this migration process can take several minutes, but only needs to happen once. 
+During the migration process PLEASE BE PATIENT, this only needs to be done once. <br>
+Depending on how large rom library you have, this migration process can take several minutes.
 
 ### Why are you changing the save folder structure?
 
