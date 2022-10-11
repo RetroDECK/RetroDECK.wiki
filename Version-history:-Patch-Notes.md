@@ -1,4 +1,4 @@
-# 0.5.0b - Release Date: (2022-10-VERY SOON)
+# 0.5.0b - Release Date: (2022-10-11)
 
 ## Important: New save folder structure and migration in 0.5.0b
 
