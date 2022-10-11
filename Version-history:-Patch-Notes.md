@@ -1,4 +1,4 @@
-# 0.5.0b (Imminent)
+# 0.5.0b - Release Date: (VERY SOON)
 
 ## Important: New save folder structure for RetroArch in 0.5.0b
 
