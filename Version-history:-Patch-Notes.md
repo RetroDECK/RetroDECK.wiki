@@ -1,6 +1,6 @@
 # 0.5.0b - Release Date: (2022-10-VERY SOON)
 
-## Important: New save folder structure and migration for RetroArch in 0.5.0b
+## Important: New save folder structure and migration in 0.5.0b
 
 ### General information
 
