@@ -13,7 +13,7 @@ The word "saves" is used to reference both save files and save state files in th
 **PLEASE BE PATIENT:** <br>
 The migration of the saves only needs to be done once. <br>
 Depending on how large roms library you have, this migration can take several minutes.<br>
-If you have an extremely large roms library (+5.000 roms) this process can take over an hour. 
+**NOTE:** If you have an extremely large roms library (+5.000 roms) this process can take over an hour. 
 
 ### Why are you changing the save folder structure?
 
