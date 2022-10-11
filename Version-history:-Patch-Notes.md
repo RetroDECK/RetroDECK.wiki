@@ -175,7 +175,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest releases
 > * Updated all included themes to their latest version.
-> * New configuration for XEMU (XBOX). 
+> * Enhanced the XEMU (XBOX) experience 
 
 
 ## Bug fixes in 0.5.0b
