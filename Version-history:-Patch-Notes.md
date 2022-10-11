@@ -152,6 +152,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > * Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
 > * Changed the DEFAULT Emulator for the PSX: Swanstation (Libretro) Core
 > * Added a new Standalone Emulator for the PSX: Duckstation.
+> * Enhanced the XEMU (XBOX) experience 
 > * New logo made by Pixelguin
 > * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
@@ -175,7 +176,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 > [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 > * Updated all the standalone emulators to their latest releases
 > * Updated all included themes to their latest version.
-> * Enhanced the XEMU (XBOX) experience 
+
 
 
 ## Bug fixes in 0.5.0b
