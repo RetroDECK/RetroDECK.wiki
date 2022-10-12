@@ -170,6 +170,20 @@ flatpak run net.retrodeck.retrodeck --reset-sa
 ```
 </details>
 
+
+## How do I uninstall RetroDECK?
+<details><summary>Click here to see the answer</summary> 
+
+**On the Steam Deck:**<br>
+
+Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`<br>
+
+* Go into Discover
+* Press the `Installed` tab and find RetroDECK
+* Press the `Uninstall` button
+
+</details>
+
 ## Where is my scraped data?
 <details><summary>Click here to see the answer</summary>
 In `~/retrodeck/downloaded_media`
