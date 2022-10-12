@@ -4,7 +4,7 @@
 
 > * Fixed an issue with Yuzu not being compiled correctly in 0.5.0b
 
-# 0.5.0b - Release Date: 2022-10-11
+# 0.5.0b - Release Date: 2022-10-12
 
 ## Important: New save folder structure and migration in 0.5.0b
 
