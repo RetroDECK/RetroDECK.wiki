@@ -332,10 +332,16 @@ The website is down, check screenscraper.fr when they get back up.
 
 ## My systems storage ran out after scraping!
 <details><summary>Click here to see the answer</summary>
-Images and videos takes a lot of space, you can clean some out under ~/retrodeck/downloaded_media
+Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
 </details>
 
 ### But I still want them!
 <details><summary>Click here to see the answer</summary>
 Delete something else or buy more storage.
+</details>
+
+
+## Can I move the downloaded_media folder?
+<details><summary>Click here to see the answer</summary>
+Currently you can't move the `~/retrodeck/downloaded_media`folder, but we plan to make it available in a future update.
 </details>
