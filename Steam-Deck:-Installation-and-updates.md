@@ -42,8 +42,8 @@
 - Press the `Controller Icon`
 - Go into `Controller Layouts` and press `Community Layouts`
 - Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
-- You can now use RetroDECK and it's ready to populate with games.
-- When you are done with these steps continue to follow the [Getting Started Guide ](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) from Step 2 and onward on how to add ROMS and BIOS.
+- You can now use RetroDECK and it's ready to populate with ROMS.
+- If you are unsure on how to add ROMS and BIOS to RetroDECK follow the [Getting Started Guide ](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) from Step 2 and onward on how to add them.
 
 ### Step 4 (Optional): Extras
 - Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
