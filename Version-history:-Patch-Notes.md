@@ -1,3 +1,5 @@
+# 0.5.2b - (In development)
+
 # 0.5.1b - Release Date: 2022-10-12
 
 ## Bug fixes in 0.5.1b
