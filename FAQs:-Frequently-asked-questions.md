@@ -343,5 +343,5 @@ Delete something else or buy more storage.
 
 ## Can I move the downloaded_media folder?
 <details><summary>Click here to see the answer</summary>
-Currently you can't move the `~/retrodeck/downloaded_media` folder, but we plan to make it available in a future update.
+Currently you can't move the ~/retrodeck/downloaded_media folder, but we plan to make it available in a future update.
 </details>
