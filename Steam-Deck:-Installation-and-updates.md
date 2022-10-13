@@ -7,7 +7,7 @@
 - Start RetroDECK first time in Desktop Mode
 - Choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
 - Put the BIOS inside `~/retrodeck/bios/`
-- Put the ROMS inside `~/retrodeck/roms/` or `<sdcard>/retrodeck/roms/`
+- Put the ROMS inside `~/retrodeck/roms/` or `<sdcard>/retrodeck/roms/` depending on your choice
 - In Steam desktop go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library.
 - **Optional:** Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Switch over to game mode and go to RetroDECK on the Steam Grid under `Library > Non-Steam`
