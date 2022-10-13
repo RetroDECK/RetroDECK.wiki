@@ -4,21 +4,29 @@
 <details><summary>Click here to see the answer</summary>
 
 The scope is to bring an easy and fancy emulation environment without the user has to mess up with the emulation settings by separating the emulated games from the rest of your Steam library. Also read the 
-"Whats the long term vision and goals" on the Home page of this wiki. </details>
+"Whats the long term vision and goals" on the Home page of this wiki. 
+
+</details>
 
 ## Do you include any games, firmware or BIOS?
 <details><summary>Click here to see the answer</summary>
-No, this can never be done for legal reasons.</details>
+No, this can never be done for legal reasons.
+
+</details>
 
 ### Can you at least point me towards where I can get them?
-<details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.</details>
+<details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.
+
+</details>
 
 ## Why are games call ROMs?
 <details><summary>Click here to see the answer</summary>
 
 ROM stands for "Read Only Memory" and was a common method to store games.<br> 
 The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
-Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) </details> 
+Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) 
+
+</details> 
 
 ## Retrodeck is a flatpak, what is it?
 
@@ -29,7 +37,9 @@ There is a software named flatpak-builder that is reading that manifest and down
 
 This is creating the RetroDECK.flatpak file that can be distributed as a file or be included in the official Flathub repository accessible from Discovery.<br/>
 
-[Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.</details>
+[Flaptak](https://docs.flatpak.org/en/latest/introduction.html) is like a sandbox, with its own read only filesystem that is different from your computer's filesystem, that's why flatpak is safer than installing something directly in your filesystem, moreover it persists after any SteamOS update.
+
+</details>
 
 ## What is RetroDECK cooker?
 <details><summary>Click here to see the answer</summary>
@@ -37,22 +47,30 @@ This is creating the RetroDECK.flatpak file that can be distributed as a file or
  Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
 > As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
 > More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
-I don't support the cooker user side.</details> 
+I don't support the cooker user side.
+
+</details> 
 
 ### Why the name cooker? 🍲
 <details><summary>Click here to see the answer</summary> 
 
-That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.</details> 
+That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
+
+</details> 
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
 
-Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.</details> 
+Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.
+
+</details> 
 
 ## Will you support other SteamOS based hand held devices?
 <details><summary>Click here to see the answer</summary> 
 
->Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.</details> 
+>Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+
+</details> 
 
 ## I see ~ refereed in documentation and examples, what does it mean?
 <details><summary>Click here to see the answer</summary> 
@@ -68,7 +86,9 @@ Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details>
 
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
-> When it's ready.</details> 
+> When it's ready.
+
+</details> 
 
 ### When does the version after the upcoming version come out?
 <details><summary>Click here to see the answer</summary>
@@ -78,14 +98,18 @@ After the upcoming version.</details>
 ### When does the version 1.0 of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
 
-Some time in the future.</details> 
+Some time in the future.
+
+</details> 
 
 # Other Emulation Solutions
 
 ## Are you related to EmuDeck?
 <details><summary>Click here to see the answer</summary>
 
-No, the two projects are not related. </details> 
+No, the two projects are not related. 
+
+</details> 
 
 ### So what's the difference between RetroDECK and EmuDeck?
 <details><summary>Click here to see the answer</summary>
@@ -106,16 +130,22 @@ In the beginning I was using a similar approach as EmuDeck, however I decided to
 Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
 However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
 
-**TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.</details> 
+**TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
+
+</details> 
 
 ### Can I install RetroDECK if I have EmuDeck already?
 <details><summary>Click here to see the answer</summary>
 
-Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK. </details> 
+Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK.
+
+ </details> 
 
 ## Are you related anyway to Batocera?
 <details><summary>Click here to see the answer</summary>
-No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).</details> 
+No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).
+
+</details> 
 
 
 ## Batocera or EmuDeck or RetroDECK I still don't get it?
@@ -127,6 +157,7 @@ No, but RetroDECK had some dialog before the project started with some of the Ba
 
 - RetroDECK is an all-in-one application that already provides everything you need without to many extra steps for the user.It is on flathub and thus allows the users to update the application via standard safe operative system update methods. 
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
+
 </details>
 
 ## What is your relationship with EmulationStation Desktop Edition (ES-DE)?<br>
@@ -134,7 +165,9 @@ You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that on
 
 ES-DE and RetroDECK are separate projects, but we collaborate to give the best possible user experience.<br>
 We have a unique partnership where inside the ES-DE code is a section just for RetroDECK specific features. <br>
-[Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck) </details>
+[Read more on ES-DE FAQs](https://gitlab.com/es-de/emulationstation-de/-/blob/master/FAQ.md#what-is-the-relationship-between-es-de-and-retrodeck)
+
+ </details>
 
 # RetroDECK questions:
 
@@ -142,13 +175,17 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 <details><summary>Click here to see the answer</summary>
 Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. <br>
 To add it into Steam please check 
-[Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.</details>
+[Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.
+
+</details>
 
 
 ## Can I move the ROMs folder to another place?
 <details><summary>Click here to see the answer</summary> 
 
-Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.</details>
+Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.
+
+</details>
 
 ## Is there a way to reset RetroDECK?
 <details><summary>Click here to see the answer</summary> 
@@ -187,12 +224,14 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 ## Where can I find the logfiles?
 <details><summary>Click here to see the answer</summary>
 > In `~/retrodeck/logs/retrodeck.log`
+
 </details>
 
 ## Can I add a single game to my Steam Library as I do with EmuDeck or Steam Rom Manager?
 <details><summary>Click here to see the answer</summary>
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
+
 </details>
 
 ## If I installed RetroDECK from outside of discover, do I need to uninstall the application to update?
@@ -209,7 +248,9 @@ or here
 <details><summary>Click here to see the answer</summary>
 
 This bug is appearing only when installing RetroDECK manually and not from Discover. The discover release is suggested for all the users.
-However you can run this to fix it: `flatpak remote-delete retrodeck-origin` </details>
+However you can run this to fix it: `flatpak remote-delete retrodeck-origin` 
+
+</details>
 
 
 # Emulation & Games questions:
@@ -219,11 +260,15 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin` </d
 <details><summary>Click here to see the answer</summary>
 Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
 Some emulators may still not be available yet as we are adding them one by one.<br>
-You are also bound by the hardware constraints of your device for example the Steam Deck.</details>
+You are also bound by the hardware constraints of your device for example the Steam Deck.
+
+</details>
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
-Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).</details>
+Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+
+</details>
 
 ## Game X/Y/Z is not working or showing black screen
 <details><summary>Click here to see the answer</summary>
@@ -232,27 +277,32 @@ Some emulators needs BIOS and/or firmware files, first you can check if you got 
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
 Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
+
 </details>
 
 ## PS2 games are not working or buggy
 <details><summary>Click here to see the answer</summary>
 It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
-Be sure to check that the bios files are in the [correct folder](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware#pcsx2-standalone-ps2).
+Be sure to check that the bios files are in the correct folder. Read more on the BIOS & Firmware page on this wiki.
+
 </details>
 
 ## XBOX games are slow on the Steam Deck
 <details><summary>Click here to see the answer</summary>
 Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest.
+
 </details> 
 
 ## The games are stuck at 30FPS!
 <details><summary>Click here to see the answer</summary>
 Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
+
 </details> 
 
 ## Fast forwarding is slow
 <details><summary>Click here to see the answer</summary>
 Same as above: Check the Power menu Framerate Limit.
+
 </details> 
 
 ## I configured RetroArch but the configuration was not saved.
@@ -260,6 +310,7 @@ Same as above: Check the Power menu Framerate Limit.
 Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
 The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
+
 </details>
 
 
@@ -270,6 +321,7 @@ If you find some better configurations however, you may contribute by sharing it
 <details><summary>Click here to see the answer</summary>
 In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: <br>
 ~/retrodeck/themes
+
 </details>
 
 ## How do you switch between themes inside of RetroDECK?
@@ -277,6 +329,7 @@ In the future we wish to include a themes browser and downloader, but for the mo
 
 **On the Steam Deck:**<br>
 you can switch between them by pressing the `☰` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+
 </details>
 
 ## "Why does the theme I am using not work?" or "Why does the layout look broken?" (black screen with blue text)?
@@ -289,6 +342,7 @@ you can switch between them by pressing the `☰` button to open the menu and th
 * ES-DE uses a unique theme engine so themes are not directly portable from Batocera. <br>
 
 * Please see ES-DE's [User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes) for more details.
+
 </details>
 
 
@@ -300,6 +354,7 @@ you can switch between them by pressing the `☰` button to open the menu and th
 * All of the included themes are built for 16:10 aspect ratio so you should not see this issue with any of them; however if you are downloading a theme from another source there is a chance this can occur for you. <br>
 
 * There are 2 ways to fix this if it does occur: (1) see if a specific version was built for `16:10` aspect ratio and use that instead or (2) edit the theme to make it compatible with that aspect ratio.
+
 </details>
 
 # Scraping questions
@@ -309,11 +364,13 @@ you can switch between them by pressing the `☰` button to open the menu and th
 Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
 
 ## [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+
 </details>
 
 ## Where is my scraped data?
 <details><summary>Click here to see the answer</summary>
 In `~/retrodeck/downloaded_media`
+
 </details>
 
 
@@ -328,11 +385,14 @@ You can pay them to get a bit more daily quota and show your support or just wai
 <details><summary>Click here to see the answer</summary>
 
 The website is down, check screenscraper.fr when they get back up.
+
 </details>
 
 ## My systems storage ran out after scraping!
 <details><summary>Click here to see the answer</summary>
+
 Images and videos takes a lot of space, you can clean some out under `~/retrodeck/downloaded_media`
+
 </details>
 
 ### But I still want them!
@@ -343,5 +403,7 @@ Delete something else or buy more storage.
 
 ## Can I move the downloaded_media folder?
 <details><summary>Click here to see the answer</summary>
-Currently you can't move the ~/retrodeck/downloaded_media folder, but we plan to make it available in a future update.
+
+Currently you can't move the # `~/retrodeck/downloaded_media` folder, but we plan to make it available in a future update.
+
 </details>
