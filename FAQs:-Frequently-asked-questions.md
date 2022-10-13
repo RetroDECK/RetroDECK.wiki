@@ -184,11 +184,6 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 
 </details>
 
-## Where is my scraped data?
-<details><summary>Click here to see the answer</summary>
-In `~/retrodeck/downloaded_media`
-</details>
-
 ## Where can I find the logfiles?
 <details><summary>Click here to see the answer</summary>
 > In `~/retrodeck/logs/retrodeck.log`
@@ -198,29 +193,6 @@ In `~/retrodeck/downloaded_media`
 <details><summary>Click here to see the answer</summary>
 > Not with RetroDECK, that's not the scope as previously mentioned.
 However we are open to evaluate any contribution.
-</details>
-
-## I got some weird error message about quota after scraping in a foreign language from screenscraper.fr!
-<details><summary>Click here to see the answer</summary>
-
-The error message mentions something about quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
-You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
-</details>
-
-### The error message says something about server or service
-<details><summary>Click here to see the answer</summary>
-
-The website is down, check screenscraper.fr when they get back up.
-</details>
-
-## My systems storage ran out after scraping!
-<details><summary>Click here to see the answer</summary>
-Images and videos takes a lot of space, you can clean some out under ~/retrodeck/downloaded_media
-</details>
-
-### But I still want them!
-<details><summary>Click here to see the answer</summary>
-Delete something else or buy more storage.
 </details>
 
 ## If I installed RetroDECK from outside of discover, do I need to uninstall the application to update?
@@ -290,12 +262,7 @@ The configuration must be saved willingly by going to: `Main Menu` ->  `Configur
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
 </details>
 
-## Can I manually add custom game images/videos/media for games that I can not scrape?
-<details><summary>Click here to see the answer</summary>
-Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
 
-## [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
-</details>
 
 # Theme questions:
 
@@ -333,4 +300,42 @@ you can switch between them by pressing the `☰` button to open the menu and th
 * All of the included themes are built for 16:10 aspect ratio so you should not see this issue with any of them; however if you are downloading a theme from another source there is a chance this can occur for you. <br>
 
 * There are 2 ways to fix this if it does occur: (1) see if a specific version was built for `16:10` aspect ratio and use that instead or (2) edit the theme to make it compatible with that aspect ratio.
+</details>
+
+# Scraping questions
+
+## Can I manually add custom game images/videos/media for games that I can not scrape?
+<details><summary>Click here to see the answer</summary>
+Yes, check the file structure over at Emulationstation DE's user guide on gitlab.<br>
+
+## [Manually copying game media files](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#manually-copying-game-media-files)
+</details>
+
+## Where is my scraped data?
+<details><summary>Click here to see the answer</summary>
+In `~/retrodeck/downloaded_media`
+</details>
+
+
+## I got some weird error message about quota after scraping in a foreign language from screenscraper.fr!
+<details><summary>Click here to see the answer</summary>
+
+The error message mentions something about quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
+You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
+</details>
+
+### The error message says something about server or service
+<details><summary>Click here to see the answer</summary>
+
+The website is down, check screenscraper.fr when they get back up.
+</details>
+
+## My systems storage ran out after scraping!
+<details><summary>Click here to see the answer</summary>
+Images and videos takes a lot of space, you can clean some out under ~/retrodeck/downloaded_media
+</details>
+
+### But I still want them!
+<details><summary>Click here to see the answer</summary>
+Delete something else or buy more storage.
 </details>
