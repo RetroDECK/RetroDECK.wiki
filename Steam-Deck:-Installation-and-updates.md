@@ -1,5 +1,20 @@
 # How do I install RetroDECK on the Steam Deck?
 
+## Quick guide
+
+- Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
+- Install RetroDECK from Discover
+- Start RetroDECK first time in Desktop Mode
+- Choose where RetroDECK should create the `roms` folders `Internal` or `SDCard`.
+- Put the BIOS inside `~/retrodeck/bios/`
+- Put the ROMS inside `~/retrodeck/roms/` or `<sdcard>/retrodeck/roms/`
+- In Steam desktop go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library.
+- **Optional:** Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- Switch over to game mode and go to RetroDECK on the Steam Grid under `Library > Non-Steam`
+- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+
+## Full step by step guide:
+
 ### Step 1: Go to Desktop Mode
 - Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
 
@@ -19,7 +34,7 @@
 - Go to RetroDECK on the Steam Grid under `Library > Non-Steam`
 - Press the `Controller Icon`
 - Go into `Controller Layouts` and press `Community Layouts`
-- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Offical Controller Config` created by Xargon.
+- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
 - You can now use RetroDECK
 - **NOTE:** Some Emulators requires BIOS and/or Firmware to run.<BR>
 Please check the [BIOS & Firmware page](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware) 
