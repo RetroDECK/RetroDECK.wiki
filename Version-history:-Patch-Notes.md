@@ -4,6 +4,10 @@
 
 ## Bug fixes in 0.5.2b
 
+> * Fixed Citra save migration folder
+> * Fixed a bug where the videos were not played correctly in some cases
+> * Fixed the Rewind tool
+
 # 0.5.1b - Release Date: 2022-10-13
 
 ## Bug fixes in 0.5.1b
