@@ -4,7 +4,7 @@
 
 ## Bug fixes in 0.5.2b
 
-> * Fixed a bug where the Citra save folder was duplicated
+> * Fixed a bug where the Citra save folder where duplicated
 > * Fixed a bug where scraped videos were not played correctly for certain systems
 > * Fixed the Rewind Tool
 
