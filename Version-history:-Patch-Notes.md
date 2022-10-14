@@ -5,7 +5,7 @@
 ## Bug fixes in 0.5.2b
 
 > * Fixed a bug where the Citra save folder was duplicated
-> * Fixed a bug where scraped videos where not played correctly for certain systems
+> * Fixed a bug where scraped videos would not played correctly for certain systems
 > * Fixed the Rewind Tool
 
 # 0.5.1b - Release Date: 2022-10-13
