@@ -16,7 +16,7 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 
 ## Community Management
 ### [Atari](https://github.com/Hew-ux)
-Is also part of the [Batocera](https://batocera.org/)
+Is also part of [Batocera](https://batocera.org/)
 
 ## Information & Communication
 ### [Lazorne](https://github.com/Lazorne)
