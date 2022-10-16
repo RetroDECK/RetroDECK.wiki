@@ -1,3 +1,5 @@
+# 0.6.0b - Release Date: TBA
+
 # 0.5.3b - Release Date: (In development)
 
 # 0.5.2b - Release Date: 2022-10-14
