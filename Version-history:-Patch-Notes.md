@@ -1,4 +1,4 @@
-# 0.6.0b - Release Date: TBA
+# 0.6.0b - Release Date: (In development)
 
 # 0.5.3b - Release Date: (In development)
 
