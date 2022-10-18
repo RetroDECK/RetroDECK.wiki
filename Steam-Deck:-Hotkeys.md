@@ -59,14 +59,14 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 | :---                    | :---:                    |
 | RetroArch Menu          |  `L3+R3`  or `SELECT+Y`  |
 | Quit Game               |  `START + SELECT`        |
-| Pause Emulation         |  `Select+B`              |
-| Take Screenshot         |  `Select+A`              |
-| Select Save State Slot +|  `Select+ D-Pad UP`      |
-| Select Save State Slot -|  `Select+ D-Pad Down`    |
-| Load Save State         |  `Select+ L1`            |
-| Save Save State         |  `Select+ R1`            |
-| Rewind Emulation*       |  `Select+ L2`            |
-| Fast forward Emulation* |  `Select+ R2`            |
+| Pause Emulation         |  `Select + B`              |
+| Take Screenshot         |  `Select + A`              |
+| Select Save State Slot +|  `Select + D-Pad UP`      |
+| Select Save State Slot -|  `Select + D-Pad Down`    |
+| Load Save State         |  `Select + L1`            |
+| Save Save State         |  `Select + R1`            |
+| Rewind Emulation*       |  `Select + L2`            |
+| Fast forward Emulation* |  `Select + R2`            |
 
 * Fast forwarding and rewind must be enabled inside RetroDeck firstly inside the Tools menu.
 
