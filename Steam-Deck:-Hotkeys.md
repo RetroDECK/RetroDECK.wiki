@@ -10,7 +10,7 @@ Please note that these layouts are based on the physical buttons of the Steam De
 ### Xbox layout - Steam Deck 
 The Steam Deck uses the Xbox button layout as it's physical buttons.
 
-**Xbox/Steam Deck button layout:**<br>
+**Steam Deck/Xbox button layout:**<br>
 
 | Button Placement  | Button |
 | :---              | :---:  |
