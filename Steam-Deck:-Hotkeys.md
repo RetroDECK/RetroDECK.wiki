@@ -11,20 +11,25 @@ Please note that these layouts are based on the physical buttons of the Steam De
 The Steam Deck uses the Xbox button layout as it's physical buttons.
 
 **Xbox/Steam Deck button layout:**<br>
-Top: Y<br>
-Left: X<br>
-Right: B<br>
-Bottom: A<br>
 
+| Button Placement  | Button |
+| :---              | :---:  |
+| Top               |  `Y`   |
+| Left              |  `X`   |
+| Right             |  `B`   |
+| Bottom            |  `A`   |
 
 ### Nintendo Layout
 Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. <br>
 
 **Nintendo - button layout:**<br>
-Top: X<br>
-Left: Y<br>
-Right: A<br>
-Bottom: B<br>
+| Button Placement  | Button |
+| :---              | :---:  |
+| Top               |  `X`   |
+| Left              |  `Y`   |
+| Right             |  `A`   |
+| Bottom            |  `B`   |
+
 
 **Example:**<br>
 So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button on the Steam Deck so button B.
@@ -33,10 +38,12 @@ So if you are emulating a Nintendo game that calls for the button A to be presse
 The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 
 **Sony PlayStation - button layout:**<br>
-Top: Triangle<br>
-Left: Square<br>
-Right: Circle<br>
-Bottom: Cross<br>
+| Button Placement  | Button      |
+| :---              | :---:       |
+| Top               |  `Triangle` |
+| Left              |  `Square`   |
+| Right             |  `Circle`   |
+| Bottom            |  `Cross`    |
 
 **Example:**<br>
 So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
@@ -47,22 +54,25 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 # Hotkeys
 
 ## RetroArch
-L3+R3 = RetroArch menu<br/>
-START + SELECT x2 = quit<br/>
-<br/>
-Press SELECT plus one of the following to activate the relative functions.
-<br/>
-Y = menu<br/>
-B = pause<br/>
-A = screenshot<br/>
-UP = save slot +<br/>
-DOWN = save slot -<br/>
-L1 = load-state<br/>
-R1 = save-state<br/>
-L2 = rewind (must be enabled in RetroArch first)<br/>
-R2 = fast forward<br/>
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| RetroArch Menu          |  `L3+R3`  or `SELECT+Y`  |
+| Quit Game               |  `START + SELECT`        |
+| Pause Emulation         |  `Select+B`              |
+| Take Screenshot         |  `Select+A`              |
+| Select Save State Slot +|  `Select+ D-Pad UP`      |
+| Select Save State Slot -|  `Select+ D-Pad Down`    |
+| Load Save State         |  `Select+ L1`            |
+| Save Save State         |  `Select+ R1`            |
+| Rewind Emulation*       |  `Select+ L2`            |
+| Fast forward Emulation* |  `Select+ R2`            |
+
+* Fast forwarding and rewind must be enabled inside RetroDeck firstly inside the Tools menu.
 
 ## MelonDS
+
+
 R2 = fast forward<br/>
 L3 = swap screens<br/>
 R3 = pause/resume<br/>
