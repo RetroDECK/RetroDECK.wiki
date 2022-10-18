@@ -116,5 +116,3 @@ R4 = Fastforward<br/>
 L4 = Rewind<br/>
 L5 = Load state<br/>
 R5 = Save state<br/>
-
-*these will be available after v0.5.0b
