@@ -68,7 +68,7 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 | Rewind Emulation*       |  `Select + L2`            |
 | Fast forward Emulation* |  `Select + R2`            |
 
-* Fast forwarding and rewind must be enabled inside RetroDeck firstly inside the Tools menu.
+* `*` Fast forwarding and rewind must be enabled inside RetroDeck firstly inside the Tools menu.
 
 ## MelonDS
 
