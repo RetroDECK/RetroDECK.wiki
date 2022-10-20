@@ -13,10 +13,12 @@ Some of these features can be configured by the users manually but work is being
 * Custom borders
 * Cloud saves
 * Netplay
-* External controller support
+* External controller support *
 * External display resolution support
 * PS2 widescreen hack files
-* Some Emulators
+* Some Emulators are missing
+
+( * External controller support semi works if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI)
 
 ## Emulator issues
 
