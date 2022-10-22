@@ -4,34 +4,34 @@
 
 ## Bug fixes in 0.5.3b
 
-> * Fixed inaccessible RetroArch shaders folder
-> * Fixed PSP saving issue when using RetroArch core
-> * Fixed ROM visibility for Dolphin when running standalone, which should address ability to use AR/Gecko codes
-> * Changed default RPCS3 launch method to fix games not starting properly
-> * Fixed PCSX2-QT autosave loading issue
-> * (Hopefully) Fixed RetroAchievements login on PCSX2-QT
+* Fixed inaccessible RetroArch shaders folder
+* Fixed PSP saving issue when using RetroArch core
+* Fixed ROM visibility for Dolphin when running standalone, which should address ability to use AR/Gecko codes
+* Changed default RPCS3 launch method to fix games not starting properly
+* Fixed PCSX2-QT autosave loading issue
+* (Hopefully) Fixed RetroAchievements login on PCSX2-QT
 
 ## Changes in 0.5.3b
-> * Made Citra standalone the default 3DS emulator
+* Made Citra standalone the default 3DS emulator
 
 ## Additions in 0.5.3b
-> * Added Citra SA sysdata folder to RetroDECK BIOS folder
-> * Added Yuzu save folders to RetroDECK saves folder
-> * A progress window during emulator initialization where it can look like RetroDECK has crashed
+* Added Citra SA sysdata folder to RetroDECK BIOS folder
+* Added Yuzu save folders to RetroDECK saves folder
+* A progress window during emulator initialization where it can look like RetroDECK has crashed
 
 # 0.5.2b - Release Date: 2022-10-14
 
 ## Bug fixes in 0.5.2b
 
-> * Fixed a bug where the Citra save folder was duplicated
-> * Fixed a bug where scraped videos would not be played correctly for certain systems
-> * Fixed the Rewind Tool
+* Fixed a bug where the Citra save folder was duplicated
+* Fixed a bug where scraped videos would not be played correctly for certain systems
+* Fixed the Rewind Tool
 
 # 0.5.1b - Release Date: 2022-10-13
 
 ## Bug fixes in 0.5.1b
 
-> * Fixed an issue with Yuzu not being compiled correctly in 0.5.0b
+* Fixed an issue with Yuzu not being compiled correctly in 0.5.0b
 
 # 0.5.0b - Release Date: 2022-10-12
 
@@ -143,7 +143,7 @@ In the `~/retrodeck` folder there will also be a file called `manual_sort_needed
 
 For example, this save file could not be sorted automatically, because there are multiple ROMs in the library with the same name.
 
-**Example: Game saves** <br> 
+**Example: Game saves** <br
 A game save from Mortal Kombat 3: `saves/Mortal Kombat 3.save`
 
 Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
@@ -160,7 +160,7 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 
 `/retrodeck/saves/genesis/Mortal Kombat 3.save`
 
-**Example 2: Save states** <br> 
+**Example 2: Save states** <br
 A save state from Street Fighter 2: `states/Street Fighter 2.savestate`
 
 Two roms with the same name exist, one for the SNES and one for the Genesis/Megadrive:
@@ -180,42 +180,42 @@ If you have been playing on the Genesis/Megadrive, the save will need to be move
 
 ## Major features in 0.5.0b
 
-> * New save sub-folders structure.  
-> * Implemented the first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
-> * Ability to log into your RetroAchievements account under the TOOLS menu.
-> * Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
-> * Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
-> * Changed the DEFAULT Emulator for the PSX: Swanstation (Libretro) Core
-> * Added a new Standalone Emulator for the PSX: Duckstation.
-> * Enhanced the XEMU (XBOX) experience 
-> * New logo made by Pixelguin
-> * Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
+* New save sub-folders structure.  
+* Implemented the first steps towards a universal Emulator Configuration Tool in the TOOLS menu.
+* Ability to log into your RetroAchievements account under the TOOLS menu.
+* Added several free assets/fonts for RetroArch, PPSSPP, XEMU and BlueMSX
+* Added a new DEFAULT Emulator for the PS2: PCSX2-QT (the former PCSX2 default emulator is now called "PCSX2 (Legacy)").
+* Changed the DEFAULT Emulator for the PSX: Swanstation (Libretro) Core
+* Added a new Standalone Emulator for the PSX: Duckstation.
+* Enhanced the XEMU (XBOX) experience 
+* New logo made by Pixelguin
+* Two new themes added, made by RetroDECKs [anthonycaccese](https://github.com/anthonycaccese):
 >
-> * New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br> (Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
-> ![rd-theme-AlekfullNXLight-GamelistView](https://user-images.githubusercontent.com/1454947/193457762-4d997ca3-d77c-4993-81bb-0c1a78f240a1.jpeg) 
-> ![rd-theme-AlekfullNXLight-SystemView](https://user-images.githubusercontent.com/1454947/193457765-e56875cd-a34d-4675-8267-56d04d4d1c32.jpeg)
-> * New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br> (Based on the original Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
-> ![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
-> ![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
+* New theme 1: [Alekfull-NX-Light](https://github.com/anthonycaccese/alekfull-nx-retropie/tree/retro-deck-esde-1.x-light) for ES-DE <br(Based on the original Alekfull-NX for Batrocera made by [Fagnerpc](https://github.com/fagnerpc)).
+![rd-theme-AlekfullNXLight-GamelistView](https://user-images.githubusercontent.com/1454947/193457762-4d997ca3-d77c-4993-81bb-0c1a78f240a1.jpeg) 
+![rd-theme-AlekfullNXLight-SystemView](https://user-images.githubusercontent.com/1454947/193457765-e56875cd-a34d-4675-8267-56d04d4d1c32.jpeg)
+* New theme 2: [Retrofix-Revisited](https://github.com/anthonycaccese/retrofix-revisited-retropie) for ES-DE <br(Based on the original Retrofix theme for Batrocera made by [20GotoTen](https://github.com/20GotoTen)). <br>
+![rd-theme-RetrofixRevisited-GamelistView](https://user-images.githubusercontent.com/1454947/193457594-b803546b-36eb-4e71-9eca-bfee1d81ba36.jpeg) 
+![rd-theme-RetrofixRevisited-SystemView](https://user-images.githubusercontent.com/1454947/193457596-05dc4316-9f2a-41ae-aa27-9609c680ec5a.jpeg) 
 
 ## Updates & minor additions in 0.5.0b
 
-> * New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
-> * Rewritten build and publication workflows
-> * Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
-> For the full ES-DE patch notes follow these links:<br>
-> [1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
-> [1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
-> * Updated RetroArch, updated all cores and added new cores from 1.10.2 to 1.11.1<br>
-> [1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
-> [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
-> * Updated all the standalone emulators to their latest releases
-> * Updated all included themes to their latest version.
+* New variables system: now some variables such as game folder location are saved in /var/config/retrodeck/retrodeck.cfg.
+* Rewritten build and publication workflows
+* Updated ES-DE from 1.2.4 to 1.2.6 <br>(Please note that not all the supported emulators in ES-DE are included in RetroDECK at this moment)<br>
+For the full ES-DE patch notes follow these links:<br>
+[1.2.5 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-125)<br>
+[1.2.6 Patch Notes](https://gitlab.com/es-de/emulationstation-de/-/blob/master/CHANGELOG.md#version-126)
+* Updated RetroArch, updated all cores and added new cores from 1.10.2 to 1.11.1<br>
+[1.10.3 Patch Notes](https://www.libretro.com/index.php/retroarch-1-10-3-release/)<br>
+[1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
+* Updated all the standalone emulators to their latest releases
+* Updated all included themes to their latest version.
 
 
 
 ## Bug fixes in 0.5.0b
 
-> * Removed the unavailable emulators from the ES-DE interface to avoid confusion.
-> * Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
-> * Various smaller bug fixes, for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
+* Removed the unavailable emulators from the ES-DE interface to avoid confusion.
+* Solved an issue where Dolphin (Standalone) was not saving in the intended directories.
+* Various smaller bug fixes, for a more detailed list check the [issues list](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+milestone%3A0.5.0b+)
