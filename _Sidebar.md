@@ -1,5 +1,3 @@
-<p>&nbsp;</p>
-
 # Startpage 
 [Home](/XargonWan/RetroDECK/wiki)
 
