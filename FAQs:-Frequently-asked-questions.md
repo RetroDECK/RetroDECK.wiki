@@ -283,7 +283,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 ## PS2 games are not working or buggy
 <details><summary>Click here to see the answer</summary>
 It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
-Be sure to check that the bios files are in the correct folder. Read more on the BIOS & Firmware page on this wiki.
+Be sure to check that the bios files are in the correct folder. Read more on the [[BIOS and Firmware]] page on this wiki.
 
 </details>
 
