@@ -5,7 +5,6 @@ Some of these features can be configured by the users manually but work is being
 
 **Missing features:**
 
-* Cheats 
 * Easy mod support
 * DLC management  
 * Per game updates
