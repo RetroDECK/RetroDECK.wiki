@@ -1,12 +1,12 @@
 # Startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## Getting started
+## Getting started with RetroDECK
 - [[How to: Getting started]]
 - [[FAQs: Frequently asked questions]]
 - [[EmulationStation DE: User Guide]]
 
-## RetroDECK structure
+## Emulation and ES-DE
 - [[Emulators: What's included?]]
 - [[How to: Manage your games]]
 - [[BIOS and Firmware]]
@@ -19,12 +19,14 @@
 - [[Version history: Patch Notes]]
 
 ## Steam Deck
-
 - [[Steam Deck: Installation and updates]]
 - [[Steam Deck: Hotkeys]]
 - [[Steam Deck: Software recommendations]]
 
-## About RetroDECK
+## Linux desktop
+- (More information later)
+
+## Credits & story
 - [[RetroDECK: Credits and The Team]]
 - [[RetroDECK: The story of RetroDECK]]
 
