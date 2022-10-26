@@ -1,5 +1,5 @@
 # Startpage 
-[Home](/XargonWan/RetroDECK/wiki)
+- [Home](/XargonWan/RetroDECK/wiki)
 
 ## Getting started
 - [[How to: Getting started]]
