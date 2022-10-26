@@ -35,5 +35,4 @@ This issue know and it is being worked on.
 * Controller support is not mature for this emulator core in Libretro
 
 ### RPCS3, Yuzu, XEMU are in active development and needs BIOS/Firmware to run
-These emulators are not yet classifiable as stable so the performance and features may varies often. They also cannot be pre-configured as they needs various copyrighted files, manual action is required. Please check [BIOS page](https://github.com/XargonWan/RetroDECK/wiki/BIOS) for more information. 
-
+These emulators are not yet classifiable as stable so the performance and features may varies often. They also cannot be pre-configured as they needs various copyrighted files, manual action is required. Please check [[BIOS and Firmware]]
