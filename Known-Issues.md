@@ -15,7 +15,6 @@ Some of these features can be configured by the users manually but work is being
 * Netplay
 * External controller support *
 * External display resolution support
-* PS2 widescreen hack files
 * Some Emulators are missing
 
 ( * External controller support semi works if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI)
@@ -34,5 +33,5 @@ This issue know and it is being worked on.
 * Keyboard must be called with SELECT + X and managed by touchscreen only
 * Controller support is not mature for this emulator core in Libretro
 
-### RPCS3, Yuzu, XEMU are in active development and needs BIOS/Firmware to run
+### RPCS3, Yuzu, XEMU, XENIA are in active development and needs BIOS/Firmware to run
 These emulators are not yet classifiable as stable so the performance and features may varies often. They also cannot be pre-configured as they needs various copyrighted files, manual action is required. Please check [[BIOS and Firmware]]
