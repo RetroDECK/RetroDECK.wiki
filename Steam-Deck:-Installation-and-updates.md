@@ -17,7 +17,7 @@
 ### Other quick tips:
 - Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
-- Check out our other software recommendations [[Steam Deck: Software recomendations]].
+- Check out our other software recommendations [[Steam Deck: Software recommendations]].
 
 
 ## Full step by step guide:
