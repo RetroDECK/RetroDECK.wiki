@@ -15,9 +15,9 @@
 - Launch RetroDECK and enjoy
 
 ### Other quick tips:
-- Read up on the [Steam Deck: Hotkeys](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys) to ease your navigation.
-- Read up on the [EmulationStation DE: User Guide](https://github.com/XargonWan/RetroDECK/wiki/EmulationStation-DE:-User-Guide)
-- Check out our other software recommendations [Steam Deck: Software recomendations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Software-recomendations).
+- Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
+- Read up on the [[EmulationStation DE: User Guide]]
+- Check out our other software recommendations [[Steam Deck: Software recomendations]].
 
 
 ## Full step by step guide:
