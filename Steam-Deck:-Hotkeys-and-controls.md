@@ -1,6 +1,6 @@
 # General information 
 
-
+[I see SA refereed in documentation about emulators what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs%3A-Frequently-asked-questions#i-see-sa-refereed-in-documentation-about-emulators-what-does-it-mean)
 ## Different controller layouts in games
 
 ### Xbox layout - Steam Deck 
