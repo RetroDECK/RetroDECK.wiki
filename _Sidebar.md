@@ -1,19 +1,19 @@
 # Startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## Getting started with RetroDECK
+## RetroDECK: Getting started
 - [[How to: Getting started]]
 - [[FAQs: Frequently asked questions]]
 - [[EmulationStation DE: User Guide]]
 
-## Emulation and ES-DE
+## RetroDECK: Emulation and ES-DE
 - [[Emulators: What's included?]]
 - [[How to: Manage your games]]
 - [[BIOS and Firmware]]
 - [[Important files and folders]]
 - [[EmulationStation DE: Themes]]
 
-## Development 
+## RetroDECK: Development 
 - [[Development: General notes]]
 - [[Known Issues]]
 - [[Version history: Patch Notes]]
