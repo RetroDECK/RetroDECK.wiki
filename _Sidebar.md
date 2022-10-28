@@ -1,4 +1,4 @@
-# Startpage 
+# Wiki startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
 ## RetroDECK: Getting started
