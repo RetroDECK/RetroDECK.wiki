@@ -1,6 +1,6 @@
 # 0.6.0b - Release Date: (In development)
 
-# 0.5.3b - Release Date: (Pending)
+# 0.5.3b - Release Date: 2022-10-28
 
 ## Bug fixes in 0.5.3b
 
