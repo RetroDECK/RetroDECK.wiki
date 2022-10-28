@@ -83,6 +83,10 @@ So for example the Steam Deck<br>
 
 Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details> 
 
+## I see SA refereed in documentation about emulators what does it mean?
+<details><summary>Click here to see the answer</summary> 
+SA means Standalone and the emulator is not inside RetroArch/LibRetro but a separate program launched within RetroDECK. </details> 
+
 
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
