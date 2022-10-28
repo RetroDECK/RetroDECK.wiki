@@ -12,6 +12,9 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 <br>
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
+## What is the meaning of SA?
+SA means Standalone, standalone means that the emulator is not Libretro/RetroArch. 
+
 # Hotkeys
 
 ## RetroArch
