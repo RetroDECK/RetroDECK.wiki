@@ -23,7 +23,7 @@
 - [[Steam Deck: Hotkeys and controls]]
 - [[Steam Deck: Software recommendations]]
 
-## Linux desktop
+## Linux Desktop
 - (More information later)
 
 ## Credits & story
