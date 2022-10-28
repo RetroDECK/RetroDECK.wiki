@@ -22,7 +22,7 @@ Read and follow the:
 
 * [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
 
-## Linux desktop - Installation<br>
+## Linux Desktop - Installation<br>
 
 (more information later)
 
