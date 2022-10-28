@@ -5,7 +5,7 @@ If you are unsure how to install the controller layout please check Step 3 on th
 
 Please note that these layouts are based on the physical buttons of the Steam Deck and not the emulators controller of the corresponding  game system.
 
-The hotkey layouts are a work in progress and will be more unified later during the beta. 
+The hotkey layouts are a work in progress and will be more unified later during the beta where possible. 
 
 ## Different controller layouts in games
 
