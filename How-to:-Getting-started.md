@@ -22,6 +22,10 @@ Read and follow the:
 
 * [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
 
+## Linux desktop - Installation<br>
+
+(more information later)
+
 # Step 2: BIOS & Firmware
 
 **NOTE:** On the Steam Deck this step needs to be done in Desktop Mode
