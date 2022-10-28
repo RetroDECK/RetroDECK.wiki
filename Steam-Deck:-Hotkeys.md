@@ -5,6 +5,8 @@ If you are unsure how to install the controller layout please check Step 3 on th
 
 Please note that these layouts are based on the physical buttons of the Steam Deck and not the emulators controller of the corresponding  game system.
 
+The hotkey layouts are a work in progress and will be more unified later during the beta. 
+
 ## Different controller layouts in games
 
 ### Xbox layout - Steam Deck 
@@ -63,8 +65,8 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 | Take Screenshot         |  `Select + A`              |
 | Select Save State Slot +|  `Select + D-Pad UP`      |
 | Select Save State Slot -|  `Select + D-Pad Down`    |
-| Load Save State         |  `Select + L1`            |
-| Save Save State         |  `Select + R1`            |
+| Load State              |  `Select + L1`            |
+| Save State              |  `Select + R1`            |
 | Rewind Emulation*       |  `Select + L2`            |
 | Fast forward Emulation* |  `Select + R2`            |
 
@@ -72,37 +74,48 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 
 ## MelonDS
 
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Fast forward Emulation* |  `R2 or R4`                    |
+| Swap screen layout      |  `L3 or R5`                    |
+| Pause/Resume            |  `R3 or L4`                    |
 
-R2 = fast forward<br/>
-L3 = swap screens<br/>
-R3 = pause/resume<br/>
-L4 = pause/resume<br/>
-R4 = fast forward<br/>
-R5 = swap screens
 
 ## CITRA (SA)
-L4 = quick load<br/>
-R4 = quick save<br/>
-R5 = swap screens<br/>
-L5 = exit emulator
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Load State              |  `L4`                    |
+| Save State              |  `R4`                    |
+| Swap screen layout      |  `R5`                    |
+| Exit Citra              |  `L5`                    |
+
 
 ## YUZU
-L4 + A = Pause<br/>
-L4 + B = Screenshot<br/>
-L4 + X = Load Amiibo<br/>
-L4 + Y = Yuzu Menu<br/>
-L4 + PLUS (start) = Exit Yuzu<br/>
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Pause/Resume            |  `L4 + A`                |
+| Take Screenshot         |  `L4 + B`                |
+| Load Amiibo             |  `L4 + X`                |
+| Take Screenshot         |  `L4 + B`                |
+| Yuzu Main Menu          |  `L4 + Y`                |
+| Exit Yuzu               |  `L4 + Start`            |
+
 
 ## DOLPHIN (SA)
-Press SELECT plus one of the following to activate the relative functions.<br/>
-A = Screenshot<br/>
-L2 = Load State<br/>
-R2 = Save State<br/>
-R4 = Increase Emulation Speed<br/>
-L4 = Decrease Emulation Speed<br/>
-START = Exit
 
-## PPSSPPSDL (SA)*
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Take Screenshot         |  `Select + A`            |
+| Load State              |  `Select + L2`           |
+| Save State              |  `Select + R2`           |
+| Fastforward             |  `Select + R4`           |
+| Slowdown                |  `Select + L4`           |
+| Exit Dolphin            |  `Select + Start`           |
+
+
+## PPSSPPSDL (SA)
 R2 = Fastforward<br/>
 L2 = Rewind<br/>
 R4 = Pause<br/>
@@ -110,7 +123,7 @@ L4 = Screenshot<br/>
 L5 = Load State<br/>
 R5 = Save State<br/>
 
-## Duckstation (SA)*
+## Duckstation (SA)
 Left Trackpad pressure = Menu<br/>
 R4 = Fastforward<br/>
 L4 = Rewind<br/>
