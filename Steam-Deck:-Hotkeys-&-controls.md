@@ -4,9 +4,6 @@
 If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
 [Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
 
-## What is the meaning of SA?
-SA means Standalone, standalone means that the emulator is not Libretro/RetroArch. 
-
 # Hotkey Information
 Be sure to have the official controller layout for RetroDECK made by Xargon selected, if not some hotkeys will not function correctly.
 
