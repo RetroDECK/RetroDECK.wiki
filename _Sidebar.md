@@ -20,7 +20,7 @@
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
-- [[Steam Deck: Hotkeys]]
+- [[Steam Deck: Hotkeys and controls]]
 - [[Steam Deck: Software recommendations]]
 
 ## Linux desktop
