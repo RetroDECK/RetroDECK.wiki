@@ -13,7 +13,7 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
 ## Steam Deck Controller Guide - A Visual Introduction
-If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:
+If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
 [Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
 
 ## What is the meaning of SA?
