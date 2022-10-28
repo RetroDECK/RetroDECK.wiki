@@ -112,20 +112,26 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 | Save State              |  `Select + R2`           |
 | Fastforward             |  `Select + R4`           |
 | Slowdown                |  `Select + L4`           |
-| Exit Dolphin            |  `Select + Start`           |
+| Exit Dolphin            |  `Select + Start`        |
 
 
 ## PPSSPPSDL (SA)
-R2 = Fastforward<br/>
-L2 = Rewind<br/>
-R4 = Pause<br/>
-L4 = Screenshot<br/>
-L5 = Load State<br/>
-R5 = Save State<br/>
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Fastforward             |  `R2`                    |
+| Rewind                  |  `L2`                    |
+| Pause/Resume            |  `R4`                    |
+| Take Screenshot         |  `L4`                    |
+| Load State              |  `L5`                    |
+| Save State              |  `R5`                    |
+
 
 ## Duckstation (SA)
-Left Trackpad pressure = Menu<br/>
-R4 = Fastforward<br/>
-L4 = Rewind<br/>
-L5 = Load state<br/>
-R5 = Save state<br/>
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Fastforward             |  `R4`                    |
+| Rewind                  |  `L4`                    |
+| Load State              |  `L5`                    |
+| Save State              |  `R5`                    |
