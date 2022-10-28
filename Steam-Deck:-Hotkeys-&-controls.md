@@ -1,10 +1,5 @@
 # General information 
 
-## Everything is customizable
-You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller Layout profile and make your own to better suit your needs. 
-<br>
-But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
-
 ## Steam Deck Controller Guide - A Visual Introduction
 If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
 [Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
@@ -21,7 +16,12 @@ Please note that these layouts are based on the physical buttons of the Steam De
 
 The hotkey layouts are a work in progress and will be more unified later during the beta where possible. 
 
-# Hotkeys
+## Everything is customizable
+You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller Layout profile and make your own to better suit your needs. <br>
+But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
+Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
+
+# RetroDECKs Hotkeys
 
 ## RetroArch
 
