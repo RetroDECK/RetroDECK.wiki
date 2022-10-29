@@ -10,6 +10,7 @@ Some of these features can be configured by the users manually but work is being
 * Per game updates
 * Shaders in RetroArch
 * Custom borders
+* Saving custom configurations 
 * Cloud saves
 * Netplay
 * External controller support *
