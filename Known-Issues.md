@@ -8,7 +8,7 @@ Some of these features can be configured by the users manually but work is being
 * Easy mod support
 * DLC management  
 * Per game updates
-* Shaders management (Available via RetroArch)
+* Shaders in RetroArch
 * Custom borders
 * Cloud saves
 * Netplay
