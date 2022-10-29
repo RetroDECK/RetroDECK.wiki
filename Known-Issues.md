@@ -10,7 +10,7 @@ Some of these features can be configured by the users manually but work is being
 * Per game updates
 * Shaders in RetroArch
 * Custom borders
-* Saving custom configurations 
+* Saving persistent custom configurations (Right now RetroDECK will default the configuration each update)
 * Cloud saves
 * Netplay
 * External controller support *
