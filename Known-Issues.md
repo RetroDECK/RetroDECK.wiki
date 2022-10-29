@@ -26,8 +26,7 @@ Some emulators such as: MelonDS, Citra, Yuzu and RPCS3 cannot generate sharers i
 This issue know and it is being worked on.
 
 ### PCSX2-QT
-* Not auto saving after quitting, however the normal save and load state feature is working correctly.
-* No auto loading on game launch
+* No auto saving on quitting the game and no auto loading on game launch (load/save state works).
 * Retro Achievements are not available yet.
 
 ### Amstrad PCP (caprice32_libretro)
