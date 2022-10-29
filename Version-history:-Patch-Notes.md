@@ -8,7 +8,7 @@
 * Fixed PSP saving issue when using RetroArch core
 * Fixed ROM visibility for Dolphin when running standalone, which should address ability to use AR/Gecko codes
 * Changed default RPCS3 launch method to fix games not starting properly
-* Fixed PCSX2-QT autosave loading issue
+* Fixed PCSX2 (legacy) autosave loading issue
 * (Hopefully) Fixed RetroAchievements login on PCSX2-QT
 
 ## Changes in 0.5.3b
