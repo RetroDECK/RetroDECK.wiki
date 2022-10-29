@@ -27,6 +27,7 @@ This issue know and it is being worked on.
 
 ### PCSX2-QT
 * Not auto saving after quitting, however the normal save and load state feature is working correctly.
+* No auto loading on game launch
 * Retro Achievements are not available yet.
 
 ### Amstrad PCP (caprice32_libretro)
