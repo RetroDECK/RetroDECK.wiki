@@ -5,7 +5,7 @@ The following software works great with the Steam Deck and might enhance your Re
 ## Decky Loader
 Is a great piece of software that allows custom plugins inside Steam Deck's gamemode. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
 
-_Made by Deckys_
+_Made by Steam Deck Homebrew Team_
 
 [Plugin Loader](https://github.com/SteamDeckHomebrew/decky-loader)
 
