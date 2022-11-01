@@ -3,10 +3,10 @@
 
 # 0.5.4b - Release Date: (Pending)
 
-General Emulator update
+## General Emulator update
 * Updated RetroArch & cores
 
-Updated standalone emulators:
+## Updated standalone emulators:
 * Updated PPSSPP
 * Updated Yuzu
 * Updated Citra
