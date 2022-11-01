@@ -3,7 +3,9 @@
 
 # 0.5.4b - Release Date: (Pending)
 
-General emulator update
+## Fixes 
+
+* PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
 
 ## RetroArch
 * Updated RetroArch to version [v1.12.0](https://www.libretro.com/index.php/retroarch-1-12-0-release/)
