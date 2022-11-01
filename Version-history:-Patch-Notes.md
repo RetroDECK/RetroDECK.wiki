@@ -13,7 +13,7 @@
 * Updated Cheat_db
 
 ## Updated standalone emulators:
-These emulators are updated to the latest version available on 31/10/2022
+These emulators are updated to the latest version available on 31/10/2022.
 * Updated PPSSPP
 * Updated Yuzu
 * Updated Citra
