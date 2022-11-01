@@ -1,5 +1,21 @@
 # 0.6.0b - Release Date: (In development)
 
+
+# 0.5.4b - Release Date: (Pending)
+
+General Emulator update
+* Updated RetroArch & cores
+
+Updated standalone emulators:
+* Updated PPSSPP
+* Updated Yuzu
+* Updated Citra
+* Updated PCSX2-QT
+* Updated Dolphin
+* Updated Xemu 
+* Updated RPCS3 
+* Updated Duckstation
+
 # 0.5.3b - Release Date: 2022-10-28
 
 ## Bug fixes in 0.5.3b
