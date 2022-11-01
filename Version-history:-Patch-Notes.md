@@ -6,7 +6,7 @@
 General emulator update
 
 ## RetroArch
-* Updated RetroArch
+* Updated RetroArch to version [v1.12.0](https://www.libretro.com/index.php/retroarch-1-12-0-release/)
 * Updated Cores
 * Updated Cheat_db
 
@@ -15,7 +15,7 @@ General emulator update
 * Updated Yuzu
 * Updated Citra
 * Updated PCSX2-QT
-* Updated Dolphin
+* Updated Dolphin 
 * Updated Xemu 
 * Updated RPCS3 
 * Updated Duckstation
