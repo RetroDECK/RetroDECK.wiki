@@ -3,8 +3,12 @@
 
 # 0.5.4b - Release Date: (Pending)
 
-## General Emulator update
-* Updated RetroArch & cores
+General emulator update
+
+## RetroArch
+* Updated RetroArch
+* Updated Cores
+* Updated Cheat_db
 
 ## Updated standalone emulators:
 * Updated PPSSPP
