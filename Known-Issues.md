@@ -17,7 +17,7 @@ Some of these features can be configured by the users manually but work is being
 * External display resolution support
 * Some Emulators are missing
 
-( * External controller support "semi works" if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI. Not all hotkey combinations will work how ever!)
+( * External controller support "semi works" in some emulators if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI. Not all hotkey combinations will work how ever!)
 
 ## Emulator issues
 
