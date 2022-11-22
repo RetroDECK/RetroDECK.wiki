@@ -62,7 +62,7 @@ Note this also works with other files types like `.bin` `.iso` `.cue` `.bin` etc
 ### Step 4: Launch RetroDECK
 The ES-DE interface that RetroDECK uses should now pick up on the game as one file and you can change disks inside RetroArch.
 
-# Steam Deck compatibility lists
+# Emulators compatibility lists
 Here is a collection of games that were tested on Steam Deck, not on RetroDECK specifically.
 If you find some inconsistences please report them on our `#support` channel on Discord.
 * [Cemu](https://xemu.app/#compatibility)
