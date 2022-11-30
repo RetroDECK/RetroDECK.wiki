@@ -60,7 +60,7 @@ This folder contains the default configuration that is restored with the various
 - `es_settings.xml`
 - `tools-gamelist.xml`
 
-### `/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/export`
+### `/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/files`
 Non-flatpak path: this folders contain file such as the .desktop, icons, etc.
 
 
