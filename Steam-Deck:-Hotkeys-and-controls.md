@@ -112,6 +112,20 @@ Also note that if you break your controller profile with your tinkering please r
 | Exit Yuzu               |  `L4 + Start`            |
 
 
+## Ryujinx
+Unfortunately Ryujinx doesn't support the hotkey customization yet.
+Thesere are the default hotkeys but they're hard to use with a controller:
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Vsync Toggle            |  `F1`                    |
+| Sound Mute/Unmute       |  `F2`                    |
+| Show UI                 |  `F4`                    |
+| Pause/Resume            |  `F5`                    |
+| Screenshot              |  `F8`                    |
+| Fulscreen Toggle        |  `F11` or `Alt+Enter`    |
+
+
 ## DOLPHIN (SA)
 
 | Command                 | Button / Combination     |
