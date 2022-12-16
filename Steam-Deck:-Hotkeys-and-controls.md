@@ -113,8 +113,8 @@ Also note that if you break your controller profile with your tinkering please r
 
 
 ## Ryujinx
-Unfortunately Ryujinx doesn't support the hotkey customization yet.
-Thesere are the default hotkeys but they're hard to use with a controller:
+Please note!
+Unfortunately Ryujinx doesn't support the full hotkey customization yet. These are the default hotkeys as of now:
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
