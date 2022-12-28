@@ -11,7 +11,7 @@
 * The first install is now asking where to place the whole retrodeck folder instead of requesting the location of the ROMs folder only.
 
 ## RetroArch
-* Updated RetroArch to version [v1.12.0](https://www.libretro.com/index.php/retroarch-1-12-0-release/)
+* Updated RetroArch to version [v1.14.0](https://www.libretro.com/index.php/retroarch-1-14-0-release/)
 * Updated Cores
 * Updated Cheat_db
 
