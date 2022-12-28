@@ -1,18 +1,21 @@
-# 0.6.0b - Release Date: (In development)
+# 0.6.0b - Release Date: 2022-12-27
 
+## New Emulators
+* Ryujinx
+* Primehack
 
-# 0.5.4b - Release Date: (Pending)
-
-## Fixes 
-
-* PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
+## New Features
+* Merged all tools into single Configurator
+* The Configurator can now move the whole retrodeck folder eslewhere (not just the ROMs one)
+* The Configurator can now reset a single emulator, all RetroArch or all Standaloned configs (so there is no need to di it via CLI anymore
+* The first install is now asking where to place the whole retrodeck folder instead of requesting the location of the ROMs folder only.
 
 ## RetroArch
 * Updated RetroArch to version [v1.12.0](https://www.libretro.com/index.php/retroarch-1-12-0-release/)
 * Updated Cores
 * Updated Cheat_db
 
-## Updated standalone emulators:
+## Updated standalone emulators
 These emulators are updated to the latest version available on 31/10/2022.
 * Updated PPSSPP
 * Updated Yuzu
@@ -22,6 +25,9 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Updated Xemu 
 * Updated RPCS3 
 * Updated Duckstation
+
+## Fixes
+* PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
 
 # 0.5.3b - Release Date: 2022-10-28
 
