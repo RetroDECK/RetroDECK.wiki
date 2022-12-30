@@ -111,6 +111,6 @@ Please be advised that this operation may prevent the games from running correct
 
 ## RPCS3 (PS3)
 - Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
-- `Tools` -> `Start RPCS3` -> `File` -> `Install Firmware`.
+- `Tools` -> `RetroDECK Configurator` -> `Change settings` -> `RPCS3` -> `File` -> `Install Firmware`.
 
 For more information on how to load the games check the [official quickstart guide](https://rpcs3.net/quickstart).
