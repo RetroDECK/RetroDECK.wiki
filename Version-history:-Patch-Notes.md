@@ -9,7 +9,7 @@
 
 ## Fixes & adjustments:
 * Adjusted Configuration window sizes
-* Temporarily removed Ryjuinx as it was broken and had too many issues. Will be added back in a future patch. 
+* Temporarily removed Ryjuinx as it was broken and had too many issues (will be added back in a future patch). 
 * Removed deprecated emulators from Configurator (eg. Legacy PCSX2)
 * Made improvements to file-moving code
 * Fixed Primehack preconfiguration and Configurator entry
