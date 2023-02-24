@@ -26,6 +26,11 @@ Read and follow the:
 
 (more information later)
 
+
+## Other devices - Installation<br>
+
+(more information later)
+
 # Step 2: BIOS & Firmware
 
 **NOTE:** On the Steam Deck this step needs to be done in Desktop Mode
