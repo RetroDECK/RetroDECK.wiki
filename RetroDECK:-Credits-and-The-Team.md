@@ -21,6 +21,7 @@ Wiki, Reddit and Discord.
 
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
+Helps with Discord.
 
 ## Developers & Testers
 
