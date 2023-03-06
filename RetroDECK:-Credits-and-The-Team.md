@@ -22,21 +22,17 @@ Is also part of [Batocera](https://batocera.org/)
 ### [Lazorne](https://github.com/Lazorne)
 
 ## Developers & Testers
+
+### [IceNine451](https://github.com/icenine451)
+
 ### [RavenKilit](https://github.com/RavenKilit)
 Contributed to [AmberELEC](https://amberelec.org/)
 
-### [IceNine451](https://github.com/icenine451)
 
 # Collaborators
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 Maker of EmulationStation Desktop Edition
-
-### [Gabeboii](https://github.com/gabeeeboii)
-Webmaster
-
-### Draco
-Server Hosting & Administration
 
 # Additional credits
 
@@ -45,6 +41,15 @@ Made the RetroDECK steamdb graphics for the old logo
 
 ### Pixelguin
 Made the new logo and steamdb graphics
+
+### teotwaki
+Generous hosting sponsor
+
+### [Gabeboii](https://github.com/gabeeeboii)
+Webmaster
+
+### Draco
+Server Hosting & Administration
 
 # Special Thanks
  We want give special thanks to: 
