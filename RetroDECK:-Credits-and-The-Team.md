@@ -15,11 +15,11 @@ Is also one of the founding members of [AmberELEC](https://amberelec.org/)
 Is also a theme creator on [AmberELEC](https://amberelec.org/)
 
 ## Community Management
+
+### [Lazorne](https://github.com/Lazorne)
+
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
-
-## Information & Communication
-### [Lazorne](https://github.com/Lazorne)
 
 ## Developers & Testers
 
