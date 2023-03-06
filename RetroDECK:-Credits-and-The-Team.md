@@ -43,13 +43,13 @@ Made the RetroDECK steamdb graphics for the old logo
 Made the new logo and steamdb graphics
 
 ### teotwaki
-Generous hosting sponsor
+Generous cloud hosting sponsor
 
 ### [Gabeboii](https://github.com/gabeeeboii)
 Webmaster
 
 ### Draco
-Server Hosting & Administration
+Server Administration
 
 # Special Thanks
  We want give special thanks to: 
