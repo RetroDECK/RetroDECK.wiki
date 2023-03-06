@@ -17,7 +17,7 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
-Wiki, Reddit and Discord.
+Wiki,Discord and Social Media. (Plus some testing)
 
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
