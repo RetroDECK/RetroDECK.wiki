@@ -25,8 +25,7 @@ Contributed to [AmberELEC](https://amberelec.org/)
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
-Wiki, Discord, Git and Social Media. 
-Also does some testing and suggest concepts.
+Wiki, Discord, Git, Reddit and some application testing.
 
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
