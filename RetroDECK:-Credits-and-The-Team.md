@@ -17,6 +17,7 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
+Wiki, Reddit and Discord.
 
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
@@ -24,6 +25,7 @@ Is also part of [Batocera](https://batocera.org/)
 ## Developers & Testers
 
 ### [IceNine451](https://github.com/icenine451)
+A visionary of cool new things 
 
 ### [RavenKilit](https://github.com/RavenKilit)
 Contributed to [AmberELEC](https://amberelec.org/)
