@@ -14,23 +14,22 @@ Is also one of the founding members of [AmberELEC](https://amberelec.org/)
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 Is also a theme creator on [AmberELEC](https://amberelec.org/)
 
-## Community Management
-
-### [Lazorne](https://github.com/Lazorne)
-Wiki,Discord and Social Media. (Plus some testing)
-
-### [Atari](https://github.com/Hew-ux)
-Is also part of [Batocera](https://batocera.org/)
-Helps with Discord.
-
 ## Developers & Testers
 
 ### [IceNine451](https://github.com/icenine451)
-A visionary of cool new things 
+A visionary developer of cool upcoming things
 
 ### [RavenKilit](https://github.com/RavenKilit)
 Contributed to [AmberELEC](https://amberelec.org/)
 
+## Community Management
+
+### [Lazorne](https://github.com/Lazorne)
+Wiki, Discord, Git and Social Media. (Some testing and concepting)
+
+### [Atari](https://github.com/Hew-ux)
+Is also part of [Batocera](https://batocera.org/)
+Helps with Discord.
 
 # Collaborators
 
