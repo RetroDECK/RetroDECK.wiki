@@ -61,4 +61,4 @@ Server Administration
 * All the users who help with testing and reporting issues.
 * All the community creators who creates various art and assets for the community.
 
-You are the once that makes this project possible.
+You are the ones that makes this project possible.
