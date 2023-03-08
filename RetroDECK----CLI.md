@@ -10,4 +10,11 @@ The default command to run retrodeck options and arguments is:
 
 `flatpak run [FLATPAK-RUN-OPTION] net.retrodeck-retrodeck [ARGUMENTS]`
 
-Where `[FLATPAK-RUN-OPTION]` is replaced by a run option and `[ARGUMENTS]` is replaced by arguments. 
+Where `[FLATPAK-RUN-OPTION]` is replaced by a flatpak run option (if there is one) and `[ARGUMENTS]` is replaced by arguments. 
+
+**Example:**
+
+`flatpak run net.retrodeck-retrodeck --reset-all`
+
+Where the argument `--reset-all replaced` `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION]`was not needed to it was removed.
+
