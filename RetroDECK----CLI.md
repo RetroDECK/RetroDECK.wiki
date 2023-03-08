@@ -1,6 +1,6 @@
 # How do I run RetroDECK CLI commands?
 
-First of these CLI commands are for advanced users.
+_First of these CLI commands are for advanced users._
 
 Open a Linux terminal on your desktop (on the Steam Deck you need to be in desktop mode). Depending on what terminal application you have installed the naming of the application can be different.<br>
 
