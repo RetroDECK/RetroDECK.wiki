@@ -21,3 +21,7 @@ This syntax runs the `--reset-all` argument that resets the application to defau
 
 Where the argument `--reset-all replaced` `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION]`was not needed to it was removed.
 
+# CLI argument list
+
+`-h` or `--help` - Prints all the available arguments.
+`-v` or `--version` - Prints the installed RetroDECK version
