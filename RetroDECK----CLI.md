@@ -14,6 +14,8 @@ Where `[FLATPAK-RUN-OPTION]` is replaced by a flatpak run option (if there is on
 
 **Example:**
 
+This syntax runs the `--reset-all` argument that resets the application to default settings.
+
 `flatpak run net.retrodeck-retrodeck --reset-all`
 
 Where the argument `--reset-all replaced` `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION]`was not needed to it was removed.
