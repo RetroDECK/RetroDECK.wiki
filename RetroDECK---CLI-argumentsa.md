@@ -1,1 +1,1 @@
-# RetroDECK - CLI argumentsa
+# RetroDECK - CLI arguments
