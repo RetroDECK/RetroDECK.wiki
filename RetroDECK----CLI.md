@@ -10,3 +10,4 @@ The default command to run retrodeck options and arguments is:
 
 `flatpak run [FLATPAK-RUN-OPTION] net.retrodeck-retrodeck [ARGUMENTS]`
 
+Where `[FLATPAK-RUN-OPTION]` is replaced by a run option and `[ARGUMENTS]` is replaced by arguments. 
