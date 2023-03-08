@@ -197,12 +197,13 @@ Yes and no, you can technically change and create new symbolic links the corresp
 ## Is there a way to reset RetroDECK?
 <details><summary>Click here to see the answer</summary> 
 
-Yes, but you need to open the Terminal application and paste one of the following commands depending on what you want to do.<br/>
+Yes, you can reset various parts of the software using the RetroDECK configurator under the option reset<br/>
 
+Or you can use CLI arguments in the terminal. 
 
 Resets the whole RetroDECK at factory defaults:
 ```bash
-flatpak run net.retrodeck.retrodeck --reset
+flatpak run net.retrodeck.retrodeck --reset-all
 ```
 Resets RetroArch configs at factory defaults:
 ```bash
