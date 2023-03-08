@@ -26,3 +26,7 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 `-h` or `--help` - Prints all the available arguments.
 
 `-v` or `--version` - Prints the installed RetroDECK version
+
+`--info-msg` - Prints all the folder paths and various config information.
+
+
