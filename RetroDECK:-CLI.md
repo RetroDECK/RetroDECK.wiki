@@ -19,7 +19,7 @@ This syntax runs the `--reset-all` argument that resets the application to defau
 
 `flatpak run net.retrodeck-retrodeck --reset-all`
 
-Where the argument `--reset-all replaced` `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION]`was not needed to it was removed.
+Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION]`was not needed to it was removed.
 
 # CLI argument list
 
