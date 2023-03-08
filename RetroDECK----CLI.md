@@ -24,4 +24,5 @@ Where the argument `--reset-all replaced` `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 # CLI argument list
 
 `-h` or `--help` - Prints all the available arguments.
+
 `-v` or `--version` - Prints the installed RetroDECK version
