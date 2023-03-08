@@ -6,4 +6,7 @@ First open a Linux terminal on your desktop (on the Steam Deck you need to be in
 
 In KDE and on the Steam Deck the default application is called Konsole.
 
+The default command to run retrodeck options and arguments is:
+
+`flatpak run [FLATPAK-RUN-OPTION] net.retrodeck-retrodeck [ARGUMENTS]`
 
