@@ -2,15 +2,22 @@
 
 The following software works great with the Steam Deck and might enhance your RetroDECK experience (these are entirely optional to install). 
 
+## CryoUtilities
+Scripts and utilities to improve performance and manage storage on the Steam Deck.
+
+_Made by CryoByte33_
+
+[CryoUtilities](https://github.com/CryoByte33/steam-deck-utilities)
+
 ## Decky Loader
 Is a great piece of software that allows custom plugins inside Steam Deck's gamemode. It can open up more advanced features then the standard Steam Deck experience offers. But it's a bit more technical to install, please follow the guide on their github.
 
 _Made by Steam Deck Homebrew Team_
 
-[Plugin Loader](https://github.com/SteamDeckHomebrew/decky-loader)
+[Decky Loader](https://github.com/SteamDeckHomebrew/decky-loader)
 
 ## PowerTools 
-If you install the Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations. But it requires you to find the knowledge of what setting works best for each game and/or emulator.
+If you install the Decky Plugin Loader above you can download the PowerTools application from the plugin store that let's you do advanced tweaking of the Steam Decks hardware. This can greatly improve performance on certain games in the PS2,GC and above generations. But it requires you to find the knowledge of what setting works best for each game and/or emulator.
 
 _Made by NGnius_
 
