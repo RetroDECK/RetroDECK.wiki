@@ -2,16 +2,17 @@
 
 ## New features - General:
 - Persistent configurations when updating RetroDECK (also and laid groundwork for dynamic persistent configurations, more on that in a future update). 
-- Add Primehack controller profiles for both Xbox and Nintendo button layouts
-- Add CLI and Configurator tools for CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
-- Add a warning when running RetroDECK in desktop mode, as not all controls will work properly.
+- Added Primehack controller profiles for both Xbox and Nintendo button layouts
+- Added CLI for CHD compression (chdman) of single games
+- Added a warning when running RetroDECK in desktop mode, as not all controls will work properly.
 - Reworked CLI commands and added safety y/n confirmations for reset options.
 
 ## New features - Configurator 
 - New structure for more easy access to various tools
 - The power user prompt only need to be answered once 
-- Add tool to Configurator to check for common BIOS files
-- Add tool to Configurator to check for common multi-file game structure issues
+- Added tool to do CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
+- Added tool to check for common BIOS files
+- Added tool to check for common multi-file game structure issues
 
 ## Bug fixes
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
