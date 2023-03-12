@@ -3,9 +3,9 @@
 ## New features - General:
 - Persistent configurations when updating RetroDECK (Also laid groundwork for dynamic persistent configurations, more on that in a future update). 
 - Added Primehack controller profiles for both Xbox and Nintendo button layouts
-- Added CLI for CHD compression (chdman) of single games
 - Added a warning when running RetroDECK in desktop mode, as not all controls will work properly.
-- Reworked CLI commands and added safety y/n confirmations for reset options.
+- Added CLI for CHD compression (chdman) of single games
+- Reworked CLI commands and added safety y/n confirmations for the reset arguments.
 
 ## New features - Configurator 
 - New structure for more easy access to various tools
