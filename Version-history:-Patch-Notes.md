@@ -19,6 +19,7 @@
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
 - Fixed Duckstation initial configuration as it was broken (will require user-performed reset just this once)
 - Fixed a bug that made the Dolphin RetroArch core not working properly (the standalone version of Dolphin always worked and is the default)
+- Various backend fixes
 
 ## Updates:
 Updated all Emulators, RetroArch and libreretro cores.
