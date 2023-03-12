@@ -3,7 +3,6 @@
 ## New features - General:
 - Persistent configurations when updating RetroDECK, this means your custom configurations should be saved across future versions.
  (We also laid groundwork for dynamic persistent configurations, more on that in a future update. This is the reason why it has taken quite long to fix this). 
-
 - Added Primehack controller profiles for both Xbox and Nintendo button layouts
 - Added a warning when running RetroDECK in desktop mode, as not all controls will work properly.
 - Added CLI for CHD compression (chdman) of single games
