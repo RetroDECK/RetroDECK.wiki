@@ -1,7 +1,7 @@
 # 0.6.2b - Release Date: 2023-03-X
 
 ## New features - General:
-- Persistent configurations when updating RetroDECK (also and laid groundwork for dynamic persistent configurations, more on that in a future update). 
+- Persistent configurations when updating RetroDECK (Also laid groundwork for dynamic persistent configurations, more on that in a future update). 
 - Added Primehack controller profiles for both Xbox and Nintendo button layouts
 - Added CLI for CHD compression (chdman) of single games
 - Added a warning when running RetroDECK in desktop mode, as not all controls will work properly.
@@ -20,7 +20,7 @@
 - Fixed a bug that made the Dolphin RetroArch core not working properly (the standalone version of Dolphin always worked and is the default)
 
 ## Updates:
-Updated all emulators and libreretro cores.
+Updated all Emulators, RetroArch and libreretro cores.
 
 # 0.6.1b - Release Date: 2023-02-21
  
