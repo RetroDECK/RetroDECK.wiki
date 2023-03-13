@@ -8,14 +8,14 @@
 - Added CLI for CHD compression (chdman) of single games
 - Reworked CLI commands and added safety y/n confirmations for the reset arguments.
 
-## New features - Configurator 
+## New features - Configurator:
 - New structure for more easy access to various tools
 - The power user prompt only needs to be answered once 
 - Added tool to do CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
 - Added tool to check for common BIOS files
 - Added tool to check for common multi-file game structure issues
 
-## Bug fixes
+## Bug fixes:
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
 - Fixed Duckstation initial configuration as it was broken (will require user-performed reset just this once)
 - Fixed a bug that made the Dolphin RetroArch core not working properly (the standalone version of Dolphin always worked and is the default)
