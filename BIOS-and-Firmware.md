@@ -107,10 +107,16 @@ However there is a setting to disable the need of these files by going to: `Tool
 Please be advised that this operation may prevent the games from running correctly.
 
 ## PCSX2 (PS2)
+
+The PS2 bios could be named in the following ways
+Either `ps2-0200a-20040614.bin` or `SCPH-70012.bin`
+
+Here is a list of common bios
+
 ```
-ps2-0200a-20040614.bin - PS2 US BIOS 
-ps2-0200e-20040614.bin - PS2 EU BIOS 
-ps2-0200j-20040614.bin - PS2 JP BIOS
+ps2-0200a-20040614 - SCPH-70001/SCPH-70011/SCPH-70012 - PS2 US BIOS 
+ps2-0200e-20040614 - SCPH-70002/SCPH-70003/SCPH-70004/SCPH-70008 - PS2 EU BIOS 
+ps2-0200j-20040614 - SCPH-70000 - PS2 JP BIOS
 ```
 
 ## RPCS3 (PS3)
