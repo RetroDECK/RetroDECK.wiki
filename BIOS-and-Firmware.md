@@ -114,8 +114,6 @@ There a multitude of PS2 bios for a complete list with hashes check
 The PS2 bios could be named in the following ways: <br>
 By bios version name: `ps2-0200a-20040614.bin` 
 <br> 
-or 
-<br>
 By system name:`SCPH-70012.bin`
 
 Here is a list of common bios with both bios version names and the corresponding system names
