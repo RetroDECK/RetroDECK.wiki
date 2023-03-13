@@ -108,9 +108,9 @@ Please be advised that this operation may prevent the games from running correct
 
 ## PCSX2 (Standalone), (PS2)
 Put the bios inside of `~/retrodeck/bios/`
-- <br>`ps2-0200a-20040614.bin` - PS2 US BIOS 
-- <br> `ps2-0200e-20040614.bin` - PS2 EU BIOS 
-- <br>`ps2-0200j-20040614.bin` - PS2 JP BIOS
+<br> - `ps2-0200a-20040614.bin` - PS2 US BIOS 
+<br> - `ps2-0200e-20040614.bin` - PS2 EU BIOS 
+<br> -`ps2-0200j-20040614.bin` - PS2 JP BIOS
 
 ## RPCS3 (PS3)
 - Download the [latest PlayStation 3 firmware](https://www.playstation.com/en-us/support/hardware/ps3/system-software/).
