@@ -106,7 +106,7 @@ MelonDS by default needs those files:<br/>
 However there is a setting to disable the need of these files by going to: `Tools` -> `Start MelonDS` -> `Yes` -> `Config` -> `Emu settings` -> `DS-mode` and removing the check on `Use external BIOS/firmware files`.
 Please be advised that this operation may prevent the games from running correctly.
 
-## PCSX2 (Standalone), (PS2)
+## PCSX2 (PS2)
 ```
 ps2-0200a-20040614.bin - PS2 US BIOS 
 ps2-0200e-20040614.bin - PS2 EU BIOS 
