@@ -108,10 +108,10 @@ Please be advised that this operation may prevent the games from running correct
 
 ## PCSX2 (PS2)
 
-The PS2 bios could be named in the following ways. <br>
-Either `ps2-0200a-20040614.bin` or `SCPH-70012.bin`
+The PS2 bios could be named in the following ways: <br>
+By bios version name: `ps2-0200a-20040614.bin` or by system name:`SCPH-70012.bin`
 
-Here is a list of common bios
+Here is a list of common bios with both bios version names and the corresponding system names
 
 ```
 ps2-0200a-20040614 - SCPH-70001/SCPH-70011/SCPH-70012 - PS2 US BIOS 
