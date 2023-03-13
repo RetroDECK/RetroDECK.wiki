@@ -117,12 +117,14 @@ By bios version name: `ps2-0200a-20040614.bin`
 <br> 
 By system name:`SCPH-70012.bin`
 
-Here is a list of common bios with both bios version names and the corresponding system names
+Put the bios inside the bios folder: `~/retrodeck/bios/SCPH-70012.bin`
+
+Here is a list of common used bios with both bios version names and the corresponding system names.
 
 ```
-ps2-0200a-20040614 - SCPH-70001/SCPH-70011/SCPH-70012 - PS2 US BIOS 
-ps2-0200e-20040614 - SCPH-70002/SCPH-70003/SCPH-70004/SCPH-70008 - PS2 EU BIOS 
-ps2-0200j-20040614 - SCPH-70000 - PS2 JP BIOS
+ps2-0200a-20040614 - SCPH-70001/SCPH-70011/SCPH-70012 - d333558cc14561c1fdc334c75d5f37b7 -PS2 US BIOS 
+ps2-0200e-20040614 - SCPH-70002/SCPH-70003/SCPH-70004/SCPH-70008 - dc752f160044f2ed5fc1f4964db2a095 - PS2 EU BIOS 
+ps2-0200j-20040614 - SCPH-70000 - 0eee5d1c779aa50e94edd168b4ebf42e - PS2 JP BIOS
 ```
 
 ## RPCS3 (PS3)
