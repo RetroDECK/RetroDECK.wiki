@@ -119,7 +119,7 @@ By system name:`SCPH-70012.bin`
 
 Put the bios inside the bios folder: `~/retrodeck/bios/SCPH-70012.bin`
 
-Here is a list of common used bios with both bios versions/system names/hashes.
+Here is a list of common used bios with  `bios versions/system names/hashes`.
 
 ```
 ps2-0200a-20040614 - SCPH-70001/SCPH-70011/SCPH-70012 - d333558cc14561c1fdc334c75d5f37b7 -PS2 US BIOS 
