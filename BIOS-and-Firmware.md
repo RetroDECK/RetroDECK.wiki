@@ -68,7 +68,6 @@ So basically a directory tree example is:
 You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/help/quickstart/#downloading-and-installing-yuzu).
 
 ## XEMU (Xbox)
-**NOTE:** the said configuration will be availble after 0.5.0b, however you can bend these instructions to make it work by configuring the emulator manually with the needed files below.
 
 These files must be placed with the correct name in the given folders:
 ```
