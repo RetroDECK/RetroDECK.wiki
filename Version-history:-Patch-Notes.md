@@ -4,13 +4,13 @@
 - Persistent configurations when updating RetroDECK, this means your custom configurations should be saved across future versions.
  (We also laid groundwork for dynamic persistent configurations, more on that in a future update. This is the reason why it has taken quite long to fix this). 
 - Added Primehack controller profiles for both Xbox and Nintendo button layouts
-- Added a warning when running RetroDECK in desktop mode, as not all controls will work properly.
+- Added a warning when running RetroDECK in desktop mode that not all control inputs will work properly. It also comes with a "Never show again" button.
 - Added CLI for CHD compression (chdman) of single games
-- Reworked CLI commands and added safety y/n confirmations for the reset arguments.
+- Reworked CLI commands and added safety "y/n" confirmations for the reset arguments.
 
 ## New features - Configurator:
 - New structure for more easy access to various tools
-- The power user prompt only needs to be answered once 
+- The power user prompt only has a "Never show again" button
 - Added tool to do CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
 - Added tool to check for common BIOS files
 - Added tool to check for common multi-file game structure issues
