@@ -96,7 +96,7 @@ Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it'
 - copy the content of the pico-8 folder into `~/retrodeck/bios/pico8/`
 
 ## MelonDS (Standalone), (NDS)
-(only in `cooker` branch)<br/>
+
 MelonDS by default needs those files:<br/>
 - `~/retrodeck/bios/bios9.bin`<br/>
 - `~/retrodeck/bios/bios7.bin`<br/>
