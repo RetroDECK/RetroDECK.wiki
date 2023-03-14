@@ -94,7 +94,7 @@ Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it'
 
 1. Download PICO-8 for `Linux 64-bit` from the [official website](https://www.lexaloffle.com/games.php?page=updates) or where you bought it.
 2. Extract the zipfile somewhere on your desktop 
-3. Copy the content of the pico-8 folder into `~/retrodeck/bios/pico-8/`
+3. Copy the content of the extracted pico-8 folder into `~/retrodeck/bios/pico-8/`
 
 ## MelonDS (Standalone), (NDS)
 
