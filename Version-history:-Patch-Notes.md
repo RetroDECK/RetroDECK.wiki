@@ -7,8 +7,8 @@
 - Added CLI for CHD compression (chdman) of single games
 - Reworked CLI commands and added safety "y/n" confirmations for the reset arguments.
 
-## New features - Configurator:
-- New structure for more easy access to various tools
+## New features - RetroDECK Configurator:
+- The RetroDECK Configurator has a new structure for more easy access to various tools
 - The power user prompt has a "Never show again" button
 - Added tool to do CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
 - Added tool to check for common BIOS files
