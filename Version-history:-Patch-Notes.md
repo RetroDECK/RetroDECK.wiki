@@ -24,7 +24,8 @@
 - Various backend fixes
 
 ## Updates:
-- Updated all Emulators, RetroArch and libreretro cores. (NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
+- Updated all Emulators, RetroArch and libreretro cores. 
+- (PLEASE NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
 
 # 0.6.1b - Release Date: 2023-02-21
  
