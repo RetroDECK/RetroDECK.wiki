@@ -9,7 +9,7 @@
 
 ## New features - Configurator:
 - New structure for more easy access to various tools
-- The power user prompt only has a "Never show again" button
+- The power user prompt has a "Never show again" button
 - Added tool to do CHD compression (chdman) of single games (multi-game batch compression coming in a future update)
 - Added tool to check for common BIOS files
 - Added tool to check for common multi-file game structure issues
