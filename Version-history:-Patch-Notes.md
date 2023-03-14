@@ -1,4 +1,4 @@
-# 0.6.2b - Release Date: 2023-03-X
+# 0.6.2b - Release Date: 2023-03-X (work in progress)
 
 ## New features - General:
 - Persistent configurations when updating RetroDECK, this means your custom configurations should be saved across future versions.
