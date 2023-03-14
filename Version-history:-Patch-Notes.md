@@ -19,7 +19,7 @@
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
 - Fixed Duckstation initial configuration as it was broken (will require user-performed reset just this once)
 - Fixed Pico-8 initial configuration as it was broken. 
-- Fixed Pico-8 dual bios folders. The program files `pico8_dyn` & `pico8.dat` have to be manually moved to the correct location`~/retrodeck/bios/pico-8/`. The old `~/retrodeck/bios/pico8/` is renamed `~/retrodeck/bios/pico8_olddata/` to avoid confusion on where to put files. After the files have moved the `pico8_olddata `folder can be deleted. 
+- Fixed Pico-8 dual bios folders. The program files `pico8_dyn`,`pico8.dat` and `pico8` have to be manually moved to the correct location`~/retrodeck/bios/pico-8/`. The old `~/retrodeck/bios/pico8/` is renamed `~/retrodeck/bios/pico8_olddata/` to avoid confusion on where to put files. After the files have moved the `pico8_olddata `folder can be deleted. 
 - Fixed a bug that made the Dolphin RetroArch core not working properly (the standalone version of Dolphin always worked and is the default)
 - Various backend fixes
 
