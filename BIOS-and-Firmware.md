@@ -90,11 +90,11 @@ xbox_hdd.qcow2 -> xbox_harddisk-D4920.qcow2
 So don't forget to rename them for the RetroDECK standards.
 
 ## PICO-8
-(only in `cooker` branch)<br/>
+
 Pico-8 it's not freeware hence it cannot be included with RetroDECK, however it's supported:
-- download PICO-8 for `Linux 64-bit` from the [official website](https://www.lexaloffle.com/games.php?page=updates)
-- extract it somwehere
-- copy the content of the pico-8 folder into `~/retrodeck/bios/pico-8/`
+- download PICO-8 for `Linux 64-bit` from the [official website](https://www.lexaloffle.com/games.php?page=updates) or where you bought it.
+- extract it 
+- copy the content of the pico-8 folder into `~/retrodeck/bios/pico8/`
 
 ## MelonDS (Standalone), (NDS)
 (only in `cooker` branch)<br/>
