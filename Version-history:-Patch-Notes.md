@@ -1,4 +1,4 @@
-# 0.6.2b - Release Date: 2023-03-13
+# 0.6.2b - Release Date: 2023-03-X
 
 ## New features - General:
 - Persistent configurations when updating RetroDECK, this means your custom configurations should be saved across future versions.
@@ -18,6 +18,7 @@
 ## Bug fixes:
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
 - Fixed Duckstation initial configuration as it was broken (will require user-performed reset just this once)
+- Fixed Pico-8 initial configuration as it was broken.
 - Fixed a bug that made the Dolphin RetroArch core not working properly (the standalone version of Dolphin always worked and is the default)
 - Various backend fixes
 
