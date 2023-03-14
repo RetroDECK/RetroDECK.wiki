@@ -32,8 +32,8 @@ mpr-19367-mx.ic1 | Ultraman: Hikari no Kyojin Densetsu ROM Cartridge - Required 
 *only required for a specific game
 
 [PPSSPP](https://docs.libretro.com/library/ppsspp/)<br/>
-Starting from v0.5.0b Everything is already prepared, however you don't like PPSSPP's replacement fonts?<br/>
-You can place the original PSP fonts in `system/PPSSPP/flash0/font`
+Starting everything should be included. <br/>
+But if you want the original PSP fonts you can place them in `system/PPSSPP/flash0/font`
 
 
 [MSX / SVI / ColecoVision / SG-1000](https://docs.libretro.com/library/bluemsx/#bios)<br/>
