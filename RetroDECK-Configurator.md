@@ -13,6 +13,6 @@ What follows are the commands you can use inside the Configurator.
 This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
 You get the following three options.
 
-`Internal Storage` - Moves the folder to the internal storage
-`SD CARD` - Moves the folder to the SDCARD
-`Custom Location` - Choose where you want the RetroDECK folder to be.
+`Internal Storage` - Moves the folder to the internal storage. <br>
+`SD CARD` - Moves the folder to the SDCARD <br>
+`Custom Location` - Choose where you want the RetroDECK folder to be.<br>
