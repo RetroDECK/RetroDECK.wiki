@@ -51,5 +51,5 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 `--reset-tools` - Resets the configurator and tools section.
 
 `--reset-retrodeck` - Resets the entirety of RetroDECK to default settings! <br>
-(BACK UP YOUR DATA BEFORE RUNNING THIS OPTION!)
+WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS ARGUMENT!
 
