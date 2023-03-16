@@ -6,12 +6,14 @@
 - [[FAQs: Frequently asked questions]]
 - [[EmulationStation DE: User Guide]]
 
-## RetroDECK: Emulation and ES-DE
+## RetroDECK: General information
 - [[Emulators: What's included?]]
 - [[How to: Manage your games]]
+- [[EmulationStation DE: Themes]]
+
+## RetroDECK: Configuration
 - [[BIOS and Firmware]]
 - [[Important files and folders]]
-- [[EmulationStation DE: Themes]]
 - [[RetroDECK: CLI]]
 
 ## RetroDECK: Development 
