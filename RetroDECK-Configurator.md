@@ -23,7 +23,7 @@ In this menu you can set various global settings for retroarch.
 
 ### Change Rewind Settings
 
-Enable / Disable - Rewind across all of RetroArch (this may impact performance on some more demanding systems).
+Enable / Disable rewind across all of RetroArch (this may impact performance on some more demanding systems).
 
 ### RetroAchivements Login 
 Enables you to input your retroachievements credentials. 
