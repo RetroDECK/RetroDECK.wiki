@@ -2,7 +2,7 @@
 
 Open a Linux terminal on your desktop (on the Steam Deck you need to be in desktop mode). Depending on what terminal application you have installed the naming of the application can be different.<br>
 
-In KDE and on the Steam Deck the default application is called _Konsole_.
+In  distributions that uses KDE desktop environment as well as the Steam Deck; the default application is called _Konsole_.
 
 <br>
 The default command to run retrodeck options and arguments is:
