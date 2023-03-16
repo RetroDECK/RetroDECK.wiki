@@ -12,6 +12,7 @@
 - [[BIOS and Firmware]]
 - [[Important files and folders]]
 - [[EmulationStation DE: Themes]]
+- [[RetroDECK:-CLI]]
 
 ## RetroDECK: Development 
 - [[Development: General notes]]
