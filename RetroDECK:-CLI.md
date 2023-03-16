@@ -52,5 +52,5 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 
 `--reset-retrodeck` - Resets the entirety of RetroDECK to default settings! 
 <br>
-WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS ARGUMENT!
+⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS ARGUMENT! ⚠️
 
