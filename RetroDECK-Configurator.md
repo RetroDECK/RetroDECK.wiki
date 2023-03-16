@@ -29,7 +29,9 @@ Enables you to input your retroachievements credentials.
 ## Emulator Options
 Here you launch and configure each emulators settings. Each options will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
 
-(Please note that several  emulators where not designed with controller input in mind for handling the applications GUI, just the games. So you might need to use other inputs like the Steam Decks touchscreen or a mouse and key board to navigate properly). For
+(Please note that several  emulators where not designed with controller input in mind for handling the applications GUI, just the games. So you might need to use other inputs like the Steam Decks touchscreen or a mouse and key board to navigate properly).
+
+The options are the following:
 
 ### RetroArch
 Opens RetroArch
