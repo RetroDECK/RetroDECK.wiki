@@ -16,3 +16,14 @@ You get the following three options.
 `Internal Storage` - Moves the folder to the internal storage. <br>
 `SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
+
+## Change RetroArch - Options
+
+In this menu you can set various global settings for retroarch.
+
+### Change Rewind Settings
+
+Enable / Disable - Rewind across all of RetroArch (this may impact performance on some more demanding systems).
+
+### RetroAchivements Login 
+Enables you to input your retroachievements credentials. 
