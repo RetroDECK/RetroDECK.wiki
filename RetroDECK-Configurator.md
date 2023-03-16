@@ -14,5 +14,5 @@ This option lets you choose the installation path of the RetroDECK folder that h
 You get the following three options.
 
 `Internal Storage` - Moves the folder to the internal storage. <br>
-`SD CARD` - Moves the folder to the SDCARD <br>
+`SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
