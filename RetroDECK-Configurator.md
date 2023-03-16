@@ -65,4 +65,4 @@ Opens Yuzu
 
 ## Compress Games 
 
-This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding .chd format.
+This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
