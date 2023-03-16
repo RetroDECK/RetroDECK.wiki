@@ -17,9 +17,9 @@ You get the following three options.
 `SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
-## RetroArch - Options
+## RetroArch - Presets
 
-In this menu you can set various global settings for retroarch.
+In this menu you can set various global presets for retroarch.
 
 ### Change Rewind Settings
 
