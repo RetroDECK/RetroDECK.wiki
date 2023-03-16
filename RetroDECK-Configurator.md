@@ -62,3 +62,7 @@ Opens XEMU
 
 ### Yuzu
 Opens Yuzu
+
+## Compress Games 
+
+This options enables you to compress discbased games `.gdi` `.iso` `.bin` `.cue` files to the less space demanding .chd format.
