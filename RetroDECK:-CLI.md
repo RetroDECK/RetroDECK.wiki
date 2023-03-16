@@ -28,5 +28,25 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 `-v` or `--version` - Prints the installed RetroDECK version
 
 `--info-msg` - Prints all the folder paths and various config information.
+ 
+`--configurator` - Starts the RetroDECK configurator
+
+`--compress` - Compresses a specific file to .chd format. It supports .cue .iso and .gdi formats. You need to add the filepath to the file for it to work.
+
+`--reset-emulator` - Opens a new input where you can input an argument to reset a specific emulator or all emulators to the default settings. Inside the prompt you can type one of the following options.
+
+`all-emulators`
+`retroarch`
+`citra`
+`dolphin`
+`duckstation` 
+`melonds` 
+`pcsx2` 
+`ppsspp` 
+`primehack` 
+`rpcs3` 
+`xemu`
+`yuzu` 
+
 
 
