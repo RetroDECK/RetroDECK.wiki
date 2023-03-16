@@ -6,8 +6,6 @@ The Configurator can be found under the Tools menu inside of the ES-DE interface
 
 What follows are the commands you can use inside the Configurator (more commands will be added during development).
 
-(Please note that several standalone emulators where not designed with controller input in mind for handling the application GUI, just the games. So you might need to use the Steam Decks touchscreen or a mouse and key board to navigate properly).  
-
 ## Move files
 
 This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
@@ -27,3 +25,38 @@ Enable / Disable rewind across all of RetroArch (this may impact performance on 
 
 ### RetroAchivements Login 
 Enables you to input your retroachievements credentials. 
+
+## Emulator Options
+Here you launch and configure each emulators settings. Each options will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
+
+(Please note that several  emulators where not designed with controller input in mind for handling the applications GUI, just the games. So you might need to use other inputs like the Steam Decks touchscreen or a mouse and key board to navigate properly). For
+
+### RetroArch
+Opens RetroArch
+
+### Citra
+Opens Citra
+
+### Dolphin
+Opens Dolphin
+
+### Duckstation
+Opens Duckstation
+
+### MelonDS 
+Opens MelonDS
+
+### PCSX2
+Opens PCSX2
+
+### PPSSPP
+Opens PPSSPP
+
+### RPCS3
+Opens RPCS3
+
+### XEMU
+Opens XEMU
+
+### Yuzu
+Opens Yuzu
