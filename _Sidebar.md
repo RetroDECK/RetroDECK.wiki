@@ -29,7 +29,7 @@
 ## Linux Desktop
 - (More information later)
 
-## Credits & story
+## Credits
 - [[RetroDECK: Credits and The Team]]
 - [[RetroDECK: The story of RetroDECK]]
 
