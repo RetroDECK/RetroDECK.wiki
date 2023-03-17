@@ -54,7 +54,7 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 # General Flatpak commands
 
 If you want to check RetroDECK's flathub page [click here](https://flathub.org/apps/details/net.retrodeck.retrodeck)<br>
-Here follows some general flatpak commands that could be useful to you <br>
+Here follows some general flatpak commands that could be useful: <br>
 
 
 ## Install RetroDECK from CLI
