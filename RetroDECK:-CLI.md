@@ -67,7 +67,13 @@ But on the Linux desktop you need to check your distribution if it ships with bo
 
 ## Update RetroDECK from CLI
 
-If you want to update RetroDECK (and all installed flatpaks) from CLI type:<br>
+If you want to update all installed flatpaks from CLI type:<br>
 `flatpak update`
+
+Then answer `y` on the input prompt. 
+
+If you just want to update RetroDECK type: <br>
+
+`flatpak update net.retrodeck.retrodeck   `
 
 Then answer `y` on the input prompt. 
