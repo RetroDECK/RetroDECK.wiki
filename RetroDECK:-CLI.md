@@ -54,7 +54,8 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 # Flatpak commands
 
 ## Install RetroDECK from CLI
-If you want to install RetroDECK from CLI type:
+
+If you want to install RetroDECK from CLI type:<br>
 `flatpak install flathub net.retrodeck.retrodeck`
 
 NOTE! This will work on the Steam Deck as it has native flatpak support.
