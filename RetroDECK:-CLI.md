@@ -76,6 +76,6 @@ Then answer `y` on the input prompt.
 
 If you just want to update RetroDECK type: <br>
 
-`flatpak update net.retrodeck.retrodeck   `
+`flatpak update net.retrodeck.retrodeck`
 
 Then answer `y` on the input prompt. 
