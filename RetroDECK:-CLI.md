@@ -65,12 +65,14 @@ If you want to install RetroDECK from CLI type:<br>
 NOTE! This will work on the Steam Deck out of the box.<br>
 But on the Linux desktop you need to check your distribution if it ships with both Flatpak and Flathub integration installed, if not you may need to install it. Check your distributions or flathubs documentation on how to install it on your desktop.
 
-## Update RetroDECK from CLI
+## Update all flatpaks from CLI
 
 If you want to update all installed flatpaks from CLI type:<br>
 `flatpak update`
 
 Then answer `y` on the input prompt. 
+
+## Update only RetroDECK from CLI
 
 If you just want to update RetroDECK type: <br>
 
