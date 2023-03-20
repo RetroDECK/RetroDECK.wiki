@@ -1,15 +1,17 @@
 # 0.6.3b - Release Date: 2023-03-20
 
 ## New features - General:
-- Added support support for multiple file compression via CLI
+- Added support support for multiple file compression via CLI.
 
 ## RetroDECK Configurator:
-- Added support support for multiple file compression in the Configurator
-- Fixed some missing layout changes
+- Added support support for multiple file compression in the Configurator.
+- Fixed some missing layout changes.
+- Removed the reset tools command.
 
 ## Bug fixes and other changes:
-- Fixed a bug in the compression tool with certain filenames with spaces
+- Fixed a bug in the compression tool with certain filenames with spaces.
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack.
+ 
 
 # 0.6.2b - Release Date: 2023-03-15
 
