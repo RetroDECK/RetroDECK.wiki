@@ -104,12 +104,12 @@ Also note that if you break your controller profile with your tinkering please r
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
-| Pause/Resume            |  `L4 + A`                |
-| Take Screenshot         |  `L4 + B`                |
-| Load Amiibo             |  `L4 + X`                |
-| Take Screenshot         |  `L4 + B`                |
-| Yuzu Main Menu          |  `L4 + Y`                |
-| Exit Yuzu               |  `L4 + Start`            |
+| Pause/Resume            |  `R4 + A`                |
+| Take Screenshot         |  `R4`                    |
+| Load Amiibo             |  `R4 + X`                |
+| Docked/Undocked Mode    |  `R4 + Y`                |
+| Yuzu Main Menu          |  `R4 + B`                |
+| Exit Yuzu               |  `R4 + Start`            |
 
 
 ## Ryujinx
