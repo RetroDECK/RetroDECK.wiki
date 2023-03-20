@@ -1,4 +1,4 @@
-# 0.6.3b - Release Date: 2023-03-20
+# 0.6.3b - Release Date: 2023-03-SOON
 
 ## New features - General:
 - Added support support for multiple file compression via CLI.
