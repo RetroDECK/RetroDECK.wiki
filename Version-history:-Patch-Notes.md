@@ -10,7 +10,7 @@
 
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
-- Fixed a manifest bug that caused a conflict between Dolphin and Primehack.
+- Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
  
 
 # 0.6.2b - Release Date: 2023-03-15
