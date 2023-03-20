@@ -1,3 +1,16 @@
+# 0.6.3b - Release Date: 2023-03-20
+
+## New features - General:
+- Added support support for multiple file compression via CLI
+
+## RetroDECK Configurator:
+- Added support support for multiple file compression in the Configurator
+- Fixed some missing layout changes
+
+## Bug fixes and other changes:
+- Fixed a bug in the compression tool with certain filenames with spaces
+- Fixed a manifest bug that caused a conflict between Dolphin and Primehack.
+
 # 0.6.2b - Release Date: 2023-03-15
 
 ## New features - General:
@@ -14,7 +27,7 @@
 - Added tool to check for common BIOS files
 - Added tool to check for common multi-file game structure issues
 
-## Bug fixes:
+## Bug fixes and other changes:
 - Fixed Primehack initial configuration as it was broken (will automatically reset the emulator just this once)
 - Fixed Duckstation initial configuration as it was broken (will require user-performed reset just this once)
 - Fixed Pico-8 initial configuration as it was broken. 
