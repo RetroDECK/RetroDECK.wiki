@@ -96,7 +96,7 @@ Also note that if you break your controller profile with your tinkering please r
 | :---                    | :---:                    |
 | Load State              |  `L4`                    |
 | Save State              |  `R4`                    |
-| Swap screen layout      |  `R5`                    |
+| Citra Main Menu         |  `R5`                    |
 | Exit Citra              |  `L5`                    |
 
 
@@ -108,7 +108,7 @@ Also note that if you break your controller profile with your tinkering please r
 | Load Amiibo             |  `R4 + X`                |
 | Docked/Undocked Mode    |  `R4 + Y`                |
 | Yuzu Main Menu          |  `R4 + B`                |
-| Exit Yuzu               |  `R4 + Start`            |
+| Exit Yuzu               |  `R4 + Select`           |
 | Take Screenshot         |  `R4`                    |
 | Home                    |  `L4`                    |
 
