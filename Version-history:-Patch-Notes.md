@@ -2,7 +2,7 @@
 
 ### Release Date: TBA
 
-# 0.6.3b 
+# RetroDECK 0.6.3b 
 
 ### Release Date: 2023-03-SOON
 
@@ -20,7 +20,7 @@
 - Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates. 
  
 
-# 0.6.2b 
+# RetroDECK 0.6.2b 
 
 ### Release Date: 2023-03-15
 
@@ -49,7 +49,7 @@
 ## Updates:
 - Updated all Emulators, RetroArch and libreretro cores. <br> (PLEASE NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
 
-# 0.6.1b
+# RetroDECK 0.6.1b
 
 ### Release Date: 2023-02-21
  
@@ -71,7 +71,9 @@
 * Fixed issue with missing symlink after RetroDECK base directory was moved somewhere else
 * Fixed Duckstation preconfiguration
 
-# 0.6.0b - Release Date: 2022-12-27
+# RetroDECK 0.6.0b
+
+### Release Date: 2022-12-27
 
 ## New Emulators
 * Primehack
@@ -102,7 +104,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 ## Fixes
 * PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
 
-# 0.5.3b
+# RetroDECK 0.5.3b
 
 ### Release Date: 2022-10-28
 
@@ -123,7 +125,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Added Yuzu save folders to RetroDECK saves folder
 * A progress window during emulator initialization where it can look like RetroDECK has crashed
 
-# 0.5.2b
+# RetroDECK 0.5.2b
 
 ### Release Date: 2022-10-14
 
@@ -133,7 +135,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Fixed a bug where scraped videos would not be played correctly for certain systems
 * Fixed the Rewind Tool
 
-# 0.5.1b
+# RetroDECK 0.5.1b
 
 ### Release Date: 2022-10-13
 
@@ -321,8 +323,6 @@ For the full ES-DE patch notes follow these links:<br>
 [1.11.1 Patch Notes](https://www.libretro.com/index.php/retroarch-1-11-0-release/)<br>
 * Updated all the standalone emulators to their latest releases
 * Updated all included themes to their latest version.
-
-
 
 ## Bug fixes in 0.5.0b
 
