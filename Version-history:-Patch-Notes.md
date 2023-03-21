@@ -1,4 +1,4 @@
-# 0.7b
+# RetroDECK 0.7b
 
 ### Release Date: TBA
 
