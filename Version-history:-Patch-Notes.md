@@ -17,7 +17,8 @@
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
-- Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates. 
+- Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates.
+- Removed leftover files from Legacy PCSX2.
  
 
 # RetroDECK v0.6.2b 
