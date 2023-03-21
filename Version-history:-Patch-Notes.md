@@ -1,6 +1,10 @@
-# 0.7b - Release Date: TBA
+# 0.7b
 
-# 0.6.3b - Release Date: 2023-03-SOON
+### Release Date: TBA
+
+# 0.6.3b 
+
+### Release Date: 2023-03-SOON
 
 ## New features - General:
 - Added support support for multiple file compression via CLI.
@@ -16,7 +20,9 @@
 - Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates. 
  
 
-# 0.6.2b - Release Date: 2023-03-15
+# 0.6.2b 
+
+### Release Date: 2023-03-15
 
 ## New features - General:
 - Persistent configurations when updating RetroDECK <br> (This means your custom configurations should be saved across future versions. We also laid groundwork for dynamic persistent configurations, more on that in a future update. This is the reason why it has taken quite long to fix this). 
@@ -43,7 +49,9 @@
 ## Updates:
 - Updated all Emulators, RetroArch and libreretro cores. <br> (PLEASE NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
 
-# 0.6.1b - Release Date: 2023-02-21
+# 0.6.1b
+
+### Release Date: 2023-02-21
  
 ## New features:
 * Added CLI option to run Configurator directly
@@ -94,7 +102,9 @@ These emulators are updated to the latest version available on 31/10/2022.
 ## Fixes
 * PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
 
-# 0.5.3b - Release Date: 2022-10-28
+# 0.5.3b
+
+### Release Date: 2022-10-28
 
 ## Bug fixes in 0.5.3b
 
@@ -113,7 +123,9 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Added Yuzu save folders to RetroDECK saves folder
 * A progress window during emulator initialization where it can look like RetroDECK has crashed
 
-# 0.5.2b - Release Date: 2022-10-14
+# 0.5.2b
+
+### Release Date: 2022-10-14
 
 ## Bug fixes in 0.5.2b
 
@@ -121,13 +133,17 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Fixed a bug where scraped videos would not be played correctly for certain systems
 * Fixed the Rewind Tool
 
-# 0.5.1b - Release Date: 2022-10-13
+# 0.5.1b
+
+### Release Date: 2022-10-13
 
 ## Bug fixes in 0.5.1b
 
 * Fixed an issue with Yuzu not being compiled correctly in 0.5.0b
 
-# 0.5.0b - Release Date: 2022-10-12
+# 0.5.0b 
+
+### Release Date: 2022-10-12
 
 ## Important: New save folder structure and migration in 0.5.0b
 
