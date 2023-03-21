@@ -1,8 +1,8 @@
-# RetroDECK ver: 0.7b
+# RetroDECK v0.7.0b
 
 ### Release Date: TBA
 
-# RetroDECK ver: 0.6.3b 
+# RetroDECK v0.6.3b 
 
 ### Release Date: 2023-03-SOON
 
@@ -20,7 +20,7 @@
 - Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates. 
  
 
-# RetroDECK ver: 0.6.2b 
+# RetroDECK v0.6.2b 
 
 ### Release Date: 2023-03-15
 
@@ -49,7 +49,7 @@
 ## Updates:
 - Updated all Emulators, RetroArch and libreretro cores. <br> (PLEASE NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
 
-# RetroDECK ver: 0.6.1b
+# RetroDECK v0.6.1b
 
 ### Release Date: 2023-02-21
  
@@ -71,7 +71,7 @@
 * Fixed issue with missing symlink after RetroDECK base directory was moved somewhere else
 * Fixed Duckstation preconfiguration
 
-# RetroDECK ver: 0.6.0b
+# RetroDECK v0.6.0b
 
 ### Release Date: 2022-12-27
 
@@ -104,7 +104,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 ## Fixes
 * PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
 
-# RetroDECK ver: 0.5.3b
+# RetroDECK v0.5.3b
 
 ### Release Date: 2022-10-28
 
@@ -125,7 +125,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Added Yuzu save folders to RetroDECK saves folder
 * A progress window during emulator initialization where it can look like RetroDECK has crashed
 
-# RetroDECK ver: 0.5.2b
+# RetroDECK v0.5.2b
 
 ### Release Date: 2022-10-14
 
@@ -135,7 +135,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Fixed a bug where scraped videos would not be played correctly for certain systems
 * Fixed the Rewind Tool
 
-# RetroDECK ver: 0.5.1b
+# RetroDECK v0.5.1b
 
 ### Release Date: 2022-10-13
 
@@ -143,7 +143,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 
 * Fixed an issue with Yuzu not being compiled correctly in 0.5.0b
 
-# RetroDECK ver: 0.5.0b 
+# RetroDECK v0.5.0b 
 
 ### Release Date: 2022-10-12
 
