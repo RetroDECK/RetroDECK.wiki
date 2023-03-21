@@ -11,6 +11,7 @@
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
+- Shipped a new input configuration to account for the restructure changes made by Yuzu and Citra in the latest updates. 
  
 
 # 0.6.2b - Release Date: 2023-03-15
