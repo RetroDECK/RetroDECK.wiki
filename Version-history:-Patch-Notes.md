@@ -1,4 +1,4 @@
-# RetroDECK v0.7b
+# RetroDECK v.0.7b
 
 ### Release Date: TBA
 
