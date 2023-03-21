@@ -36,7 +36,7 @@ Read and follow the:
 **NOTE:** On the Steam Deck this step needs to be done in Desktop Mode
 
 ## Information
-Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware)
+Read up on [BIOS & Firmware](https://github.com/XargonWan/RetroDECK/wiki/BIOS-and-Firmware)
 
 * The BIOS & Firmware files go into the `~/retrodeck/bios/` directory <br>
 
