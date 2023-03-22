@@ -19,6 +19,7 @@
 - Fixed a bug where some folders where recursively symlinked
 - Fixed a bug where some emulator configs were not correctly deployed 
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
+- Fixed the Configurator BIOS tool looking in the wrong location (Thanks sofauxboho for the report!)
 - Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates.
 - Removed some leftover files from Legacy PCSX2.
 - Removed the legacy reset tools command from Configurator and CLI.
