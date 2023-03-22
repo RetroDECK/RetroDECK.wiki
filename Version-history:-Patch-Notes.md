@@ -13,9 +13,12 @@
 - Added support support for multiple file compression in the Configurator.
 - Fixed some missing layout changes.
 - Removed the reset tools command.
+- Moved configurator into the RO partition for futher enhancements
 
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
+- Fixed a bug where some folders where recursively symlinked
+- Fixed a bug where some emulator configs were not correctly deployed 
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
 - Shipped a new configuration to account for the config format changes made by Yuzu and Citra in the latest updates.
 - Removed leftover files from Legacy PCSX2.
