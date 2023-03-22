@@ -97,8 +97,9 @@ Also note that if you break your controller profile with your tinkering please r
 | Load State              |  `L4`                    |
 | Save State              |  `R4`                    |
 | Citra Main Menu         |  `R5`                    |
-| Exit Citra              |  `L5`                    |
+| Swap Screens            |  `L5`                    |
 
+**NOTE:** in order to quit CITRA just exit from the menu.
 
 ## YUZU
 
