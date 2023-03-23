@@ -24,7 +24,7 @@
 - Fixed the Configurator BIOS tool looking in the wrong location (Thanks sofauxboho for the report!)
 - Implemented new configurations for Yuzu and Citra thanks to the  big config file changes in the latest emulator updates in both emulators (as Yuzu is based of Cita).
 - Removed some leftover files from Legacy PCSX2.
-- Removed the legacy reset tools command from Configurator and CLI.
+- Removed the legacy "Reset Tools" command from Configurator and CLI.
 
 # RetroDECK v0.6.2b 
 
