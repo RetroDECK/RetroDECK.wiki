@@ -27,7 +27,7 @@ The long term vision and goals of the project is an all-in-one application to ma
 - Easy to install with one click installation.
 - Easy to use and provide a "Console-like / Batocera-like" featured user experience. 
 - Easy to manage your collections of roms, mods and romhacks.
-- Try to make tighter integrations with bundled emulators, that only can be done when everything is is one application.
+- Make tighter integrations with bundled emulators (everything should be accessible from inside RetroDECK)
 - Should be secure, safe, and stable.
 - Should be plug and play and fill the need for a portable retro gaming solution that you can bring on the go to a friend’s/family/others house. Just dock into the TV and get going!
 
