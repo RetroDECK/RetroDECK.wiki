@@ -9,9 +9,10 @@
 ## RetroDECK: General information
 - [[Emulators: What's included?]]
 - [[How to: Manage your games]]
+- [[BIOS and Firmware]]
 
 ## RetroDECK: Configuration
-- [[BIOS and Firmware]]
+- [[RetroDECK:Configurator]]
 - [[RetroDECK: CLI]]
 - [[Folders and filepaths]]
 - [[EmulationStation DE: Themes]]
