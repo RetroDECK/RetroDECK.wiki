@@ -35,7 +35,7 @@ The long term vision and goals of the project is an all-in-one application to ma
 ## Can I contribute to the project?
 Yes! Everybody is welcome to contribute in any way possible if it is personal time or funds. 
 - Do you know how to code and want to contribute? Please join the development team! 
-- Maybe you know graphics, art or UI & UX design and want to do new themes for Emulation Station DE? Join the discussion!
+- Maybe you know graphics, art or UI & UX design? Join the discussion!
 - You can just help by helping others in the support or guide people on various social media and communication platforms.
 - You can also help by just finding and testing the best configurations for the emulators and the roms.
 - Or just help us by doing bug reports on all the issues you find (please check old issues first before submitting a new one).
