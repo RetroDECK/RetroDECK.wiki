@@ -45,8 +45,6 @@ Where the argument `--reset-all` replaced `[ARGUMENTS]` and `[FLATPAK-RUN-OPTION
 `xemu`
 `yuzu` 
 
-`--reset-tools` - Resets the configurator and tools section.
-
 `--reset-retrodeck` - Resets the entirety of RetroDECK to default settings! 
 <br>
 ⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS ARGUMENT! ⚠️
