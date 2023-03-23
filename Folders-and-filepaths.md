@@ -1,4 +1,4 @@
-# What are the important files and folders in RetroDECK?
+# What are the various folders and filepaths in RetroDECK?
 
 RetroDECK is a Flatpak a sandboxed bundle of different applications and configurations. One part of the files are none writable while others are.
 
