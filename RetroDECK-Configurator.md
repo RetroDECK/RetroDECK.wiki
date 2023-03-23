@@ -89,3 +89,5 @@ Resets all the emulators at once
 
 ### Reset RetroDECK
 Resets the entirety of RetroDECK to default settings. 
+
+⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS! ⚠️
