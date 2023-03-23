@@ -18,7 +18,7 @@
 
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
-- Fixed a bug where some folders where recursively symlinked
+- Fixed a bug where some folders were recursively symlinked
 - Fixed a bug where some emulator configs were not correctly deployed 
 - Fixed a manifest bug that caused a conflict between Dolphin and Primehack in certain scenarios.
 - Fixed the Configurator BIOS tool looking in the wrong location (Thanks sofauxboho for the report!)
