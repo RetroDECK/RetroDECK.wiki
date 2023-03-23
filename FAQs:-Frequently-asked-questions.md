@@ -181,8 +181,7 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 ## Can I launch RetroDECK from inside of the Steam Decks gamemode?
 <details><summary>Click here to see the answer</summary>
 Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. <br>
-To add it into Steam please check 
-[Step 2](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates#step-2-install-from-discover) of the installation guide.
+To add it into Steam please check the second step of [[Steam Deck: Installation and updates]].
 
 </details>
 
