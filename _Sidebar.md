@@ -11,12 +11,12 @@
 - [[Emulators: What's included?]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
+- [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Configuration
 - [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
 - [[RetroDECK: Folders and filepaths]]
-- [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Development 
 - [[Development: General notes]]
