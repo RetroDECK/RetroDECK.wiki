@@ -15,7 +15,7 @@
 ## RetroDECK: Configuration
 - [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
-- [[Folders and filepaths]]
+- [[RetroDECK: Folders and filepaths]]
 - [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Development 
