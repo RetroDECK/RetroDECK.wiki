@@ -7,9 +7,9 @@
 - [[EmulationStation DE: User Guide]]
 
 ## RetroDECK: General information
-- [[Emulators: What's included?]]
 - [[How to: Manage your games]]
-- [[BIOS and Firmware]]
+- [[Emulators: What's included?]]
+- [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
 
 ## RetroDECK: Configuration
