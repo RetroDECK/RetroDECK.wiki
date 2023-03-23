@@ -12,7 +12,7 @@
 - [[BIOS and Firmware]]
 
 ## RetroDECK: Configuration
-- [[RetroDECK:Configurator]]
+- [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
 - [[Folders and filepaths]]
 - [[EmulationStation DE: Themes]]
