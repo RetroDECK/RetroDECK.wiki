@@ -10,7 +10,7 @@
 - [[Emulators: What's included?]]
 - [[How to: Manage your games]]
 - [[BIOS and Firmware]]
-- [[Emulators:-Folders-&-File-extensions]]
+- [[Emulators: Supported folders and files]]
 
 ## RetroDECK: Configuration
 - [[RetroDECK: Configurator]]
