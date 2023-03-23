@@ -82,7 +82,10 @@ You can choose either a single game or many.
 The reset menu resets various features 
 
 ### Reset Specific Emulator 
-Opens up a menu where you can reset the emulators 
-### Reset All Emulator
+Opens up a menu where you can reset a specific emulator 
 
-### Reset All
+### Reset All Emulators
+Resets all the emulators at once
+
+### Reset RetroDECK
+Resets the entirety of RetroDECK to default settings. 
