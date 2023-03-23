@@ -1,8 +1,6 @@
 # RetroDECK Configurator
 
-WORK IN PROGRESS
-
-The RetroDECK Configurator is a unique multi-use tool that exists within RetroDECK to manage/configure/reset/edit many aspect of the application.
+The RetroDECK Configurator is a unique multi-use tool that exists within RetroDECK to manage/configure/change/reset/edit many aspect of the application.
 
 The Configurator can be found under the Tools menu inside of the ES-DE interface (depending on what theme you have selected the menu can be called Tools/Setup or something else).
 
@@ -17,7 +15,7 @@ You get the following three options.
 `SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
-## RetroArch - Presets
+## RetroArch /*********************************************************************************************Presets
 
 In this menu you can set various global presets for retroarch.
 
@@ -65,6 +63,17 @@ Opens XEMU
 ### Yuzu
 Opens Yuzu
 
-## Compress Games 
+## Tools and Troubleshooting
 
+
+### Multi-file game structure checks
+Verifies to the structure of games that uses `.m3u` files. 
+
+### Basic BIOS check
+Checks and shows a prompt for what systems the check found BIOS for.
+
+### Advanced BIOS check
+Shows a detailed BIOS list.
+
+### Compress games
 This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
