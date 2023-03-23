@@ -6,15 +6,6 @@ The Configurator can be found under the Tools menu inside of the ES-DE interface
 
 What follows are the commands you can use inside the Configurator (more commands will be added during development).
 
-## Move files
-
-This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
-You get the following three options.
-
-`Internal Storage` - Moves the folder to the internal storage. <br>
-`SD CARD` - Moves the folder to the SD CARD <br>
-`Custom Location` - Choose where you want the RetroDECK folder to be.<br>
-
 ## RetroArch Presets
 
 In this menu you can set various global presets for retroarch.
@@ -64,6 +55,15 @@ Opens XEMU
 Opens Yuzu
 
 ## Tools and Troubleshooting
+
+### Move files
+
+This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
+You get the following three options.
+
+`Internal Storage` - Moves the folder to the internal storage. <br>
+`SD CARD` - Moves the folder to the SD CARD <br>
+`Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
 ### Multi-file game structure checks
 Verifies to the structure of games that uses `.m3u` files. 
