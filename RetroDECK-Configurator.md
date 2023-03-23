@@ -65,7 +65,6 @@ Opens Yuzu
 
 ## Tools and Troubleshooting
 
-
 ### Multi-file game structure checks
 Verifies to the structure of games that uses `.m3u` files. 
 
@@ -77,3 +76,4 @@ Shows a detailed BIOS list.
 
 ### Compress games
 This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
+You can choose either a single game or many. 
