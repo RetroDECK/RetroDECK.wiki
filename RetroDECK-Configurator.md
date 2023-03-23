@@ -77,3 +77,12 @@ Shows a detailed BIOS list.
 ### Compress games
 This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
 You can choose either a single game or many. 
+
+## Reset
+The reset menu resets various features 
+
+### Reset Specific Emulator 
+Opens up a menu where you can reset the emulators 
+### Reset All Emulator
+
+### Reset All
