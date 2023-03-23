@@ -4,7 +4,7 @@
 
 # RetroDECK v0.6.3b 
 
-### Release Date: 2023-03-23
+### Release Date: 2023-03-XX
 
 ## New features - General:
 - Added support support for multiple file compression via CLI.
