@@ -11,8 +11,10 @@
 
 ## RetroDECK Configurator:
 - Added support support for multiple file compression in the Configurator.
+- Added safety y/n prompts to the reset functions. 
 - Fixed some missing layout changes.
-- Moved configurator into the RO partition for futher enhancements
+- Renamed "Reset All" to "Reset RetroDECK"
+- Moved the configurator into the RO partition for futher enhancements
 
 ## Bug fixes and other changes:
 - Fixed a bug in the compression tool with certain filenames with spaces.
