@@ -66,7 +66,7 @@ You get the following three options.
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
 ### Multi-file game structure checks
-Verifies to the structure of games that uses `.m3u` files. 
+Verifies to the structure of multi disc/file games that uses `.m3u` files. 
 
 ### Basic BIOS check
 Checks and shows a prompt for what systems the check found BIOS for.
