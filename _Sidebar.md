@@ -13,7 +13,7 @@
 ## RetroDECK: Configuration
 - [[BIOS and Firmware]]
 - [[RetroDECK: CLI]]
-- [[Important files and folders]]
+- [[Folders and filepaths]]
 - [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Development 
