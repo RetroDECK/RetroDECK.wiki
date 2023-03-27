@@ -6,7 +6,7 @@ In Linux distributions that uses KDE desktop environment as well as the Steam De
 <br>
 The default command to run retrodeck options and arguments is:
 
-`flatpak run [FLATPAK-RUN-OPTION] net.retrodeck-retrodeck [ARGUMENTS]`
+`flatpak run [FLATPAK-RUN-OPTION] net.retrodeck.retrodeck [ARGUMENTS]`
 
 Where `[FLATPAK-RUN-OPTION]` is replaced by a flatpak run option (if there is one) and `[ARGUMENTS]` is replaced by arguments. 
 
