@@ -275,6 +275,7 @@ You are also bound by the hardware constraints of your device for example the St
 
 <details><summary>Click here to see the answer</summary>
 The ES-DE interface allows you to change emulators for systems that has many different emulators.  In the main menu go to `Other Settings` - `Alternative Emulators` to set other defaults.
+</details> 
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
