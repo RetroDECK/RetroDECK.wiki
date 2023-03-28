@@ -259,6 +259,12 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 
 </details>
 
+## How can I set another default emulator?
+
+<details><summary>Click here to see the answer</summary>
+The ES-DE interface allows you to change emulators for systems that has many different emulators. Read more here:<br>
+[Set alternative emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
+</details>
 
 # Emulation & Games questions:
 
