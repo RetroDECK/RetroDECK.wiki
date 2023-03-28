@@ -259,12 +259,6 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 
 </details>
 
-## How can I set another default emulator?
-
-<details><summary>Click here to see the answer</summary>
-The ES-DE interface allows you to change emulators for systems that has many different emulators. Read more here:<br>
-[Set alternative emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
-</details>
 
 # Emulation & Games questions:
 
@@ -275,6 +269,13 @@ Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first X
 Some emulators may still not be available yet as we are adding them one by one.<br>
 You are also bound by the hardware constraints of your device for example the Steam Deck.
 
+</details>
+
+## How can I set another default emulator?
+
+<details><summary>Click here to see the answer</summary>
+The ES-DE interface allows you to change emulators for systems that has many different emulators. Read more here:<br>
+[Set alternative emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
 </details>
 
 ## Will you implement X/Y/Z emulator?
