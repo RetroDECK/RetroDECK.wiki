@@ -279,7 +279,7 @@ The ES-DE interface allows you to change emulators for systems that has many dif
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
-Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an [issue](https://github.com/XargonWan/RetroDECK/issues).
+Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an issue on this github page.
 
 </details>
 
