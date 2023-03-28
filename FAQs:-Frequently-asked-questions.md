@@ -274,9 +274,7 @@ You are also bound by the hardware constraints of your device for example the St
 ## How can I set another default emulator?
 
 <details><summary>Click here to see the answer</summary>
-The ES-DE interface allows you to change emulators for systems that has many different emulators. Read more here:<br>
-[Set alternative emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
-</details>
+The ES-DE interface allows you to change emulators for systems that has many different emulators.  In the main menu go to `Other Settings` - `Alternative Emulators` to set other defaults.
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
