@@ -43,6 +43,10 @@ Various navigation for the game options menu.<br>
 ES-DE provides two types of collections, Automatic collections and Custom collections, the latter being defined by the user. Collections are as the name implies only collections of games already present in your actual game systems, so they're basically grouping of games into convenient views.<br>
 [Game collections](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#game-collections)
 
+### Set alternative emulators.
+ES-DE allows you to change emulators for systems that has many emulators or emulator versions to choose from. 
+[Change emulator](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings-1)
+
 ## Scraping and editing roms: metadata, images etc... 
 
 ### Scraper
