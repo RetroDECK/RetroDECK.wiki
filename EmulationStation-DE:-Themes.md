@@ -91,7 +91,7 @@ Inspired by: [ES-Theme-Switch](https://github.com/lilbud/es-theme-switch)
 
 | System View | Gamelist View |
 |----|----|
-| ![rd-NSO-SystemView](https://user-images.githubusercontent.com/1454947/222734709-30a4d26c-2b44-4162-8e2f-4d3a414c1ee3.png) | ![rd-NSO-GamelistView](https://user-images.githubusercontent.com/1454947/222733148-42d38a12-34d1-4063-8ecc-13d16c1e44d3.png) |
+| ![rd-NSO-SystemView](https://user-images.githubusercontent.com/1454947/222733121-975db30a-098c-4f77-aebd-f252ebe8c4cc.png) | ![rd-NSO-GamelistView](https://user-images.githubusercontent.com/1454947/222733148-42d38a12-34d1-4063-8ecc-13d16c1e44d3.png) |
 
 **Description:** <br>
 Modern-DE is based on ES-Theme-Switch for RetroPie, a lightweight Switch inspired theme.  
