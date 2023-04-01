@@ -2,6 +2,21 @@
 
 ### Release Date: TBA
 
+# RetroDECK v0.6.4b
+
+### Release Date: SOON
+
+## New features - General:
+- Updated to ES-DE 2.0
+- Added the NSO Menu Interpreted theme
+- Updated all included themes
+- Updated the Emulators/RetroArch + cores
+
+## Bug fixes and other changes:
+
+- Fixed an audio issue in the Primehack configuration
+- Various backend fixes
+
 # RetroDECK v0.6.3b 
 
 ### Release Date: 2023-03-24
