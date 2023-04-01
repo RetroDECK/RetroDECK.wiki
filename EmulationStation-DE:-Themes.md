@@ -94,8 +94,7 @@ Inspired by: [ES-Theme-Switch](https://github.com/lilbud/es-theme-switch)
 | ![rd-NSO-SystemView](https://user-images.githubusercontent.com/1454947/222733121-975db30a-098c-4f77-aebd-f252ebe8c4cc.png) | ![rd-NSO-GamelistView](https://user-images.githubusercontent.com/1454947/222733148-42d38a12-34d1-4063-8ecc-13d16c1e44d3.png) |
 
 **Description:** <br>
-Modern-DE is based on ES-Theme-Switch for RetroPie, a lightweight Switch inspired theme.  
+NSO Menu Interpreted is a theme that takes inspiration from the menu design of Nintendo Switch Online.
 
-Source: [Modern-DE](https://gitlab.com/es-de/emulationstation-de/-/tree/master/themes/modern-DE)<br>
-Created by: [LeonSE from ES-DE](https://gitlab.com/es-de)<br>
-Inspired by: [ES-Theme-Switch](https://github.com/lilbud/es-theme-switch) 
+Source: [NSO-Menu-Interpreted](https://github.com/anthonycaccese/nso-menu-interpreted-es-de)<br>
+Created by: [anthonycaccese](https://github.com/anthonycaccese) & [rogs123](https://github.com/rogs123)
