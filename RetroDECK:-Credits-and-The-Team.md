@@ -8,7 +8,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 ## Project Owner & Creator
 
 ### [XargonWan](https://github.com/XargonWan)
-Main developer and is also one of the founding members of [AmberELEC](https://amberelec.org/)
+Main developer; Is also one of the founding members of [AmberELEC](https://amberelec.org/)
 
 ## Art, Graphics and Theme Design
 ### [anthonycaccese](https://github.com/anthonycaccese/)
@@ -17,7 +17,7 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 ## Developers & Testers
 
 ### [IceNine451](https://github.com/icenine451)
-Second main developer, creator of the configurator and a lot of cool things. 
+Second in command; creator of the configurator and a lot of cool things. 
 
 ### [RavenKilit](https://github.com/RavenKilit)
 Does some code and testning, contributed to [AmberELEC](https://amberelec.org/)
