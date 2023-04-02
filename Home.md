@@ -27,12 +27,14 @@ The long term vision and goals of the project is an all-in-one application to ma
 - Easy to install with one click installation.
 - Easy to use and provide a "Console-like / Batocera-like" featured user experience. 
 - Easy to manage your collections of roms, mods and romhacks.
-- Make tighter integrations with bundled emulators (everything should be accessible from inside RetroDECK)
+- Make tighter integrations with bundled emulators, everything should be accessible from inside RetroDECK (for the Steam Deck or SteamOS based devices a good a amount of emulator settings/features should be configurable inside the application in GameMode). 
 - Should be secure, safe, and stable.
+- Should have an easy way to mange external controllers and other inputs.
+- Should support a majority of all supported Emulators in ES-DE
+- Should in the long run support applications outside of the scope of ES-DE
 - Should be plug and play and fill the need for a portable retro gaming solution that you can bring on the go to a friend’s/family/others house. Just dock into the TV and get going!
 - Should fully support Steam Deck, SteamOS based devices and the Linux Desktop.
-- For the Steam Deck or SteamOS based devices a good a amount of emulator settings/features should be configurable inside the application in GameMode. 
-
+- AND MORE
 
 ## Can I contribute to the project?
 Yes! Everybody is welcome to contribute in any way possible if it is personal time or funds. 
