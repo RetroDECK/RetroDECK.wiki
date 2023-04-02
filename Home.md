@@ -30,6 +30,7 @@ The long term vision and goals of the project is an all-in-one application to ma
 - Make tighter integrations with bundled emulators (everything should be accessible from inside RetroDECK)
 - Should be secure, safe, and stable.
 - Should be plug and play and fill the need for a portable retro gaming solution that you can bring on the go to a friend’s/family/others house. Just dock into the TV and get going!
+- For the Steam Deck or SteamOS based devices a good a amount of emulator settings/features should be configurable inside the application in GameMode. 
 
 
 ## Can I contribute to the project?
