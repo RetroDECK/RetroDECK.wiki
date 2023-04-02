@@ -17,7 +17,7 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 ## Developers & Testers
 
 ### [IceNine451](https://github.com/icenine451)
-Second main developer, developer of the configurator and a lot of cool things. 
+Second main developer, creator of the configurator and a lot of cool things. 
 
 ### [RavenKilit](https://github.com/RavenKilit)
 Does some code and testning, contributed to [AmberELEC](https://amberelec.org/)
