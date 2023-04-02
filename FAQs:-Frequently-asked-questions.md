@@ -231,7 +231,7 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 
 ## Does uninstalling RetroDECK remove my roms, bios and saves? 
 <details><summary>Click here to see the answer</summary>
-No, as long as you don't manually don't delete the `~RetroDECK` folder and it's content your data is safe. You could uninstall RetroDECK and install it again and keep going. 
+No, as long as you don't manually don't delete the ~\RetroDECK folder and it's content your data is safe. You could uninstall RetroDECK and install it again and keep going. 
 
 </details>
 
