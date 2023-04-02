@@ -25,8 +25,8 @@ Does some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
-Does community management and communication on various platforms. Helps with testing and planning upcoming updates and features. 
-
+Does community management also helps the team with: testing, patch notes, planning new features.
+ 
 ### [Atari](https://github.com/Hew-ux)
 Is also part of [Batocera](https://batocera.org/)
 
