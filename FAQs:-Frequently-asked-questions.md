@@ -189,7 +189,7 @@ To add it into Steam please check the second step of [[Steam Deck: Installation 
 ## Can I move the ROMs folder to another place?
 <details><summary>Click here to see the answer</summary> 
 
-Yes and no, you can technically change and create new symbolic links the corresponding roms folders to a different file path.<br/> This how ever is not recommended and quite a technical feat. In a future update we will let you move the roms folder more easily.
+Yes, you can do so inside the configurator and the `Move RetroDECK` option. 
 
 </details>
 
@@ -227,6 +227,14 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 * Press the `Uninstall` button
 
 </details>
+
+
+## Does uninstalling RetroDECK remove my roms, bios and saves? 
+<details><summary>Click here to see the answer</summary>
+No, as long as you don't manually don't delete the `~RetroDECK` folder and it's content your data is safe. You could uninstall RetroDECK and install it again and keep going. 
+
+</details>
+
 
 ## Where can I find the logfiles?
 <details><summary>Click here to see the answer</summary>
