@@ -275,9 +275,7 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 ## What can RetroDECK emulate?
 <details><summary>Click here to see the answer</summary>
 
-Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
-Some emulators may still not be available yet as we are adding them one by one.<br>
-You are also bound by the hardware constraints of your device for example the Steam Deck.
+You can check this wiki what emulators are currently bundled. We plan to have support for all Emulators ES-DE support in the long term.
 
 </details>
 
