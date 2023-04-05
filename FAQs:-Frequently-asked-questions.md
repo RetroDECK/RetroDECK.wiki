@@ -141,7 +141,7 @@ This approach of everything is in a all-in-one package will also allow RetroDECK
 ### Can I install RetroDECK if I have EmuDeck already?
 <details><summary>Click here to see the answer</summary>
 
-Yes, as RetroDECK is completely standalone, however I don´t know how EmuDeck manages its roms folder and their structure may be not compatible with RetroDECK.
+Yes, as RetroDECK is completely standalone.
 
  </details> 
 
