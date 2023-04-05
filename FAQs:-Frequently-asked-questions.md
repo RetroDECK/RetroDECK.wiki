@@ -120,24 +120,17 @@ No, the two projects are not related.
 
 ### So what's the difference between RetroDECK and EmuDeck?
 <details><summary>Click here to see the answer</summary>
-
-RetroDECK is more for the use case where you got a lot of games and you don't want to flood your Steam library, but instead keep them in a separated yet quickly accessible secure environment.
-
 Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
-EmuDeck it's a shell script that it's downloading all the separate emulators & plugins for you from various sources (flathub and appimage mainly) and writing all its data inside your filesystem.
 
-RetroDECK is a single application that works in a sandbox, that means that is not writing directly in your filesystem except for two folders: `~/retrodeck` and the flatpak default folder `~/.var/net.retrodeck.retrodeck`.
-This brings more safety and avoid that other applications will clash together.
-In this way you can theoretically install RetroArch or Yuzu from other sources and it will be a completely different application/configuration.
- 
-Moreover RetroDECK is very easy to remove as it not leave unwanted files spread around the filesystem and with a flatpak you're sure that when Valve will update SteamOS3 it will not be erased as Valve officially endorse the flatpak distribution.
- 
-In the beginning I was using a similar approach as EmuDeck, however I decided to migrate in on the flatpak because I felt it was not safe and unstable.
+EmuDeck it's a shell script that you run in the Steam Decks desktop mode that downloads and configures all the separate emulators & plugins for you from various sources and writing all its data inside your file system directly.
 
-Moreover it needed root permissions that the user didn't want to give to a random script downloaded from the internet.
-However from a flatpak you cannot install another flatpak, so it must be integrated directly in the code and that's why the developement of RetroDECK is slower.
+RetroDECK is all-in-one application contained in a sandboxed environment called a flatpak, that is downloaded from discover (flathub). This is Valves and other Linux desktops recommended way of distributing applications for the Steam Deck  and Linux desktop in a safe way. It grantees for example even if Valve makes major changes to the file system in a SteamOS update RetroDECK and it’s configurations will not be touched and will be safe. 
 
-**TL;DR:** Flatpak is more solid and safe as everything is contained in a sandbox environment so whatever mess you do inside of it is not reflecting into your real system and you are sure that SteamOS3 update will not flush all your configs. Moreover your emulated games are separated from your Steam games.
+RetroDECK only writes in these two folders `~/retrodeck` for roms/configurations/bios etc.. and hidden flatpak folder `~/.var/net.retrodeck.retrodeck`.
+
+As everything is contained within those two folders it will not have conflict if you decide to install a emulator from another source like Yuzu or RetroArch with your RetroDECK setup. Even if you uninstall RetroDECK all your roms/bios/saves/etc.. are safe until you remove the `~/retrodeck` folder. So if you for some reason don't like the application after playing for a while you can easily move out your important files after an uninstall or you can just reinstall RetroDECK again and start where you left of. 
+
+This approach of everything is in a all-in-one package will also allow RetroDECK to do tighter integrations with each bundled emulator in the future and expose all those settings when you are inside RetroDECK, so you do not need to go into Steam Decks desktop mode to do changes and tweaks. All things should in the long term be in the application it self.
 
 </details> 
 
@@ -160,7 +153,7 @@ No, but RetroDECK had some dialog before the project started with some of the Ba
 
 - Batocera is a retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you lose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great mature OS with a lot of features.
 
-- EmuDeck is not an application but a shell script that you download and run. The script downloads & configures all the separate emulators & plugins for you from various sources (flatpaks and appimages mainly) and writing all its data inside your filesystem.
+- EmuDeck is not an application but a shell script that you download and run with. The script downloads & configures all the separate emulators & plugins for you from various sources (flatpaks and appimages mainly) and writing all its data inside your filesystem.
 
 - RetroDECK is an all-in-one application that already provides everything you need without to many extra steps for the user.It is on flathub and thus allows the users to update the application via standard safe operative system update methods. 
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
