@@ -157,7 +157,7 @@ No, but RetroDECK had some dialog before the project started with some of the Ba
 
 - Batocera is a retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you lose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great mature OS with a lot of features.
 
-- EmuDeck is not an application but a shell script that you download and run with. The script downloads & configures all the separate emulators & plugins for you from various sources (flatpaks and appimages mainly) and writing all its data inside your filesystem.
+- EmuDeck is a shell script that you download and run. The script downloads & configures all the separate emulators & plugins for you from various sources. 
 
 - RetroDECK is an all-in-one application that already provides everything you need without to many extra steps for the user.It is on flathub and thus allows the users to update the application via standard safe operative system update methods. 
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
