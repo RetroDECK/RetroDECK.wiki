@@ -15,7 +15,8 @@ No, this can never be done for legal reasons.
 </details>
 
 ### Can you at least point me towards where I can get them?
-<details><summary>Click here to see the answer</summary> Again...no, this can never be done for legal reasons.
+<details><summary>Click here to see the answer</summary> 
+Again...no, this can never be done for legal reasons.
 
 </details>
 
@@ -45,8 +46,9 @@ This is creating the RetroDECK.flatpak file that can be distributed as a file or
 <details><summary>Click here to see the answer</summary>
 
  Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
-> As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
-> More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
+As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
+
+More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
 I don't support the cooker user side.
 
 </details> 
@@ -68,7 +70,7 @@ Technically it is working, but the user experience might not be that great. It c
 ## Will you support other SteamOS based hand held devices?
 <details><summary>Click here to see the answer</summary> 
 
->Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
 
 </details> 
 
@@ -85,6 +87,7 @@ Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details>
 
 ## I see SA refereed in documentation about emulators what does it mean?
 <details><summary>Click here to see the answer</summary> 
+
 SA means Standalone and the emulator is not inside RetroArch/LibRetro but a separate program launched within RetroDECK. </details> 
 
 ## I see CLI refereed in documentation what does it mean?
@@ -120,6 +123,7 @@ No, the two projects are not related.
 
 ### So what's the difference between RetroDECK and EmuDeck?
 <details><summary>Click here to see the answer</summary>
+
 Apart of that from the user point of view EmuDeck and RetroDECK may sound similar but technically they're completely different.
 
 EmuDeck it's a shell script that you run in the Steam Decks desktop mode that downloads and configures all the separate emulators & plugins for you from various sources and writing all its data inside your file system directly.
@@ -270,6 +274,7 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 
 ## What can RetroDECK emulate?
 <details><summary>Click here to see the answer</summary>
+
 Basically everything except PS4, PS5, Xbox 360 Xbox One, Xbox S (however first Xbox is supported) as of this moment.<br>
 Some emulators may still not be available yet as we are adding them one by one.<br>
 You are also bound by the hardware constraints of your device for example the Steam Deck.
@@ -279,17 +284,20 @@ You are also bound by the hardware constraints of your device for example the St
 ## How can I set another default emulator?
 
 <details><summary>Click here to see the answer</summary>
+
 The ES-DE interface allows you to change emulators for systems that has many different emulators.  In the main menu go to `Other Settings` - `Alternative Emulators` to set other defaults.
 </details> 
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
+
 Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an issue on this github page.
 
 </details>
 
 ## Game X/Y/Z is not working or showing black screen
 <details><summary>Click here to see the answer</summary>
+
 Some emulators needs BIOS and/or firmware files, first you can check if you got the [needed ones](https://github.com/XargonWan/RetroDECK/wiki/BIOS-&-Firmware).<br/>
 
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
@@ -300,6 +308,7 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 ## PS2 games are not working or buggy
 <details><summary>Click here to see the answer</summary>
+
 It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
 Be sure to check that the bios files are in the correct folder. Read more on the [[BIOS and Firmware]] page on this wiki.
 
@@ -307,24 +316,28 @@ Be sure to check that the bios files are in the correct folder. Read more on the
 
 ## XBOX games are slow on the Steam Deck
 <details><summary>Click here to see the answer</summary>
+
 Unfortunately on thanks to missing optimizations focusing on the Steam Deck and the hardware is limited in scope makes performance not great. Like most emulators they will get improvements over time and we will follow the XBOX emulators progress with great interest.
 
 </details> 
 
 ## The games are stuck at 30FPS!
 <details><summary>Click here to see the answer</summary>
+
 Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
 
 </details> 
 
 ## Fast forwarding is slow
 <details><summary>Click here to see the answer</summary>
+
 Same as above: Check the Power menu Framerate Limit.
 
 </details> 
 
 ## I configured RetroArch but the configuration was not saved.
 <details><summary>Click here to see the answer</summary>
+
 Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
 The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
 If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
@@ -415,9 +428,9 @@ Images and videos takes a lot of space, you can clean some out under `~/retrodec
 
 ### But I still want them!
 <details><summary>Click here to see the answer</summary>
+
 Delete something else or buy more storage.
 </details>
-
 
 ## Can I move the downloaded_media folder?
 <details><summary>Click here to see the answer</summary>
