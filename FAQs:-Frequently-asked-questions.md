@@ -130,7 +130,7 @@ RetroDECK only writes in these two folders `~/retrodeck` for roms/configurations
 
 As everything is contained within those two folders it will not have conflict if you decide to install a emulator from another source like Yuzu or RetroArch with your RetroDECK setup. Even if you uninstall RetroDECK all your roms/bios/saves/etc.. are safe until you remove the `~/retrodeck` folder. So if you for some reason don't like the application after playing for a while you can easily move out your important files after an uninstall (or you can just reinstall RetroDECK again and start where you left of). 
 
-This approach of everything is in a all-in-one package will also allow RetroDECK to do tighter integrations with each bundled emulator in the future and expose all those settings when you are inside RetroDECK, so you do not need to go into Steam Decks desktop mode to do changes and tweaks. All things should in the long term be in the application it self.
+This approach of everything is in a all-in-one package will also allow RetroDECK to do tighter integrations with each bundled emulator in the future and expose all those settings when you are inside RetroDECK, so you do not need to go into Steam Decks desktop mode to do changes and tweaks. All things should in the long term be in the application it self and you can already see a part of that inside the RetroDECK Configurator inside the tools menu.
 
 </details> 
 
