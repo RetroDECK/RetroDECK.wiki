@@ -235,10 +235,10 @@ No, as long as you don't manually don't delete the ~\RetroDECK folder and it's c
 
 </details>
 
-## Can I add a single game to my Steam Library as I do with EmuDeck or Steam Rom Manager?
+## Can I add a single game to my Steam Library or with Steam Rom Manager?
 <details><summary>Click here to see the answer</summary>
 
-> Not yet but might be in the future, it is technical possible but quite complicated and needs to be done via launch script. We hope we can simplify this in the future via an API call or inside the Configurator.  
+Not yet but might be in the future, it is technical possible but quite complicated and needs to be done via launch script. We hope we can simplify this in the future via an API call or inside the Configurator.  
 
 Example of a launch script to launch to launch a Wii game called Baloon World:
 
