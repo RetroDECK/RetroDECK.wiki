@@ -65,7 +65,7 @@ The ES-DE interface that RetroDECK uses should now pick up on the game as one fi
 # Emulators compatibility lists
 Here is a collection of games that were tested on Steam Deck, not on RetroDECK specifically.
 If you find some inconsistences please report them on our `#support` channel on Discord.
-* [Cemu](https://xemu.app/#compatibility)
+* [Xemu](https://xemu.app/#compatibility)
 * [Citra](https://citra-emu.org/game/)
 * [Dolphin](https://dolphin-emu.org/compat/?nocr=true)
 * [Yuzu](https://yuzu-emu.org/game/)
