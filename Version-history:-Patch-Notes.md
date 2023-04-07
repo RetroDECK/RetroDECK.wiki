@@ -6,7 +6,8 @@
 
 ### Release Date: 2023-04-07
 
-Just a quick hotfix for Yuzu (since some games where not working in 0.6.4b)
+### Information: 
+Just a quick hotfix for Yuzu (since some games where not working in 0.6.4b).
 So we had to roll back to the latest working version.
 Newer versions will be shipped with v0.7b
 
