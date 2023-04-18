@@ -60,3 +60,6 @@ https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT
 ## MelonDS
 
 https://github.com/melonDS-emu/melonDS/blob/master/LICENSE
+
+## PCXS2 
+https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3
