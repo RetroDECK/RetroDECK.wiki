@@ -36,3 +36,8 @@ https://github.com/yuzu-emu/yuzu/blob/master/LICENSE.txt
 ## Ryujinx
 
 https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt
+
+
+## Citra
+
+https://github.com/citra-emu/citra/blob/master/license.txt
