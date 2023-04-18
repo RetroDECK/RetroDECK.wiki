@@ -201,7 +201,7 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 
  </details>
 
-# RetroDECK questions:
+# RetroDECK usage questions:
 
 ## Can I launch RetroDECK from inside of the Steam Decks gamemode?
 <details><summary>Click here to see the answer</summary>
