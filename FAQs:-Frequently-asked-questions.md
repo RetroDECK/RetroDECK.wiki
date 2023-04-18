@@ -82,7 +82,7 @@ You can still run it but you might need to do some configurations by yourself.
 ## Will you support Windows?
 <details><summary>Click here to see the answer</summary> 
 No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
-As an alternative you could try [Retrobat](http://www.retrobat.ovh/) that offers similar functionality.
+As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality.
 </details> 
 
 ## When does the next version of RetroDECK come out?
