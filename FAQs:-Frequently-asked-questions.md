@@ -60,7 +60,7 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
-# Updates and other devices or OS questions:
+# Updates, new features and other devices/OS questions:
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
@@ -84,6 +84,20 @@ You can still run it but you might need to do some configurations by yourself.
 No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
 As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality.
 </details> 
+
+## Will you implement X/Y/Z emulator?
+<details><summary>Click here to see the answer</summary>
+
+Our goal is to implement and configure a selection of the best emulators for each system. If your favorite system is not integrated you can request its integration by opening an issue on this github page.
+
+</details>
+
+## Will you implement none emulator software inside of RetroDECK like Batocera?
+<details><summary>Click here to see the answer</summary>
+
+Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example GZDoom would be ok, but a multimedia center like Kodi would not. 
+
+</details>
 
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
@@ -310,12 +324,7 @@ You can check this wiki what emulators are currently bundled. We plan to have su
 The ES-DE interface allows you to change emulators for systems that has many different emulators.  In the main menu go to `Other Settings` - `Alternative Emulators` to set other defaults.
 </details> 
 
-## Will you implement X/Y/Z emulator?
-<details><summary>Click here to see the answer</summary>
 
-Our goal is to implement and configure a selection of the best emulators for each system. If your favorite system is not integrated you can request its integration by opening an issue on this github page.
-
-</details>
 
 ## Game X/Y/Z is not working or showing black screen
 <details><summary>Click here to see the answer</summary>
@@ -325,14 +334,6 @@ Some emulators needs BIOS and/or firmware files, first you can check if you got 
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
 Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
-
-</details>
-
-
-## Will you implement none emulator software inside of RetroDECK like Batocera?
-<details><summary>Click here to see the answer</summary>
-
-Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example GZDoom would be ok, but a multimedia center like Kodi would not. 
 
 </details>
 
