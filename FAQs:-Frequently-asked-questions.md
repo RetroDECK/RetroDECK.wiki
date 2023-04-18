@@ -351,14 +351,14 @@ Unfortunately on thanks to missing optimizations focusing on the Steam Deck and 
 
 </details> 
 
-## The games are stuck at 30FPS!
+## The games are stuck at 30FPS on the Steam Deck!
 <details><summary>Click here to see the answer</summary>
 
 Press the [...] button on the Steam Deck, go into the Power menu and see if the Framerate Limit is set to 30FPS and set it to 60FPS or off.
 
 </details> 
 
-## Fast forwarding is slow
+## Fast forwarding is slow on the Steam Deck!
 <details><summary>Click here to see the answer</summary>
 
 Same as above: Check the Power menu Framerate Limit.
