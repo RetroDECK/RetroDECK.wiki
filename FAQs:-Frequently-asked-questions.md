@@ -296,10 +296,10 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 # Emulation & Games questions:
 
 
-## What can RetroDECK emulate?
+## What emulators and software is included in RetroDECK?
 <details><summary>Click here to see the answer</summary>
 
-You can check this wiki what emulators are currently bundled. We plan to have support for all Emulators ES-DE support in the long term.
+You can check this wiki what emulators are currently bundled. We plan to have support for most of the emulators ES-DE support in the long term.
 
 </details>
 
@@ -325,6 +325,14 @@ Some emulators needs BIOS and/or firmware files, first you can check if you got 
 Then you can check if your got a bad dump by comparing your hash with the ones of the official lists on the internet, such as [no-intro](https://datomatic.no-intro.org/index.php?page=search&s=64) or even [RetroAchievements](https://retroachievements.org) if your game is supported.<br/>
 Moreover please mind that some emulator require very specific roms, please [read here](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Manage-your-games#special-roms-formats).
 If it still not working you are welcome to ask for support on our [Discord Server](discord.gg/Dz3szYsP8g). 
+
+</details>
+
+
+## Will you implement none emulator software inside of RetroDECK like Batocera?
+<details><summary>Click here to see the answer</summary>
+
+Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example GZDoom would be ok, but a multimedia center like Kodi would not. 
 
 </details>
 
