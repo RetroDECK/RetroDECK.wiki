@@ -12,17 +12,17 @@ https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses
 
 ## Duckstation
 
-https://github.com/stenzek/duckstation
+https://github.com/stenzek/duckstation/blob/master/LICENSE
 
 ## RPCS3 
 
-https://github.com/RPCS3/rpcs3
+https://github.com/RPCS3/rpcs3/blob/master/LICENSE
 
 ## Dolphin & Primehack
 
-https://github.com/dolphin-emu/dolphin
+https://github.com/dolphin-emu/dolphin/blob/master/LICENSE
 
-https://github.com/Kekun/primehack
+https://github.com/Kekun/primehack/blob/master/LICENSE
 
 ## RetroArch
 
