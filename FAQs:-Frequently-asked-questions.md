@@ -60,6 +60,16 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
+
+## Do I have to partition or format my disk/sdcard to install it?
+
+<details><summary>Click here to see the answer</summary>  
+
+No, partitioning or formatting is not needed at all. RetroDECK (differently from AmberELEC, Batocera and others) comes as a flatpak. Just install it as any other application and launch it from your desktop and/or Steam library.
+</details> 
+
+# Support and updates questions:
+
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
 
@@ -73,6 +83,26 @@ Technically it is working, but the user experience might not be that great. It c
 Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
 
 </details> 
+
+## When does the next version of RetroDECK come out?
+<details><summary>Click here to see the answer</summary>
+> When it's ready.
+
+</details> 
+
+### When does the version after the upcoming version come out?
+<details><summary>Click here to see the answer</summary>
+
+After the upcoming version.</details> 
+
+### When does the version 1.0 of RetroDECK come out?
+<details><summary>Click here to see the answer</summary>
+
+Some time in the future.
+
+</details> 
+
+# Documentation questions 
 
 ## I see ~ refereed in documentation and examples, what does it mean?
 <details><summary>Click here to see the answer</summary> 
@@ -94,23 +124,7 @@ SA means Standalone and the emulator is not inside RetroArch/LibRetro but a sepa
 <details><summary>Click here to see the answer</summary> 
 CLI stands for command-line interface and is often refereed commands you can run in the the Linux Terminal </details> 
 
-## When does the next version of RetroDECK come out?
-<details><summary>Click here to see the answer</summary>
-> When it's ready.
 
-</details> 
-
-### When does the version after the upcoming version come out?
-<details><summary>Click here to see the answer</summary>
-
-After the upcoming version.</details> 
-
-### When does the version 1.0 of RetroDECK come out?
-<details><summary>Click here to see the answer</summary>
-
-Some time in the future.
-
-</details> 
 
 # Other Emulation Solutions
 
@@ -289,7 +303,7 @@ The ES-DE interface allows you to change emulators for systems that has many dif
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
 
-Our goal is to implement and configure a selection of the best emulators for each system up to the Nintendo Switch, if your favorite system is not integrated you can request its integration by opening an issue on this github page.
+Our goal is to implement and configure a selection of the best emulators for each system. If your favorite system is not integrated you can request its integration by opening an issue on this github page.
 
 </details>
 
