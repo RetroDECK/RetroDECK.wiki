@@ -60,15 +60,7 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
-
-## Do I have to partition or format my disk/sdcard to install it?
-
-<details><summary>Click here to see the answer</summary>  
-
-No, partitioning or formatting is not needed at all. RetroDECK (differently from AmberELEC, Batocera and others) comes as a flatpak. Just install it as any other application and launch it from your desktop and/or Steam library.
-</details> 
-
-# Support and updates questions:
+# Updates and other devices or OS questions:
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
@@ -195,6 +187,14 @@ Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Ste
 To add it into Steam please check the second step of [[Steam Deck: Installation and updates]].
 
 </details>
+
+
+## Do I have to partition or format my disk/sdcard to install RetroDECK?
+
+<details><summary>Click here to see the answer</summary>  
+
+No, partitioning or formatting is not needed at all. RetroDECK (differently from AmberELEC, Batocera and others) comes as a flatpak. Just install it as any other application and launch it from your desktop and/or Steam library.
+</details> 
 
 
 ## Can I move the ROMs folder to another place?
