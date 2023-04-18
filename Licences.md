@@ -10,6 +10,10 @@ https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE
 
 https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses
 
+## RetroArch & LibreRetro
+
+https://docs.libretro.com/development/licenses/
+
 ## Duckstation
 
 https://github.com/stenzek/duckstation/blob/master/LICENSE
@@ -24,9 +28,6 @@ https://github.com/dolphin-emu/dolphin/blob/master/LICENSE
 
 https://github.com/Kekun/primehack/blob/master/LICENSE
 
-## RetroArch
-
-https://docs.libretro.com/development/licenses/
 
 ## Yuzu
 
