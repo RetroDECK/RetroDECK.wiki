@@ -236,6 +236,7 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 * Go into Discover
 * Press the `Installed` tab and find RetroDECK
 * Press the `Uninstall` button
+* Manually backup then remove the RetroDECK folder in /home or where you put it during the installation. Warning make your you backup your data roms/bios/saves etc if you want to save them. 
 
 </details>
 
@@ -318,10 +319,10 @@ If it still not working you are welcome to ask for support on our [Discord Serve
 
 </details>
 
-## PS2 games are not working or buggy
+## PS2 games are not working or buggy in the RetroArch Core.
 <details><summary>Click here to see the answer</summary>
 
-It's a known issue with libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
+It's a known issue with if you are using the libretro core but you can use the the standalone pcsx2 emulator to solve this issue.<br>
 Be sure to check that the bios files are in the correct folder. Read more on the [[BIOS and Firmware]] page on this wiki.
 
 </details>
