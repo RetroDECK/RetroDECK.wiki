@@ -306,8 +306,7 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 </details>
 
 
-# Emulation & Games questions:
-
+# General emulation & games questions:
 
 ## What emulators and software is included in RetroDECK?
 <details><summary>Click here to see the answer</summary>
@@ -322,7 +321,6 @@ You can check this wiki what emulators are currently bundled. We plan to have su
 
 The ES-DE interface allows you to change emulators for systems that has many different emulators.  In the main menu go to `Other Settings` - `Alternative Emulators` to set other defaults.
 </details> 
-
 
 
 ## Game X/Y/Z is not working or showing black screen
@@ -344,6 +342,17 @@ Be sure to check that the bios files are in the correct folder. Read more on the
 
 </details>
 
+## I configured RetroArch but the configuration was not saved.
+<details><summary>Click here to see the answer</summary>
+
+Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
+The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
+If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
+
+</details>
+
+# Steam Deck emulation questions:
+
 ## XBOX games are slow on the Steam Deck
 <details><summary>Click here to see the answer</summary>
 
@@ -364,16 +373,6 @@ Press the [...] button on the Steam Deck, go into the Power menu and see if the 
 Same as above: Check the Power menu Framerate Limit.
 
 </details> 
-
-## I configured RetroArch but the configuration was not saved.
-<details><summary>Click here to see the answer</summary>
-
-Configuring RetroArch can be dangerous for an inexperienced user, so RetroDECK is set to don't save the RetroArch configuration upon exiting.<br/>
-The configuration must be saved willingly by going to: `Main Menu` ->  `Configuration File` -> `Save Current Configuration`.<br/>
-If you find some better configurations however, you may contribute by sharing it on the #💙-i-want-to-help channel on our [Discord Server](discord.gg/Dz3szYsP8g) that may be included in the next version.
-
-</details>
-
 
 
 # Theme questions:
