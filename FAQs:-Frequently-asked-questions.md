@@ -94,7 +94,7 @@ Our goal is to implement and configure a selection of the best emulators for eac
 ## Will you implement none emulator software inside of RetroDECK like Batocera?
 <details><summary>Click here to see the answer</summary>
 
-Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example GZDoom would be ok, but a multimedia center like Kodi would not. 
+Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example that plays game like GZDoom would be ok. But another project like a multimedia center solution like Kodi would not fit. 
 
 </details>
 
