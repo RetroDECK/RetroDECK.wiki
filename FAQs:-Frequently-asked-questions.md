@@ -258,7 +258,7 @@ Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Deskt
 * Go into Discover
 * Press the `Installed` tab and find RetroDECK
 * Press the `Uninstall` button
-* Manually backup then remove the RetroDECK folder in /home or where you put it during the installation. Warning make your you backup your data roms/bios/saves etc if you want to save them. 
+* Manually backup then remove the ~\RetroDECK folder. Warning! Make a backup your data roms/bios/saves etc if you want to save them else they will be gone. 
 
 </details>
 
