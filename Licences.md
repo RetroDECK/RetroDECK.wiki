@@ -41,3 +41,23 @@ https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt
 ## Citra
 
 https://github.com/citra-emu/citra/blob/master/license.txt
+
+## Xenia
+
+https://github.com/xenia-project/xenia/blob/master/LICENSE
+
+## Cemu
+
+https://github.com/cemu-project/Cemu/blob/main/LICENSE.txt
+
+## Xemu
+
+https://github.com/xemu-project/xemu
+
+## PPSSPP
+
+https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT
+
+## MelonDS
+
+https://github.com/melonDS-emu/melonDS/blob/master/LICENSE
