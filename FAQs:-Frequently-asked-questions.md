@@ -65,15 +65,24 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
 
-Technically it is working, but the user experience might not be that great. It could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. We plan to do more to support the general desktop in the future.
+We do plan to support Linux Desktop in the future. But during the BETA we are focusing on the Steam Deck.
+Technically it is working, but the user experience might not be that great, it could contain desktop specific bugs and other issues. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. 
 
 </details> 
 
 ## Will you support other SteamOS based hand held devices?
 <details><summary>Click here to see the answer</summary> 
 
-Right now, our focus is on the Steam Deck and making a feature rich application.<br> Time will tell if we can add more native device support, but we are optimistic about the future.
+We do plan to support other SteamOS based devices in the future. But during the BETA we are focusing on the Steam Deck.
+You can still run it but you might need to do some configurations by yourself.
 
+</details> 
+
+
+## Will you support Windows?
+<details><summary>Click here to see the answer</summary> 
+No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
+As an alternative you could try [Retrobat](http://www.retrobat.ovh/) that offers similar functionality.
 </details> 
 
 ## When does the next version of RetroDECK come out?
