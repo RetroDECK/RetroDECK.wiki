@@ -1,5 +1,3 @@
-# Licences
-
 ## RetroDECK 
 
 https://github.com/XargonWan/RetroDECK/blob/main/LICENSE
