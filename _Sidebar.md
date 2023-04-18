@@ -31,6 +31,9 @@
 ## Linux Desktop
 - (More information later)
 
+## Other Devices
+- (More information later)
+
 ## Credits
 - [[RetroDECK: Credits and The Team]]
 - [[RetroDECK: The story of RetroDECK]]
