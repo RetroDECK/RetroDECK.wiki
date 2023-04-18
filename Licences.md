@@ -27,3 +27,12 @@ https://github.com/Kekun/primehack/blob/master/LICENSE
 ## RetroArch
 
 https://docs.libretro.com/development/licenses/
+
+## Yuzu
+
+https://github.com/yuzu-emu/yuzu/blob/master/LICENSE.txt
+
+
+## Ryujinx
+
+https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt
