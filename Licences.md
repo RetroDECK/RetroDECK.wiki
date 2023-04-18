@@ -1,6 +1,8 @@
 # Licences
 
-RetroDECK is under GPL v3
+## RetroDECK 
+
+https://github.com/XargonWan/RetroDECK/blob/main/LICENSE
 
 ## ES-DE
 
