@@ -63,3 +63,10 @@ https://github.com/melonDS-emu/melonDS/blob/master/LICENSE
 
 ## PCXS2 
 https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3
+
+## Vita3K
+https://github.com/Vita3K/Vita3K/blob/master/COPYING.txt
+
+## ZDoom / GZDoom
+
+https://github.com/ZDoom/gzdoom/blob/master/LICENSE
