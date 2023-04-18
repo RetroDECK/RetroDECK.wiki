@@ -140,7 +140,7 @@ CLI stands for command-line interface and is often refereed commands you can run
 
 
 
-# Other Emulation Solutions
+# Other Emulation Solutions questions:
 
 ## Are you related to EmuDeck?
 <details><summary>Click here to see the answer</summary>
