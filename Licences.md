@@ -1,5 +1,7 @@
 # Licences
 
+RetroDECK is under GPL v3
+
 ## ES-DE
 
 https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE
@@ -14,10 +16,11 @@ https://github.com/stenzek/duckstation
 
 https://github.com/RPCS3/rpcs3
 
-## Dolphin
+## Dolphin & Primehack
 
 https://github.com/dolphin-emu/dolphin
 
+https://github.com/Kekun/primehack
 
 ## RetroArch
 
