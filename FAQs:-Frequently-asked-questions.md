@@ -45,7 +45,7 @@ This is creating the RetroDECK.flatpak file that can be distributed as a file or
 ## What is RetroDECK cooker?
 <details><summary>Click here to see the answer</summary>
 
- Cooker is a snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
+ Cooker is a bleeding edge snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
 As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
 
 More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
