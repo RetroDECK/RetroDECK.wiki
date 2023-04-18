@@ -34,8 +34,8 @@
 ## Other Devices
 - (More information later)
 
-## Credits
+## Credits & Other
 - [[RetroDECK: Credits and The Team]]
 - [[RetroDECK: The story of RetroDECK]]
-
+- [[Licences]]
 
