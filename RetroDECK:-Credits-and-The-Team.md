@@ -52,6 +52,9 @@ Webmaster
 ### Draco
 Server Administration
 
+### [ItzSelenux](https://github.com/ItzSelenux) 
+Maker of [pixelitos](https://github.com/ItzSelenux/pixelitos-icon-theme) 
+
 # Special Thanks
  We want give special thanks to: 
 * Our [Patreons](https://www.patreon.com/RetroDECK) that keeps the build servers running and provide feedback.
