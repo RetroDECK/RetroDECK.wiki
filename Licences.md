@@ -70,3 +70,7 @@ https://github.com/Vita3K/Vita3K/blob/master/COPYING.txt
 ## ZDoom / GZDoom
 
 https://github.com/ZDoom/gzdoom/blob/master/LICENSE
+
+## Pixelitos
+
+https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE
