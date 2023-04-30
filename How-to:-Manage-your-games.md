@@ -72,8 +72,11 @@ If you find some inconsistences please report them on our `#support` channel on 
 * [PCSX2](https://pcsx2.net/compat/)
 * [RPCS3](https://docs.google.com/spreadsheets/d/1EzTcNoKiBaMS4orZrGEOKwMpFOZEFKVSOZjLRJqzEkA/)
 
-# Scraping tips
+# Scraping
 
+[Check out FAQ on Scraping on the wiki](https://github.com/XargonWan/RetroDECK/wiki/FAQs%3A-Frequently-asked-questions#scraping-questions) 
+
+## Quick tips
 * Register an account on https://www.screenscraper.fr/ (support them on Patreon for faster, more and priority scraping).
 * Login to your Screenscraper.fr account inside of the ES-DE interface in RetroDECK
 * Choose what content you want to scrape (remember that each content you choose could take up several mb of data per game).
