@@ -34,7 +34,7 @@ The game `Hockey World.ps3` inside the `retrodeck/roms/ps3/` has some DLC & and 
 
 You follow the above guide.
 
-It install several files inside the and a newly created directory called `BCA111111` inside `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111`.
+It install several files inside the and a newly created directory called `BCA111111` inside `retrodeck/bios/rpcs3/dev_hdd0/game/`.
 
 You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace the files.
 
