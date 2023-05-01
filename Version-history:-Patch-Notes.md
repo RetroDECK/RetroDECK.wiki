@@ -113,7 +113,7 @@ Newer versions will be shipped with v0.7b
 
 ## New Emulators
 * Primehack
-* Ryjuinx
+* Ryjuinx (Disabled in 0.6.2b)  
 
 ## New Features
 * Merged all tools into single Configurator
