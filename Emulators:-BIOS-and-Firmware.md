@@ -1,7 +1,7 @@
 Some emulators require BIOS and Firmware files to work correctly or at all.
 Generally the bios files should be put in `~/retrodeck/bios`.
 
-## Libretro (RetroArch) emulators
+##  RetroArch (Libretro)
 Some cores may need some BIOS files to work or run correctly.
 Here are the most common systems, if you find more we can add them to this wiki.
 However the extended information can be found on the [official libretro documentation](https://docs.libretro.com/guides/bios/), just search for your core.
