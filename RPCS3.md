@@ -58,7 +58,7 @@ If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 
 _Example:_
 
-Directory with gameID `123456` was moved from `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` to `retrodeck/roms/ps3`.
+Directory with gameID `BCA123456` was moved from `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` to `retrodeck/roms/ps3`.
 The directory `BCA123456` is renamed to `Hockey World 2 -PSN.ps3`.
 
 8. The game should now show up and be playable inside the ES-DE interface. 
