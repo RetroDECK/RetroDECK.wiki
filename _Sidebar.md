@@ -23,6 +23,10 @@
 - [[Known Issues]]
 - [[Version history: Patch Notes]]
 
+## Emulators:
+
+- [[RPCS3]]
+
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
 - [[Steam Deck: Hotkeys and controls]]
