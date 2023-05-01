@@ -3,9 +3,12 @@
 ## How to switch between themes?
 * On the Steam Deck: you can switch between them by pressing the `☰` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 
+## ES-DE Theme List
+Look over at the [Theme List](https://gitlab.com/es-de/themes/themes-list) and find themes you like.
+
 ## How do I add additional themes?
 
-RetroDECK uses [ES-DE](https://www.es-de.org) for its frontend so any theme that is compatible with ES-DE can also be used with RetroDECK
+RetroDECK uses [ES-DE](https://www.es-de.org) for its interface so any theme that is compatible with ES-DE can also be used with RetroDECK
 
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory).  You can switch to your downloaded theme by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select it.
 
