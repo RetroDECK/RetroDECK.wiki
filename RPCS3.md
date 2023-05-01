@@ -3,7 +3,7 @@ PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of diffe
 
 PS3 games should be put inside the `retrodeck/roms/ps3/` directory.
 
-# How to: Get games to show up inside the ES-DE interface?
+# How to: Get games to show up inside the ES-DE interface
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
 
 _Example:_
