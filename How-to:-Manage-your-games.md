@@ -24,38 +24,38 @@ You can put all the game files inside a sub-folder in order to keep you game lis
 
 Example on how a structure could be:
 ```
-─── Final Fantasy VII.m3u
-    ├── Final Fantasy VII - Disk1.chd
-    ├── Final Fantasy VII - Disk2.chd
-    ├── Final Fantasy VII - Disk3.chd
-    └── Final Fantasy VII.m3u
+─── Dragon Fantasy VII.m3u
+    ├── Dragon Fantasy VII - Disk1.chd
+    ├── Dragon Fantasy VII - Disk2.chd
+    ├── Dragon Fantasy VII - Disk3.chd
+    └── Dragon Fantasy VII.m3u
 ```
 In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
 
 ## How do I create a Multidisk Directory? 
 
-Let's use the Final Fantasy VII example as written above.
+Let's use the Dragon Fantasy VII example as written above.
 
 ### Step 1: Make a .m3u sub-folder
-Make a new sub-folder inside the PSX roms directory where you move and store the Final Fantasy VII files with a .m3u file extension in the end. 
-The name of the folder will be Final Fantasy VII.m3u and the full file path will be:
+Make a new sub-folder inside the PSX roms directory where you move and store the Dragon Fantasy VII files with a .m3u file extension in the end. 
+The name of the folder will be Dragon Fantasy VII.m3u and the full file path will be:
 
-`~/retrodeck/roms/psx/Final Fantasy VII.m3u`
+`~/retrodeck/roms/psx/Dragon Fantasy VII.m3u`
 
 
 ### Step 2: Make a .m3u file inside the folder.m3u
 Following the example above, make an empty file inside the Final Fantasy VII.m3u folder called the exact same thing as the folder name in this case: `Final Fantasy VII.m3u`. Now the full file path to the newly created .m3u file should be like this:
 
-`~/retrodeck/roms/psx/Final Fantasy VII.m3u/Final Fantasy VII.m3u`
+`~/retrodeck/roms/psx/Dragon Fantasy VII.m3u/Dragon Fantasy VII.m3u`
 
 ### Step 3: Populate the .m3u file 
 
 Open the `Final Fantasy VII.m3u` file with an text editor and write the filenames of all files contained in the folder, one per line.
 When you are done, the structure  of the file should look something like this:  
 
-`Final Fantasy VII - Disk1.chd`<br>
-`Final Fantasy VII - Disk2.chd`<br>
-`Final Fantasy VII - Disk3.chd`
+`Dragon Fantasy VII - Disk1.chd`<br>
+`Dragon Fantasy VII - Disk2.chd`<br>
+`Dragon Fantasy VII - Disk3.chd`
 
 Note this also works with other files types like `.bin` `.iso` `.cue` `.bin` etc.. You just need to make sure that all the files in the folders are written inside the .m3u file.
 
