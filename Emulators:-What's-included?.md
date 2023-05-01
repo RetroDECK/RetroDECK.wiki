@@ -16,8 +16,10 @@ The following standalone emulators are included
 ## Cemu (WiiU) 
 As of 0.7b
 ## MAME (Arcade) 
+As of 0.7b
 ## Dolphin (GameCube/Wii)
 ## Primehack (Metroid Prime - Dolphin Fork)
+As of 0.6b
 ## Xemu (XBOX)
 ## MelondDS (DS)
 ## RPCS3 (PS3)
