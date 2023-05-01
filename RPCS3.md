@@ -15,7 +15,7 @@ To get the it to show up you need to rename and add `.ps3` in the end of the dir
 The directory `Hockey World` becomes `Hockey World.ps3` and the game will show up.
 
 
-# How to: Install DLC or patches on disc based games?
+# How to: Install DLC or patches on disc based games
 **NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
 
 If you want to install some DLC or patch you can do that trough RPCS3 itself.
@@ -42,7 +42,7 @@ You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and cop
 9. The game can be launched inside the ES-DE interface with patches and DLC installed.
 
 
-# How to: Install digital PSN titles? 
+# How to: Install digital PSN titles
 **NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
 
 If you want to install some PSN tiltes you can do that trough RPCS3 itself.
