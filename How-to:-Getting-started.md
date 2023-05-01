@@ -27,7 +27,7 @@ Read and follow the:
 (more information later)
 
 
-## Other devices - Installation<br>
+## Other SteamOS devices - Installation<br>
 
 (more information later)
 
