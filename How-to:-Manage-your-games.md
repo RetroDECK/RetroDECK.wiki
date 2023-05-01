@@ -30,7 +30,7 @@ Example on how a structure could be:
     ├── Dragon Fantasy VII - Disk3.chd
     └── Dragon Fantasy VII.m3u
 ```
-In this case the folder will be viewed as a single game and it will launch `Final Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
+In this case the folder will be viewed as a single game and it will launch `Dragon Fantasy VII.m3u` so you can easly swap the disks from RetroArch menu.
 
 ## How do I create a Multidisk Directory? 
 
