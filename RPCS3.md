@@ -34,9 +34,9 @@ The game `Hockey World.ps3` inside the `retrodeck/roms/ps3/` has some DLC & and 
 
 You follow the above guide.
 
-It install several files inside the and a newly created directory called `retrodeck/bios/rpcs3/dev_hdd0/game/BLUHOCKEY1234`.
+It install several files inside the and a newly created directory called `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111`.
 
-You open up the folder `retrodeck/bios/rpcs3/dev_hdd0/game/BLUHOCKEY1234` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace the files.
+You open up the folder `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace the files.
 
 8. You can now remove the `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` folder as the files have been moved.
 9. The game can be launched inside the ES-DE interface with patches and DLC installed.
@@ -59,6 +59,6 @@ If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 _Example:_
 
 Directory with gameID `123456` was moved from `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` to `retrodeck/roms/ps3`.
-The directory `123456` is renamed to `Hockey World 2 -PSN.ps3`.
+The directory `BCA123456` is renamed to `Hockey World 2 -PSN.ps3`.
 
 8. The game should now show up and be playable inside the ES-DE interface. 
