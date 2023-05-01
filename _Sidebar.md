@@ -23,7 +23,7 @@
 - [[Known Issues]]
 - [[Version history: Patch Notes]]
 
-## Emulators:
+## Emulator Guides:
 
 - [[RPCS3]]
 
