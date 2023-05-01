@@ -13,8 +13,9 @@ The following standalone emulators are included
 ## Yuzu (Switch)
 ## Citra (3DS)
 ## PCSX2 (PS2)
-## Cemu (WiiU) as of 0.7b
-## MAME (Arcade) as of 0.7b
+## Cemu (WiiU) 
+As of 0.7b
+## MAME (Arcade) 
 ## Dolphin (GameCube/Wii)
 ## Primehack (Metroid Prime - Dolphin Fork)
 ## Xemu (XBOX)
