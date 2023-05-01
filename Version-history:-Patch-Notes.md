@@ -2,6 +2,18 @@
 
 ### Release Date: TBA
 
+# RetroDECK v0.6.6b
+
+### Release Date: 2023-04-26
+
+### Information: 
+This patch is a quick hotfix for ES-DE.
+
+
+## Bug fixes and other changes:
+- ES-DE had the wrong buildflag and pushed the update notification.
+- Reverted to the Swanstation Core for RetroArch
+
 # RetroDECK v0.6.5b
 
 ### Release Date: 2023-04-07
