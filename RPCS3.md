@@ -1,11 +1,11 @@
 # RPCS3
 
 ## Where to put the games?
+PS3 games comes either as a directory (folder) with a bunch of different files or a digital PSN title that needs to be installed (see guide bellow). 
+
 PS3 games should be put inside the `retrodeck/roms/ps3/` directory.
 
 ## How to make the games show up inside the ES-DE interface?
-Usually PS3 games comes as a directory (folder) with a bunch of different files. 
-
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
 
 _Example:_
