@@ -1,6 +1,4 @@
-# RPCS3
-
-## Where to put the games?
+# Where to put the games?
 PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of different files or a digital PSN title that needs to be installed (see guide on this page). 
 
 PS3 games should be put inside the `retrodeck/roms/ps3/` directory.
@@ -17,7 +15,7 @@ To get the it to show up you need to rename and add `.ps3` in the end of the dir
 The folder `Hockey World` becomes `Hockey World.ps3` and the game will show up.
 
 
-## How to install DLC or patches on disc based games?
+# How to install DLC or patches on disc based games?
 **NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
 
 In case you wish to install some DLC or patch you can do that trough the emulator itself.
@@ -45,7 +43,7 @@ You open up the folder `retrodeck/bios/rpcs3/dev_hdd0/game/BLUHOCKEY1234` and co
 9. The game can be launched inside the ES-DE interface with patches and DLC installed.
 
 
-## How to install digital PSN titles? 
+# How to install digital PSN titles? 
 **NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
 
 In case you wish to install some DLC or patch you can do that trough the emulator itself.
