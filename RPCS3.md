@@ -1,16 +1,16 @@
 # RPCS3
 
 ## Where to put the games?
-PS3 games comes either as a directory (folder) with a bunch of different files or a digital PSN title that needs to be installed (see guide bellow). 
+PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of different files or a digital PSN title that needs to be installed (see guide on this page). 
 
 PS3 games should be put inside the `retrodeck/roms/ps3/` directory.
 
-## How to make the games show up inside the ES-DE interface?
+## How to Blu-ray rip directories show up inside the ES-DE interface?
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
 
 _Example:_
 
-You have folder dump of the a game called Hockey World, the directory is called `Hockey World`. 
+You have folder dump of the a game Blu-ray PlayStation 3 game called Hockey World, the directory is called `Hockey World`. 
 
 To get the it to show up you need to rename and add `.ps3` in the end of the directory name.
 
