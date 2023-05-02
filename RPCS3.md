@@ -27,20 +27,20 @@ If you want to install some DLC or patch you can do that trough RPCS3 itself.
   `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` where `GAMEID` is unique for each game [PS3GAMEID-List](https://www.gametdb.com/PS3/List).
 5. The patches or dlc should now be installed and in the GAMEID directory. 
 6. Move the content of the GAMEID directory into the games directory inside the `retrodeck/roms/ps3/GAMENAME.ps3` directory and overwrite & replace the files.
+8. You can now remove the `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` directory as the files have been moved.
+9. The game can be launched inside the ES-DE interface with patches and DLC installed.
 
 _Example:_
 
 The game `Hockey World.ps3` inside the `retrodeck/roms/ps3/` has some DLC & and a patch you want to install. 
 
-You follow the above guide.
+You follow the above guide and install the files.
 
-It install several files inside the and a newly created directory called `BCA111111` inside `retrodeck/bios/rpcs3/dev_hdd0/game/`.
+The installation made a newly created directory called `BCA111111` inside `retrodeck/bios/rpcs3/dev_hdd0/game/`.
 
-You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace the files.
+You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace/overwrite the files.
 
-8. You can now remove the `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` directory as the files have been moved.
-9. The game can be launched inside the ES-DE interface with patches and DLC installed.
-
+You can then remove the `BCA111111` directory in `retrodeck/bios/rpcs3/dev_hdd0/game/`
 
 # How to: Install digital PSN titles
 **NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
@@ -55,10 +55,12 @@ If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 5. Install any patches or DLC for the game by repeating step .2 and .3 for each file.
 6. After the game is ready move the digital games directory from `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` to `retrodeck/roms/ps3`
 7. Rename the directory to the name of the game and add the .ps3 file extension to the end of the directory (see guide on top).
+8. The game should now show up and be playable inside the ES-DE interface. 
+
 
 _Example:_
 
-Directory with gameID `BCA123456` was moved from `retrodeck/bios/rpcs3/dev_hdd0/game/GAMEID` to `retrodeck/roms/ps3`.
-The directory `BCA123456` is renamed to `Hockey World 2.ps3`.
+You installed a file that contained the digital game Hockey World 2, it created a directory called `BCA123456` under `retrodeck/bios/rpcs3/dev_hdd0/game/`
 
-8. The game should now show up and be playable inside the ES-DE interface. 
+After that you moved `BCA123456` from `retrodeck/bios/rpcs3/dev_hdd0/game/` to `retrodeck/roms/ps3`.
+The directory `BCA123456` is renamed to `Hockey World 2.ps3`.
