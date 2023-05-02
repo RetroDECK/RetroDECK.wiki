@@ -3,7 +3,7 @@ PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of diffe
 
 PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
-# How to: Install the firmware
+# How to: Install the PS3UPDAT.PUP firmware
 
 1. Download the latest PS3 firmware `PS3UPDAT.PUP` from Sony [here](https://www.playstation.com/en-us/support/hardware/ps3/system-software/) 
 2. Open RPCS3 `RetroDECK Configurator -> Emulator Options -> RPCS3`.
