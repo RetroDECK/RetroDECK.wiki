@@ -17,7 +17,8 @@ Does community management, testing, feature suggestions and some design.
 ## Developers 
 
 ### [XargonWan](https://github.com/XargonWan)
-RetroDECK project founder, Is also one of the founding members of [AmberELEC](https://amberelec.org/)
+RetroDECK project founder. 
+Is also one of the founding members of [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
 Creator of the RetroDECK configurator and many cool things.
