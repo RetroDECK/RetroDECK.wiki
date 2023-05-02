@@ -12,12 +12,12 @@ Is also a theme creator on [AmberELEC](https://amberelec.org/)
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
-Does community management also helps the team with: testing, patch notes, planning new features.
+Does community management, testing, feature suggestions and some design. 
 
 ## Developers 
 
 ### [XargonWan](https://github.com/XargonWan)
-RetroDECK founder, Is also one of the founding members of [AmberELEC](https://amberelec.org/)
+RetroDECK project founder, Is also one of the founding members of [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
 Creator of the RetroDECK configurator and many cool things.
