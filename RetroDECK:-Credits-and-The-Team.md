@@ -22,11 +22,6 @@ RetroDECK project founder and also one of the founding members of [AmberELEC](ht
 ### [IceNine451](https://github.com/icenine451)
 Creator of the RetroDECK configurator and many cool things.
 
-## Testers 
-
-## [RavenKilit](https://github.com/RavenKilit)
-Does some code and testning, contributed to [AmberELEC](https://amberelec.org/)
-
 # Collaborators
 
 ### [Niroku / Atari](https://github.com/Hew-ux)
@@ -36,6 +31,9 @@ Helps with community management, is also part of [Batocera](https://batocera.org
 Maker of EmulationStation Desktop Edition
 
 # Additional credits
+
+## [RavenKilit](https://github.com/RavenKilit)
+Did some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 
 ### MorGuux
 Made the RetroDECK steamdb graphics for the old logo
