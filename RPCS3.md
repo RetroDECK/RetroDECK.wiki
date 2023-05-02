@@ -1,7 +1,7 @@
 # Where to put the games?
 PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of different files or a digital PSN title that needs to be installed (see guide on this page). 
 
-PS3 games should be put inside the `retrodeck/roms/ps3/` directory.
+PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
 # How to: Get games to show up inside the ES-DE interface
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
@@ -36,7 +36,7 @@ The game `Hockey World.ps3` inside the `retrodeck/roms/ps3/` has some DLC & and 
 
 You follow the above guide and install the files.
 
-The installation made a newly created directory called `BCA111111` inside `retrodeck/bios/rpcs3/dev_hdd0/game/`.
+The installation made a newly created directory called `BCA111111` under `retrodeck/bios/rpcs3/dev_hdd0/game/`.
 
 You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and copy all of it's content and paste it into `retrodeck/roms/ps3/Hockey World.ps3` directory and replace/overwrite the files.
 
