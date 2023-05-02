@@ -22,7 +22,9 @@ RetroDECK project founder, Is also one of the founding members of [AmberELEC](ht
 ### [IceNine451](https://github.com/icenine451)
 Creator of the RetroDECK configurator and many cool things.
 
-### [RavenKilit](https://github.com/RavenKilit)
+## Testers 
+
+## [RavenKilit](https://github.com/RavenKilit)
 Does some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 
 # Collaborators
