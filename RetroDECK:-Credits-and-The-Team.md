@@ -6,6 +6,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 # The Team
 
 ## Art, Graphics and Theme Design
+
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 Is also a theme creator on [AmberELEC](https://amberelec.org/)
 
@@ -32,7 +33,7 @@ Maker of EmulationStation Desktop Edition
 
 # Additional credits
 
-## [RavenKilit](https://github.com/RavenKilit)
+### [RavenKilit](https://github.com/RavenKilit)
 Did some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 
 ### MorGuux
