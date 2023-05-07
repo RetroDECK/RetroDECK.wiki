@@ -8,7 +8,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
-Community management, testing, documentation, feature suggestions and some design. 
+Community management/outreach, testing, documentation, feature suggestions and some design. 
 
 ## Developers 
 
