@@ -54,8 +54,8 @@ Server Administration
 ### [ItzSelenux](https://github.com/ItzSelenux) 
 Maker of [pixelitos](https://github.com/ItzSelenux/pixelitos-icon-theme) 
 
-### Kenny.nl
-https://www.kenney.nl/assets
+### [Kenny.nl](https://twitter.com/KenneyNL)
+[The Kenny.nl project](https://www.kenney.nl/) provides several free game assets under open licenses. 
 
 # Special Thanks
  We want give special thanks to: 
