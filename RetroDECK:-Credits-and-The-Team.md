@@ -5,11 +5,6 @@ If you feel you have contributed to the project but lacks mention, please contac
 
 # The Team
 
-## Art, Graphics and Theme Design
-
-### [anthonycaccese](https://github.com/anthonycaccese/)
-Is also a theme creator on [AmberELEC](https://amberelec.org/)
-
 ## Community Management
 
 ### [Lazorne](https://github.com/Lazorne)
@@ -21,7 +16,7 @@ Does community management, testing, feature suggestions and some design.
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
-Creator of the RetroDECK configurator and many cool things.
+Creator of the RetroDECK configurator and various features.
 
 # Collaborators
 
@@ -30,6 +25,9 @@ Helps with community management, is also part of [Batocera](https://batocera.org
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 Maker of EmulationStation Desktop Edition
+
+### [anthonycaccese](https://github.com/anthonycaccese/)
+Theme creator and is also a theme creator on [AmberELEC](https://amberelec.org/)
 
 # Additional credits
 
