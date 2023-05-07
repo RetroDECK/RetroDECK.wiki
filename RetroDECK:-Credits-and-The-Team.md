@@ -54,6 +54,9 @@ Server Administration
 ### [ItzSelenux](https://github.com/ItzSelenux) 
 Maker of [pixelitos](https://github.com/ItzSelenux/pixelitos-icon-theme) 
 
+### The Kenny.nl project
+https://www.kenney.nl/assets
+
 # Special Thanks
  We want give special thanks to: 
 * Our [Patreons](https://www.patreon.com/RetroDECK) that keeps the build servers running and provide feedback.
