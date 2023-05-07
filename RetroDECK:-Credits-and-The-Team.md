@@ -54,7 +54,7 @@ Server Administration
 ### [ItzSelenux](https://github.com/ItzSelenux) 
 Maker of [pixelitos](https://github.com/ItzSelenux/pixelitos-icon-theme) 
 
-### The Kenny.nl project
+### Kenny.nl
 https://www.kenney.nl/assets
 
 # Special Thanks
