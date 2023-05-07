@@ -76,5 +76,5 @@ https://github.com/ZDoom/gzdoom/blob/master/LICENSE
 https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE
 
 ## Kenny.nl
-CC0 & CC1
+CC0 & CC1 (Various assets) <br>
 https://www.kenney.nl/assets
