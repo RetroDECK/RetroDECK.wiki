@@ -27,7 +27,7 @@ Helps with community management, is also part of [Batocera](https://batocera.org
 Maker of EmulationStation Desktop Edition
 
 ### [anthonycaccese](https://github.com/anthonycaccese/)
-Theme creator and is also a theme creator on [AmberELEC](https://amberelec.org/)
+Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
 
 # Additional credits
 
