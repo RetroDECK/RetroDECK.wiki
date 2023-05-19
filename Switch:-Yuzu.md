@@ -27,3 +27,12 @@ So basically a directory tree example is:
 You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/help/quickstart/#downloading-and-installing-yuzu).
 
 ## How do I install DLC and Updates? 
+
+Requirements: Patch or DLC files 
+NOTE: On the Steam Deck this is easier to do in Desktop Mode. 
+
+1. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
+2. Press `File` - `Install Files to NAND`
+3. Find a DLC or Patch file from the file browser and press `Open`
+4. This will install the DLC or Patch file into the games NAND folder inside of Yuzu. 
+5. Repeat step 2 to 3 for every file you need to install. 
