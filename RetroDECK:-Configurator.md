@@ -19,19 +19,38 @@ In this menu you can set various presets.
 ## Global: Presets & Settings
 In this menu you will find presets and settings that span over multiple emulators. 
 
+### RetroAchivements: Login 
+Login to RetroAchievements in all supported emulators and cores.
+
+### RetroAchivements: Logut 
+Logut from RetroAchievements in all supported emulators and cores.
+
+### RetroAchivements: Hardcore Mode 
+Enables `Hardcore Mode` from RetroAchievements in all supported emulators and cores.
+
+### Widescreen: Enable/Disable 
+Enables or disable Widescreen in all supported emulators and cores.
+
+### Nintendo Button Layout: Enable/Disable 
+Swaps A/B X/Y in all supported emulators and cores.
+
+### Ask to Exit prompt: Enable/Disable 
+Enables or disables ask to exit prompts in all supported emulators and cores.
+Note: If you disable this, the emulators will directly exit. 
+
 ## RetroArch: Presets & Settings
 In this menu you will find presets and settings for RetroArch
-
-## Wii & Gamecube: Presets & Settings
-In this menu you will find presets and settings for Dolphin and Primehack
 
 
 ### Change Rewind Settings
 
 Enable / Disable rewind across all of RetroArch (this may impact performance on some more demanding systems).
 
-### RetroAchivements Login 
-Enables you to input your retroachievements credentials. 
+## Wii & Gamecube: Presets & Settings
+In this menu you will find presets and settings for Dolphin and Primehack
+
+
+
 
 # Open Emulator
 Here you launch and configure each emulators settings, the option you choose will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
