@@ -26,6 +26,8 @@ https://github.com/dolphin-emu/dolphin/blob/master/LICENSE
 
 https://github.com/Kekun/primehack/blob/master/LICENSE
 
+## MAME
+https://github.com/mamedev/mame/blob/master/COPYING
 
 ## Yuzu
 
