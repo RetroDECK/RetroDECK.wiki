@@ -25,3 +25,5 @@ So basically a directory tree example is:
 ```
 
 You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/help/quickstart/#downloading-and-installing-yuzu).
+
+## How do I install DLC and Updates? 
