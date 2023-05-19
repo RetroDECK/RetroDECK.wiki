@@ -35,6 +35,8 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 4. Find a DLC or Patch file from the file browser and press `Open`
 5. This will install the DLC or Patch file into the games NAND folder inside of Yuzu. 
 6. Repeat step 2 to 3 for every file you need to install. 
+7. Quit Yuzu
+8. Start up RetroDECK and select the game you want to play. NOTE: On the Steam Deck go into GameMode first, then launch RetroDECK.
 
 ## How do I add mods?
 
