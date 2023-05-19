@@ -32,7 +32,7 @@ Enables `Hardcore Mode` from RetroAchievements in all supported emulators and co
 Enables or disable Widescreen in all supported emulators and cores.
 
 ### Nintendo Button Layout: Enable/Disable 
-Swaps A/B X/Y in all supported emulators and cores.
+Swaps `A/B` `X/Y` in all supported emulators and cores.
 
 ### Ask to Exit prompt: Enable/Disable 
 Enables or disables ask to exit prompts in all supported emulators and cores.
