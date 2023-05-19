@@ -58,11 +58,11 @@ There are two ways of adding mods into Yuzu
 9. Start up RetroDECK and select the game you want to play with mods. NOTE: On the Steam Deck go into GameMode first, then launch RetroDECK.
 
 ### From the mods/yuzu folder
-**NOTE:** GAMEID is different for every game. If you are unsure what folder is the right one it's easier to do the method above instead. 
+**NOTE:** TITLEID is different for every game. If you are unsure what folder is the right one it's easier to do the method above instead. 
 
 1. Extract any mod files from compressed `.zip` or any other format into folders.
-2. Go into `~/retrodeck/mods/yuzu/` and file the right folder for the game you want to add mods to. The folders are all named by GAMEID.
-3. Move those folders into `~/retrodeck/mods/yuzu/<GAMEID>`
+2. Go into `~/retrodeck/mods/yuzu/` and file the right folder for the game you want to add mods to. The folders are all named by TITLEID.
+3. Move those folders into `~/retrodeck/mods/yuzu/<TITLEID>`
 4. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
 5. Right clicking on the game and selecting `Properties`. 
 6. Enable the mods you want to enable by pressing the checkboxes in the `Add-Ons` tab and press OK.
