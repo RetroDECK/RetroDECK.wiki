@@ -1,12 +1,24 @@
-## RetroDECK 
+# RetroDECK 
 
 https://github.com/XargonWan/RetroDECK/blob/main/LICENSE
+
+# Features 
 
 ## ES-DE
 
 https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE
 
 https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses
+
+## Pixelitos
+
+https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE
+
+## Kenny.nl
+CC0 & CC1 (Various assets) <br>
+https://www.kenney.nl/assets
+
+# Emulators & Software
 
 ## RetroArch & LibreRetro
 
@@ -76,10 +88,3 @@ https://github.com/ZDoom/gzdoom/blob/master/LICENSE
 ## ScummVM
 https://github.com/scummvm/scummvm/blob/master/COPYING
 
-## Pixelitos
-
-https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE
-
-## Kenny.nl
-CC0 & CC1 (Various assets) <br>
-https://www.kenney.nl/assets
