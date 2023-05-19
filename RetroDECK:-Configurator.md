@@ -1,4 +1,4 @@
-# RetroDECK Configurator
+# The RetroDECK Configurator
 
 The `RetroDECK Configurator` is a unique multi-use toolbox that exists within RetroDECK to manage/configure/change/reset/edit many aspect of the application and built around the `RetroDECK Framework`.
 
