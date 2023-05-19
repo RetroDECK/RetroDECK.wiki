@@ -25,7 +25,7 @@
 
 ## Emulator Guides:
 
-- [[RPCS3]]
+- [[Playstation-3 - RPCS3]]
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
