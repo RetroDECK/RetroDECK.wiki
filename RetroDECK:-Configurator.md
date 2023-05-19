@@ -17,7 +17,7 @@ Enable / Disable rewind across all of RetroArch (this may impact performance on 
 ### RetroAchivements Login 
 Enables you to input your retroachievements credentials. 
 
-## Emulator Options
+## Open Emulator
 Here you launch and configure each emulators settings, the option you choose will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
 
 (Please note that several  emulators where not designed with controller input in mind for handling the applications GUI, just the games. So you might need to use other inputs like the Steam Decks touchscreen or a mouse and key board to navigate properly).
@@ -54,9 +54,9 @@ Opens XEMU
 ### Yuzu
 Opens Yuzu
 
-## Tools and Troubleshooting
+# RetroDECK: Tools
 
-### Move files
+## Move files
 
 This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
 You get the following three options.
@@ -65,20 +65,21 @@ You get the following three options.
 `SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
-### Multi-file game structure checks
-Verifies to the structure of multi disc/file games that uses `.m3u` files. 
-
-### Basic BIOS check
-Checks and shows a prompt for what systems the check found BIOS for.
-
-### Advanced BIOS check
-Shows a detailed BIOS list.
-
-### Compress games
+## Compress games
 This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
 You can choose either a single game or many. 
 
-## Reset
+
+
+# RetroDECK: Troubleshooting
+
+## Check & Verify: Multi-file structure 
+Verifies to the structure of multi disc/file games that uses `.m3u` files. 
+
+## Check & Verify: BIOS
+Shows a detailed BIOS list of missing and current BIOS.
+
+## RetroDECK: Reset
 The reset menu resets various features 
 
 ### Reset Specific Emulator 
