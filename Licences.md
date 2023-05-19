@@ -73,6 +73,9 @@ https://github.com/Vita3K/Vita3K/blob/master/COPYING.txt
 
 https://github.com/ZDoom/gzdoom/blob/master/LICENSE
 
+## ScummVM
+https://github.com/scummvm/scummvm/blob/master/COPYING
+
 ## Pixelitos
 
 https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE
