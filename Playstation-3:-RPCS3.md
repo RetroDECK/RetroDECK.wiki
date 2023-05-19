@@ -5,8 +5,18 @@ PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
 # How to: Install the PS3UPDAT.PUP firmware
 
+There are two ways to install the firmware:
+
+## Install PS3 firmware from RetroDECK Configurator
+1. Open RPCS3 `RetroDECK Configurator -> RetroDECK: Tools -> Install: PS3 Firmware`.
+2. Press `OK` and this will download the PS3 Firmware and open RPCS3.
+3. You will get a prompt asking if you want to install the firmware from the /tmp/ folder, say `Yes`
+4. Wait for the installation to finish
+5. Exit RPCS3 from the GUI under `File -> Exit`
+
+## Manual Download
 1. Download the latest PS3 firmware `PS3UPDAT.PUP` from Sony [here](https://www.playstation.com/en-us/support/hardware/ps3/system-software/) 
-2. Open RPCS3 `RetroDECK Configurator -> Emulator Options -> RPCS3`.
+2. Open RPCS3 `RetroDECK Configurator -> Open Emulator -> RPCS3`.
 3. In the RPCS3 interface navigate to `File -> Install Firmware`.
 4. In the file browser navigate and select the file `PS3UPDAT.PUP` file.
 5. The firmware should now be installed.
