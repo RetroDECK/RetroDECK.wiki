@@ -26,6 +26,7 @@
 ## Emulator Guides:
 
 - [[Playstation 3: RPCS3]]
+- [[Switch: Yuzu]]
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
