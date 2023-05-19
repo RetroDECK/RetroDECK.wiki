@@ -28,8 +28,9 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 
 ## How do I install DLC and Updates? 
 
-Requirements: Patch or DLC files 
-NOTE: On the Steam Deck has to be done in Desktop Mode. 
+**Requirements:** Patch or DLC files <br>
+ 
+**NOTE:** On the Steam Deck has to be done in Desktop Mode. 
 
 1. Extract any patch or dlc files from compressed `.zip` or any other format to the true files.
 2. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
@@ -40,8 +41,9 @@ NOTE: On the Steam Deck has to be done in Desktop Mode.
 
 ## How do I add mods?
 
-Requirements: Mod files
-NOTE: On the Steam Deck this has to be done in Desktop Mode. 
+**Requirements:** Mod files <br>
+
+**NOTE:** On the Steam Deck this has to be done in Desktop Mode. 
 
 There are two ways of adding mods into Yuzu
 
