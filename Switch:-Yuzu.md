@@ -1,8 +1,8 @@
 # Yuzu
 
 # Where to put the games?
-Switch games should be put into the `retrodeck/roms/switch/` directory.
-The games can come in many different formats: `XCI` `NSP` `NCA` `NSO` `NRO`. <br>
+Switch games should be put into the `retrodeck/roms/switch/` directory.<br>
+The games can come in many different formats: `XCI` `NSP` `NCA` `NSO` `NRO`. 
 
 
 # Where do I put the BIOS files?
