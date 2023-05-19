@@ -17,41 +17,41 @@ Enable / Disable rewind across all of RetroArch (this may impact performance on 
 ### RetroAchivements Login 
 Enables you to input your retroachievements credentials. 
 
-## Open Emulator
+# Open Emulator
 Here you launch and configure each emulators settings, the option you choose will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
 
 (Please note that several  emulators where not designed with controller input in mind for handling the applications GUI, just the games. So you might need to use other inputs like the Steam Decks touchscreen or a mouse and key board to navigate properly).
 
 The options are the following:
 
-### RetroArch
+## RetroArch
 Opens RetroArch
 
-### Citra
+## Citra
 Opens Citra
 
-### Dolphin
+## Dolphin
 Opens Dolphin
 
-### Duckstation
+## Duckstation
 Opens Duckstation
 
-### MelonDS 
+## MelonDS 
 Opens MelonDS
 
-### PCSX2
+## PCSX2
 Opens PCSX2
 
-### PPSSPP
+## PPSSPP
 Opens PPSSPP
 
-### RPCS3
+## RPCS3
 Opens RPCS3
 
-### XEMU
+## XEMU
 Opens XEMU
 
-### Yuzu
+## Yuzu
 Opens Yuzu
 
 # RetroDECK: Tools
