@@ -44,6 +44,6 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 8. Start up RetroDECK and select the game you want to play. <br>
 **NOTE:** On the Steam Deck go into GameMode first, then launch RetroDECK.
 
-How do I add mods?
+## How do I add mods?
 [Click this link](https://github.com/XargonWan/RetroDECK/wiki/Mods:-Yuzu)
  
