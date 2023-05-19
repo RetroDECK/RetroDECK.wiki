@@ -28,7 +28,7 @@ The directory `Hockey World` becomes `Hockey World.ps3` and the game will show u
 
 If you want to install some DLC or patch you can do that trough RPCS3 itself.
 
-1. Open RPCS3 `RetroDECK Configurator -> Emulator Options -> RPCS3`.
+1. Open RPCS3 `RetroDECK Configurator -> Open Emulator -> RPCS3`.
 2. In the RPCS3 interface navigate to `File -> Install Packages/Raps/Edats`.
 3. In the file browser navigate and select the file you want to install.
 4. The file will be installed inside the a new game directory on the RPCS3 hard drive under 
@@ -55,7 +55,7 @@ You can then remove the `BCA111111` directory in `retrodeck/bios/rpcs3/dev_hdd0/
 
 If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 
-1. Open RPCS3 `RetroDECK Configurator -> Emulator Options -> RPCS3`.
+1. Open RPCS3 `RetroDECK Configurator -> Open Emulator -> RPCS3`.
 2. In the RPCS3 interface navigate to `File -> Install Packages/Raps/Edats`.
 3. In the file browser navigate and select the file you want to install.
 4. The file will be installed inside the games directory on the RPCS3 hard drive under 
