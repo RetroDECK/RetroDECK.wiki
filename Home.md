@@ -28,7 +28,7 @@ The long term vision and goals of the project is an all-in-one application to ma
 - Easy to use and provide a "Console-like / Batocera-like" featured user experience. 
 - Easy to manage your collections of roms, mods and romhacks.
 - As much as possible should be configurable from inside RetroDECK itself without needing to exiting the application. 
-- Make tighter integrations with bundled emulators, everything should be accessible from inside RetroDECK (for the Steam Deck or SteamOS based devices a good a amount of emulator settings/features should be configurable inside the application in GameMode). 
+- Make tighter integrations with bundled emulators and expose more features and ways to handle them to the end users. 
 - Should be secure, safe, and stable.
 - Should have an easy way to mange external controllers and other inputs.
 - Should support a majority of all supported Emulators in ES-DE
