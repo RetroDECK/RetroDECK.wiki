@@ -2,7 +2,7 @@
 
 https://github.com/XargonWan/RetroDECK/blob/main/LICENSE
 
-# Features 
+# Features, front-end and assets
 
 ## ES-DE
 
