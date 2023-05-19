@@ -28,6 +28,10 @@
 - [[Playstation 3: RPCS3]]
 - [[Switch: Yuzu]]
 
+## Mods & Texture Packs:
+
+- [[Mods: Yuzu]]
+
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
 - [[Steam Deck: Hotkeys and controls]]
