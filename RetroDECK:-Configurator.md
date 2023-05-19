@@ -12,9 +12,19 @@ The`RetroDECK Configurator` can be found:
 
 What follows are the commands you can use inside the Configurator (more commands will be added during development).
 
-## RetroArch Presets
+# Presets & Settings
 
-In this menu you can set various global presets for retroarch.
+In this menu you can set various presets. 
+
+## Global: Presets & Settings
+In this menu you will find presets and settings that span over multiple emulators. 
+
+## RetroArch: Presets & Settings
+In this menu you will find presets and settings for RetroArch
+
+## Wii & Gamecube: Presets & Settings
+In this menu you will find presets and settings for Dolphin and Primehack
+
 
 ### Change Rewind Settings
 
