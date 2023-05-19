@@ -2,7 +2,7 @@
 
 The RetroDECK Configurator is a unique multi-use toolbox that exists within RetroDECK to manage/configure/change/reset/edit many aspect of the application.
 
-The Configurator can be found under the Tools menu inside of the ES-DE interface (depending on what theme you have selected the menu can be called Tools/Setup or something else).
+The Configurator can be found under the main menu inside the ES-DE interface.
 
 What follows are the commands you can use inside the Configurator (more commands will be added during development).
 
