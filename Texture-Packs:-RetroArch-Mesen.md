@@ -1,6 +1,6 @@
 # RetroArch - NES - Mesen
 
-## How do I add texture packs into the Mesen Core?
+## How do I add texture packs that can be used by the Mesen Core?
 
 **NOTE:** On the Steam Deck this has to be done in Desktop Mode. 
 
