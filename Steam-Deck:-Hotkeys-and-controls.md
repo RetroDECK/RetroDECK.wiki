@@ -66,6 +66,34 @@ Also note that if you break your controller profile with your tinkering please r
 ## Global Hotkeys - Button Combos
 The global hotkeys are activated by pressing and holding either `L4` or `R4` on the Steam Deck. 
 
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Pause / Resume          |   `L4 / R4 + A`          |
+| Take Screenshot         |   `L4 / R4 + B`          |
+| Fullscreen Toggle*      |   `L4 / R4 + X`          |
+| Fullscreen Off*         |   `L4 / R4 + Y`          |
+| Previous State Slot     |  `L4 / R4 + Left`        |
+| Next State Slot         |  `L4 / R4 + Right`       |
+| Load State              |  `L4 / R4 + L1`          |
+| Save State              |  `L4 / R4 + R1`          |
+| Rewind                  |  `L4 / R4 + L2`          |
+| Fast forward            |  `L4 / R4 + R2`          |
+| Swap Screens**          |  `L4 / R4 + L3`          |
+| Open Menu               |  `L4 / R4 + Select`      |
+| Exit Emulator           |  `L4 / R4 + Start`       |
+
+* Some Emulators have a Fullscreen toggle while others have separate inputs.
+** Swap Screens in dual screen emulators. 
+
+### Additional RetroArch Hotkeys
+
+These hotkeys also work for RetroArch
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Open Menu               |  `L3+R3`                 |
+| Exit Emulator           |  `START + SELECT`        |
+
 
 # Legacy - RetroDECK Hotkeys pre 0.7b
 
