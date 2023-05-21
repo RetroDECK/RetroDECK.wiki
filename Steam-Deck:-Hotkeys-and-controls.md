@@ -63,8 +63,12 @@ Also note that if you break your controller profile with your tinkering please r
 
 # RetroDECKs Hotkeys post 0.7b
 
+NOTE:
+Not all Emulators support hotkeys, but when they do our plan is to map them into the RetroDECK Hotkey System bellow.
+
 ## Global Hotkeys - Button Combos
 The global hotkeys are activated by pressing and holding either `L4` or `R4` on the Steam Deck. 
+
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
@@ -81,10 +85,14 @@ The global hotkeys are activated by pressing and holding either `L4` or `R4` on 
 | Swap Screens**          |  `L4 / R4 + L3`          |
 | Open Menu               |  `L4 / R4 + Select`      |
 | Exit Emulator           |  `L4 / R4 + Start`       |
+| Escape***               |  `L4 / R4 + R3`          |
+
 
 _*Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
 _**Swap Screens in dual screen emulators._
+
+_*** Sends the Keyboard Button Escape_
 
 ### Additional RetroArch Hotkeys
 
