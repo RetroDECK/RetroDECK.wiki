@@ -16,7 +16,9 @@ The Steam Deck uses the Xbox button layout as it's physical buttons.
 | Bottom            |  `A`   |
 
 ### Nintendo Layout
-Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. <br>
+Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. You can switch the Y-X and A-B buttons inside the `RetroDECK Configurator`. 
+
+<br>
 
 **Nintendo - button layout:**<br>
 | Button Placement  | Button |
@@ -29,6 +31,7 @@ Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B but
 
 **Example:**<br>
 So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button on the Steam Deck so button B.
+
 
 ### Sony PlayStation Layout
 The Sony PlayStation uses it's icon glyphs to represent it's buttons.
@@ -58,9 +61,13 @@ You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller L
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
 Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
-# RetroDECKs Hotkeys
+# RetroDECKs Hotkeys post 0.7b
 
-# RetroDECK Legacy Hotkeys pre 0.7b
+## Global Hotkeys - Button Combos
+The global hotkeys are activated by pressing and holding either `L4` or `R4` on the Steam Deck. 
+
+
+# Legacy - RetroDECK Hotkeys pre 0.7b
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
