@@ -16,7 +16,7 @@ The Steam Deck uses the Xbox button layout as it's physical buttons.
 | Bottom            |  `A`   |
 
 ### Nintendo Layout
-Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. You can switch the Y-X and A-B buttons inside the `RetroDECK Configurator`. 
+Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B buttons have switched places with each other from the Steam Decks physical button layout. You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
 <br>
 
