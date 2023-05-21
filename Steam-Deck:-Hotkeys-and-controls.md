@@ -78,18 +78,18 @@ What follows is a list of hotkeys:
 | :---                    | :---:                    | :---:                 |     
 | Pause / Resume          |   `L4 / R4 + A`          |   `CTRL + P`          |    
 | Take Screenshot         |   `L4 / R4 + B`          |   `CTRL + X`          |
-| Fullscreen Toggle*      |   `L4 / R4 + X`          |   `CTRL + ENTER`      |
-| Fullscreen Off*         |   `L4 / R4 + Y`          |   `CTRL + O`          |
+| Fullscreen Toggle *     |   `L4 / R4 + X`          |   `CTRL + ENTER`      |
+| Fullscreen Off *        |   `L4 / R4 + Y`          |   `CTRL + O`          |
 | Previous State Slot     |  `L4 / R4 + Left`        |   `CTRL + J`          |         
 | Next State Slot         |  `L4 / R4 + Right`       |   `CTRL + K`          |
 | Load State              |  `L4 / R4 + L1`          |   `CTRL + A`          |
 | Save State              |  `L4 / R4 + R1`          |   `CTRL + S`          |
 | Rewind                  |  `L4 / R4 + L2`          |   `CTRL + -`          |
 | Fast forward            |  `L4 / R4 + R2`          |   `CTRL + +`          |
-| Swap Screens**          |  `L4 / R4 + L3`          |   `CTRL + TAB`        |
+| Swap Screens **         |  `L4 / R4 + L3`          |   `CTRL + TAB`        |
 | Open Menu               |  `L4 / R4 + Select`      |   `CTRL + M`          |
 | Exit Emulator           |  `L4 / R4 + Start`       |   `CTRL + ESC`        |
-| Escape***               |  `L4 / R4 + R3`          |   `ESC`               |
+| Escape ***              |  `L4 / R4 + R3`          |   `ESC`               |
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
