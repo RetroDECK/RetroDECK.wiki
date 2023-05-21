@@ -4,7 +4,7 @@
 
 **Requirements:** Mod files <br>
 
-**NOTE:** On the Steam Deck this has to be done in Desktop Mode. 
+**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the Steam button and switch between windows using the window switcher. 
 
 There are two ways of adding mods into Yuzu
 
