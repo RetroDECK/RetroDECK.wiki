@@ -96,18 +96,20 @@ _** Swap Screens in dual screen emulators._
 
 _*** Sends the Keyboard Button Escape (could be useful for emulators that don't support hotkeys)._
 
-## Steam Deck - Radial Menu System
+### RetroArch: Additional Hotkeys
 
-What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
-
-### Additional RetroArch Hotkeys
-
-These hotkeys also work for RetroArch
+These hotkeys also work for RetroArch and are built in.
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
 | Open Menu               |  `L3 + R3`               |
 | Exit Emulator           |  `START + SELECT`        |
+
+
+## Steam Deck - Radial Menu System
+
+What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
+
 
 
 # Legacy - RetroDECK Hotkeys pre 0.7b
