@@ -131,6 +131,8 @@ What follows is a breakdown of the Radial System that you access on the `Left To
 
 ## Emulators Specific: Features - Menu
 
+The `Emulators Specific: Features - Menu` opens up several system specific sub-menus. 
+
 ### Switch Menu
 
 ### MAME Menu
