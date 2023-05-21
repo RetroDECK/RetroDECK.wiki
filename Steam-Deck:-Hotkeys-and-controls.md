@@ -84,7 +84,7 @@ The global hotkeys are activated by pressing and holding either `L4` or `R4` on 
 
 _*Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
-_**Swap Screens in dual screen emulators. _
+_**Swap Screens in dual screen emulators._
 
 ### Additional RetroArch Hotkeys
 
