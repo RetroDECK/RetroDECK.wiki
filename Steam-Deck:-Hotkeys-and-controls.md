@@ -73,8 +73,8 @@ The global hotkeys are activated by pressing and holding **either** `L4` or `R4`
 What follows is a list of hotkeys: 
 
 `Command` Shows what the hotkey does. <br>
-`Button / Combination` shows the input you need to make. <br>
-`Keyboard Command` that what is being sent to the emulator. <br>
+`Button / Combination` Shows the input you need to make to trigger the command. <br>
+`Keyboard Command` Shows what is being sent to the emulator. <br>
 
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
