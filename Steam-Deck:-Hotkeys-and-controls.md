@@ -63,7 +63,7 @@ Also note that if you break your controller profile with your tinkering please r
 
 # RetroDECKs Hotkeys post 0.7b
 
-NOTE:
+**NOTE:**<br>
 Not all Emulators support hotkeys, but when they do our plan is to map them into the RetroDECK Hotkey System bellow.
 
 ## Global Hotkeys - Button Combos
