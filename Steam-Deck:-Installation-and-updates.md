@@ -10,7 +10,7 @@
 - Put the ROMS inside `~/retrodeck/roms/` or `<sdcard>/retrodeck/roms/` depending on your choice
 - In Steam desktop go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library. If that is not working you can `right click` on the RetroDECK desktop icon and press "Add to Steam" in the menu.
 - **Option 1:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. 
-- **Option 2:** Add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- **Option 2:** Add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Switch over to game mode and go to RetroDECK on the Steam Grid under `Library > Non-Steam`
 - Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
 - Launch RetroDECK and enjoy
