@@ -110,11 +110,38 @@ These hotkeys also work for RetroArch and are built in.
 | Exit Emulator           |  `START + SELECT`        |
 
 
-## Steam Deck - Radial Menu System
+# Steam Deck - Radial Menu System
 
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
+## Main Menu
 
+
+## Quick - Menu
+
+## State - Menu
+
+## Speed / Frames - Menu
+
+## Display / Graphics - Menu
+
+## General Hotkeys - Menu
+
+## Steam Deck - Menu
+
+## Emulators Specific: Features - Menu
+
+### Switch Menu
+
+### MAME Menu
+
+### RetroArch Menu
+
+### Gamecube / Wii Menu
+
+### DS - Menu
+
+### 3DS - Menu
 
 # Legacy - RetroDECK Hotkeys pre 0.7b
 
