@@ -100,7 +100,7 @@ These hotkeys also work for RetroArch
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
-| Open Menu               |  `L3+R3`                 |
+| Open Menu               |  `L3 + R3`               |
 | Exit Emulator           |  `START + SELECT`        |
 
 
