@@ -64,7 +64,7 @@ Also note that if you break your controller profile with your tinkering please r
 # RetroDECKs Hotkeys post 0.7b
 
 **NOTE:**<br>
-Not all Emulators support hotkeys, but when they do our plan is to map them into the RetroDECK Hotkey System bellow. We are also patching in Emulator Hotkeys where we can with the `RetroDECK Framework`.
+Not all Emulators support hotkeys, but when they do our plan is to map them into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys where we can with the `RetroDECK Framework`.
 
 ## Global Hotkeys - Button Combos
 The global hotkeys are activated by pressing and holding **either** `L4` or `R4` on the Steam Deck. 
