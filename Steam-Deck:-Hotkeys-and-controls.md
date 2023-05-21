@@ -61,9 +61,8 @@ You are free to rebind the keys as you see fit in the RetroDECK: Official Layout
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
 Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
-# RetroDECKs Hotkeys post 0.7b
+# RetroDECK Hotkeys:
 
-**NOTE:**<br>
 Not all Emulators has full support of all the hotkeys and some are even missing hotkey support. 
 Our plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys`RetroDECK Framework` (if possible) to be compatible with the system. 
 
