@@ -7,7 +7,7 @@ Welcome to the **RetroDECK wiki**!
 Use the side bar to select the desired page.
 
 **This wiki is currently under construction**<br>
-**Some parts are rewritten for the next update and might not be accurate with the current stable version**
+**Some parts are being rewritten for the next major update and might not be accurate with the current stable version**
 
 ## How do I start using RetroDECK?
 Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
