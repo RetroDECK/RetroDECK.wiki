@@ -61,4 +61,3 @@
 - Click on the updates tab.
 - If there are any updates available it will be shown here.
 - Click on the `Update` or `Update all` buttons.
-- **NOTE:** In the future Valve might implement a way to update flatpaks inside of gamemode.
