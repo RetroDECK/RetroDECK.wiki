@@ -64,7 +64,7 @@ You can then remove the `BCA111111` directory in `retrodeck/bios/rpcs3/dev_hdd0/
 
 # How to: Install digital PSN titles
 
-**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the `Steam` button and switch between windows using the window switcher. 
+**NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. If you want to do it in `Game Mode` you need to press the `Steam` button and switch between windows using the window switcher. 
 
 If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 
