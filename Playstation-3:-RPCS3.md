@@ -34,7 +34,7 @@ The directory `Hockey World` becomes `Hockey World.ps3` and the game will show u
 
 
 # How to: Install DLC or patches on disc based games
-**NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
+**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the Steam button and switch between windows using the window switcher. 
 
 If you want to install some DLC or patch you can do that trough RPCS3 itself.
 
