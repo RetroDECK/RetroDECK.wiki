@@ -68,9 +68,11 @@ Not all Emulators support hotkeys, but when they do our plan is to map them into
 
 ## Global Hotkeys: Button Combos
 The global hotkeys are activated by pressing and holding **either** `L4` or `R4` on the Steam Deck. 
-What follows is a list: 
+What follows is a list of hotkeys: 
 
-With the commands, the button combination you do to active the hotkey and the keyboard command that is being sent to each emulator.
+`Command` Shows what the hotkey does. <br>
+`Button / Combination` shows the input you need to make. <br>
+`Keyboard Command` that what is being sent to the emulator. <br>
 
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
