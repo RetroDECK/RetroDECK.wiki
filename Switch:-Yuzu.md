@@ -32,7 +32,7 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 
 **Requirements:** Patch or DLC files <br>
  
-**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the `Steam` button and switch between windows using the window switcher. 
+**NOTE:** On the Steam Deck this could be easier do in `Desktop Mode`. If you want to do it in `Game Mode` you need to press the `Steam` button and switch between windows using the window switcher. 
 
 1. Extract any patch or dlc files from compressed `.zip` or any other format to the true files.
 2. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
