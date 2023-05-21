@@ -15,8 +15,8 @@
 - Add the Official Layout under `Templates` in the Steam Deck called `RetroDECK: Official Layout` with a version number.
 - Launch RetroDECK and enjoy
 
-LEGACY - NOTICE Pre 0.7b this was the old controller profile:
-- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+_LEGACY - NOTICE Pre 0.7b this was the old controller profile:_
+_- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon._
 
 ### Other quick tips:
 - Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
@@ -50,10 +50,10 @@ LEGACY - NOTICE Pre 0.7b this was the old controller profile:
 - If you are unsure on how to add ROMS and BIOS to RetroDECK follow the [Getting Started Guide ](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) from Step 2 and onward on how to add them.
 
 
-LEGACY NOTICE:
-Pre 0.7b this was the old controller profile:
-- Go into `Controller Layouts` and press `Community Layouts`
-- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+_LEGACY NOTICE:_
+_Pre 0.7b this was the old controller profile:_
+_- Go into `Controller Layouts` and press `Community Layouts`_
+_- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon._
 
 
 ### Step 4 (Optional): Extras
