@@ -67,8 +67,8 @@ Also note that if you break your controller profile with your tinkering please r
 Not all Emulators support hotkeys, but when they do our plan is to map them into the RetroDECK Hotkey System bellow.
 
 ## Global Hotkeys - Button Combos
-The global hotkeys are activated by pressing and holding either `L4` or `R4` on the Steam Deck. 
-What follows is a list of commands, the combination you do to active the hotkey and the keyboard command that is being sent to each emulator.
+The global hotkeys are activated by pressing and holding **either** `L4` or `R4` on the Steam Deck. 
+What follows is a list of commands, the button combination you do to active the hotkey and the keyboard command that is being sent to each emulator.
 
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
@@ -93,6 +93,10 @@ _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br
 _** Swap Screens in dual screen emulators._
 
 _*** Sends the Keyboard Button Escape (could be useful for emulators that don't support hotkeys)._
+
+## Steam Deck - Radial Menu System
+
+What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
 ### Additional RetroArch Hotkeys
 
