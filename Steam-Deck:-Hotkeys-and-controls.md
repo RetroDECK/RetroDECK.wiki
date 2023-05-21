@@ -68,29 +68,31 @@ Our plan is to map as much as we can into the RetroDECK Hotkey System below. We 
 
 
 ## Global Hotkeys: Button Combos
-The global hotkeys are activated by pressing and holding **either** `L4` or `R4` on the Steam Deck. 
+The global hotkeys are activated by pressing the hotkey button and holding it while pressing the corresponding other button input.
+The `HK` button on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press.
 What follows is a list of hotkeys: 
 
 `Command` Shows what the hotkey does. <br>
 `Button / Combination` Shows the input you need to make to trigger the command. <br>
 `Keyboard Command` Shows what is being sent to the emulator. <br>
 
+
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
-| Pause / Resume          |   `L4 / R4 + A`          |   `CTRL + P`          |    
-| Take Screenshot         |   `L4 / R4 + B`          |   `CTRL + X`          |
-| Fullscreen Toggle *     |   `L4 / R4 + X`          |   `CTRL + ENTER`      |
-| Fullscreen Off *        |   `L4 / R4 + Y`          |   `CTRL + O`          |
-| Previous State Slot     |  `L4 / R4 + Left`        |   `CTRL + J`          |         
-| Next State Slot         |  `L4 / R4 + Right`       |   `CTRL + K`          |
-| Load State              |  `L4 / R4 + L1`          |   `CTRL + A`          |
-| Save State              |  `L4 / R4 + R1`          |   `CTRL + S`          |
-| Rewind                  |  `L4 / R4 + L2`          |   `CTRL + -`          |
-| Fast forward            |  `L4 / R4 + R2`          |   `CTRL + +`          |
-| Swap Screens **         |  `L4 / R4 + L3`          |   `CTRL + TAB`        |
-| Open Menu               |  `L4 / R4 + Select`      |   `CTRL + M`          |
-| Exit Emulator           |  `L4 / R4 + Start`       |   `CTRL + ESC`        |
-| Escape ***              |  `L4 / R4 + R3`          |   `ESC`               |
+| Pause / Resume          |   `HK + A`          |   `CTRL + P`          |    
+| Take Screenshot         |   `HK + B`          |   `CTRL + X`          |
+| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |
+| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |
+| Previous State Slot     |  `HK + Left`        |   `CTRL + J`          |         
+| Next State Slot         |  `HK + Right`       |   `CTRL + K`          |
+| Load State              |  `HK + L1`          |   `CTRL + A`          |
+| Save State              |  `HK + R1`          |   `CTRL + S`          |
+| Rewind                  |  `HK + L2`          |   `CTRL + -`          |
+| Fast forward            |  `HK + R2`          |   `CTRL + +`          |
+| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |
+| Open Menu               |  `HK + Select`      |   `CTRL + M`          |
+| Exit Emulator           |  `HK + Start`       |   `CTRL + ESC`        |
+| Escape ***              |  `HK + R3`          |   `ESC`               |
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
