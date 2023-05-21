@@ -76,7 +76,7 @@ What follows is a list of hotkeys:
 `Keyboard Command` Shows what is being sent to the emulator. <br>
 
 **NOTE:**
-The `HK` button on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press.
+The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
 
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
