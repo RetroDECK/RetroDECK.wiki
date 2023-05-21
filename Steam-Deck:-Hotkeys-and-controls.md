@@ -69,13 +69,14 @@ Our plan is to map as much as we can into the RetroDECK Hotkey System below. We 
 
 ## Global Hotkeys: Button Combos
 The global hotkeys are activated by pressing the hotkey button and holding it while pressing the corresponding other button input.
-The `HK` button on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press.
 What follows is a list of hotkeys: 
 
 `Command` Shows what the hotkey does. <br>
 `Button / Combination` Shows the input you need to make to trigger the command. <br>
 `Keyboard Command` Shows what is being sent to the emulator. <br>
 
+**NOTE:**
+The `HK` button on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press.
 
 | Command                 | Button / Combination     | Keyboard Command      |     
 | :---                    | :---:                    | :---:                 |     
