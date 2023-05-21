@@ -8,6 +8,7 @@ PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 There are two ways to install the firmware:
 
 ## Install PS3 firmware from RetroDECK Configurator
+
 1. Open RPCS3 `RetroDECK Configurator` - `RetroDECK: Tools` - `Install: PS3 Firmware`.
 2. Press `OK` and this will download the PS3 Firmware and open RPCS3.
 3. You will get a prompt asking if you want to install the firmware from the /tmp/ folder, say `Yes`
@@ -34,6 +35,7 @@ The directory `Hockey World` becomes `Hockey World.ps3` and the game will show u
 
 
 # How to: Install DLC or patches on disc based games
+
 **NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the Steam button and switch between windows using the window switcher. 
 
 If you want to install some DLC or patch you can do that trough RPCS3 itself.
@@ -61,7 +63,8 @@ You open up the directory `retrodeck/bios/rpcs3/dev_hdd0/game/BCA111111` and cop
 You can then remove the `BCA111111` directory in `retrodeck/bios/rpcs3/dev_hdd0/game/`
 
 # How to: Install digital PSN titles
-**NOTE:** On the Steam Deck this might be easier to do in Desktop Mode.
+
+**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the Steam button and switch between windows using the window switcher. 
 
 If you want to install some PSN tiltes you can do that trough RPCS3 itself.
 
