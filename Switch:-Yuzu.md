@@ -32,11 +32,11 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 
 **Requirements:** Patch or DLC files <br>
  
-**NOTE:** On the Steam Deck has to be done in Desktop Mode. 
+**NOTE:** On the Steam Deck this could be easier do in Desktop Mode. If you want to do it in game mode you need to press the Steam button and switch between windows using the window switcher. 
 
 1. Extract any patch or dlc files from compressed `.zip` or any other format to the true files.
 2. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
-3. Press `File` - `Install Files to NAND`
+3. Press `File` - `Install Files to NAND` 
 4. Find a DLC or Patch file from the file browser and press `Open`
 5. This will install the DLC or Patch file into the games NAND folder inside of Yuzu. 
 6. Repeat step 2 to 3 for every file you need to install. 
