@@ -12,8 +12,11 @@
 - **Option 1:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. 
 - **Option 2:** Add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Switch over to game mode and go to RetroDECK on the Steam Grid under `Library > Non-Steam`
-- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+- Add the Official Layout under `Templates` in the Steam Deck
 - Launch RetroDECK and enjoy
+
+LEGACY - NOTICE Pre 0.7b this was the old controller profile:
+- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
 
 ### Other quick tips:
 - Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
@@ -41,10 +44,17 @@
 - Go back into gamemode by pressing the return to gamemode icon on the desktop.
 - Go to RetroDECK on the Steam Grid under `Library > Non-Steam`
 - Press the `Controller Icon`
-- Go into `Controller Layouts` and press `Community Layouts`
-- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+- Go into `Controller Layouts` and press `Templates`
+- Add the layout for RetroDECK currently called `RetroDECK: Official Layout`
 - You can now use RetroDECK and it's ready to populate with ROMS.
 - If you are unsure on how to add ROMS and BIOS to RetroDECK follow the [Getting Started Guide ](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) from Step 2 and onward on how to add them.
+
+
+LEGACY NOTICE:
+Pre 0.7b this was the old controller profile:
+- Go into `Controller Layouts` and press `Community Layouts`
+- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon.
+
 
 ### Step 4 (Optional): Extras
 - Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
