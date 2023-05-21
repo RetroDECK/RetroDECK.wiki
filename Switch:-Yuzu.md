@@ -43,7 +43,7 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 7. Quit Yuzu
 8. Start up RetroDECK and select the game you want to play. <br>
 
-## How do add shader caches? 
+## How do I add shader caches? 
 
 **Requirements:** Shader cache files <br>
  
