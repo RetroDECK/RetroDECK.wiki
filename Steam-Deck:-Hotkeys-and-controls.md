@@ -57,7 +57,7 @@ Be sure to have the `RetroDECK: Official Controller Layout` installed.
 If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[[Steam Deck: Installation and updates]]
 
 ## Everything is customizable
-You are free to rebind the keys as you se fit in the RetroDECK Steam Contoller Layout profile and make your own to better suit your needs. <br>
+You are free to rebind the keys as you see fit in the RetroDECK: Official Layout profile and make your own to better suit your needs. <br>
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
 Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
