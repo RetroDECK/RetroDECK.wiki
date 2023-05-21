@@ -64,7 +64,11 @@ _- Add the official test layout for RetroDECK currently called: `TEST RetroDECK 
 
 # How do I update RetroDECK on the Steam Deck?
 
-## From Desktop Mode: 
+## Automatic Updates
+RetroDECK features Automatic Updates and should download the latest version when you start the application.
+This feature can be turned off inside the `RetroDECK Configurator`. 
+
+## Manually from Desktop Mode: 
 - Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
 - Open the Discover application.
 - Click on the updates tab.
