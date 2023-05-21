@@ -15,7 +15,7 @@
 - Add the Official Layout under `Templates` in the Steam Deck called `RetroDECK: Official Layout` with a version number.
 - Launch RetroDECK and enjoy
 
-_LEGACY - NOTICE Pre 0.7b this was the old controller profile:_
+_LEGACY - NOTICE Pre 0.7b this was the old controller profile:_<br>
 _- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon._
 
 ### Other quick tips:
@@ -51,8 +51,8 @@ _- Add the official test layout for RetroDECK currently called: `TEST RetroDECK 
 
 
 _LEGACY NOTICE:_
-_Pre 0.7b this was the old controller profile:_
-_- Go into `Controller Layouts` and press `Community Layouts`_
+_Pre 0.7b this was the old controller profile:_<br>
+_- Go into `Controller Layouts` and press `Community Layouts`_<br>
 _- Add the official test layout for RetroDECK currently called: `TEST RetroDECK Official Controller Config` created by Xargon._
 
 
