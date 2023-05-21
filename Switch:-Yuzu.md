@@ -43,6 +43,19 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 7. Quit Yuzu
 8. Start up RetroDECK and select the game you want to play. <br>
 
+## How do add shader caches? 
+
+**Requirements:** Shader cache files <br>
+ 
+**NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. 
+
+1. Extract any shader cache files from compressed `.zip` or any other format to folders.
+2. Open up Yuzu inside `RetroDECK Configurator` by pressing `Open Emulator` - `Yuzu`. 
+3. Right click on the game you want to add mods into.
+4. Click on `Open Transferable Pipeline Cache`.
+5. Paste the files inside that directory. 
+6. Start up RetroDECK and select the game. <br>
+
 ## How do I add mods?
 Check the Mods: Yuzu section on this wiki
 [Click this link](https://github.com/XargonWan/RetroDECK/wiki/Mods:-Yuzu)
