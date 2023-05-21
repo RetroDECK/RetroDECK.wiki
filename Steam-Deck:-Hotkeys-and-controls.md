@@ -88,9 +88,9 @@ The global hotkeys are activated by pressing and holding either `L4` or `R4` on 
 | Escape***               |  `L4 / R4 + R3`          |
 
 
-_*Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
+_* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
-_**Swap Screens in dual screen emulators._
+_** Swap Screens in dual screen emulators._
 
 _*** Sends the Keyboard Button Escape (could be useful for emulators that don't support hotkeys)._
 
