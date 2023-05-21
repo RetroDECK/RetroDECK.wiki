@@ -60,7 +60,7 @@ Also note that if you break your controller profile with your tinkering please r
 
 # RetroDECKs Hotkeys
 
-## RetroArch
+# RetroDECK Legacy Hotkeys pre 0.7b
 
 | Command                 | Button / Combination     |
 | :---                    | :---:                    |
