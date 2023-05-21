@@ -12,7 +12,7 @@
 - **Option 1:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. 
 - **Option 2:** Add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Switch over to game mode and go to RetroDECK on the Steam Grid under `Library > Non-Steam`
-- Add the Official Layout under `Templates` in the Steam Deck
+- Add the Official Layout under `Templates` in the Steam Deck called `RetroDECK: Official Layout` with a version number.
 - Launch RetroDECK and enjoy
 
 LEGACY - NOTICE Pre 0.7b this was the old controller profile:
@@ -45,7 +45,7 @@ LEGACY - NOTICE Pre 0.7b this was the old controller profile:
 - Go to RetroDECK on the Steam Grid under `Library > Non-Steam`
 - Press the `Controller Icon`
 - Go into `Controller Layouts` and press `Templates`
-- Add the layout for RetroDECK currently called `RetroDECK: Official Layout`
+- Add the layout for RetroDECK  called `RetroDECK: Official Layout` with a version number.
 - You can now use RetroDECK and it's ready to populate with ROMS.
 - If you are unsure on how to add ROMS and BIOS to RetroDECK follow the [Getting Started Guide ](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started) from Step 2 and onward on how to add them.
 
