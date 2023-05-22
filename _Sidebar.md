@@ -30,7 +30,7 @@
 
 ## Mods & Texture Packs:
 
-- [[Mods: Yuzu]]
+- [[Yuzu: Mods]
 - [[RetroArch Mesen: Texture Pack]]
 
 ## Steam Deck
