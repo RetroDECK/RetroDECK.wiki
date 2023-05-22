@@ -58,5 +58,5 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 
 ## How do I add mods?
 Check the Mods: Yuzu section on this wiki
-[Click this link](https://github.com/XargonWan/RetroDECK/wiki/Mods:-Yuzu)
+[[Yuzu: Mods]]
  
