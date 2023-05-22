@@ -1,3 +1,7 @@
+# Archive
+The Archive have some legacy information from the wiki, for those that would want to read it or run some older version of RetroDECK.
+
+
 # Legacy Steam Deck Inputs Pre: 0.7b
 These are legacy inputs from the old RetroDECK TEST Official Layout profile for the Steam Deck
 
