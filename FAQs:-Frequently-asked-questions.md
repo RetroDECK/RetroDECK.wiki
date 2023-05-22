@@ -77,7 +77,7 @@ You can still run it but you might need to do some configurations by yourself.
 </details> 
 
 
-## Will you support Windows?
+## Will you support Windows or Windows based devices like the ROG Ally?
 <details><summary>Click here to see the answer</summary> 
 No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
 As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality.
