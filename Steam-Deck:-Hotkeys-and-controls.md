@@ -84,8 +84,8 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          |
 | Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |
 | Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |
-| Previous State Slot     |  `HK + Left`        |   `CTRL + J`          |         
-| Next State Slot         |  `HK + Right`       |   `CTRL + K`          |
+| Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          |         
+| Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          |
 | Load State              |  `HK + L1`          |   `CTRL + A`          |
 | Save State              |  `HK + R1`          |   `CTRL + S`          |
 | Rewind                  |  `HK + L2`          |   `CTRL + -`          |
@@ -93,14 +93,13 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          |
 | Exit Emulator           |  `HK + Start`       |   `CTRL + ESC`        |
-| Escape ***              |  `HK + R3`          |   `ESC`               |
+| Escape                  |  `HK + R3`          |   `ESC`               |
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
 _** Swap Screens in dual screen emulators._
 
-_*** Sends the Keyboard Button Escape (could be useful for emulators that don't support hotkeys)._
 
 ### RetroArch: Additional Hotkeys
 
