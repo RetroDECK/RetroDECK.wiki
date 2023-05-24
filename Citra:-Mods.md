@@ -23,6 +23,6 @@ There are two ways of adding mods into Citra
 
 ### From the texture folder directly 
 
-1. Extract any texture pack files from compressed `.zip` or any other format into folders.
+1. Extract any mod files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/mods/citra/`. The folders are all named by `TITLEID`.
 3. Past the mods into the right `~/retrodeck/mods/yuzu/<TITLEID>` folder.
