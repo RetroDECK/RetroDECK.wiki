@@ -1,5 +1,5 @@
 # Citra - 3DS
-The ~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra
+The `~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra.
 
 
 ## Enable Custom Textures
