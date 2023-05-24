@@ -21,7 +21,7 @@ There are two ways of adding texture packs into Citra
 ### From Citra directly 
 1. Extract any texture files from compressed `.zip` or any other format to folders.
 2. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
-3. Right click on the game you want to add mods into.
+3. Right click on the game you want to add textures into.
 4. Click on `Open Custom Textures Location`.
 5. Paste the texture folders inside that directory, each folder is stored by the `TITLLEID` of the game. 
 6. Quit Citra
