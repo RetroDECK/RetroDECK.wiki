@@ -1,5 +1,4 @@
-# The story of RetroDECK
-How RetroDECK was born? 
+# How RetroDECK was born? 
 Let's take a step back.
 
 RetroDECK was born on March 4th 2022 in Kyoto, Japan, with the name of [351EDECK](https://imgur.com/a/tGC9ZGO) because I am also one of the founding members of 351ELEC, now [AmberELEC](https://amberelec.org/).
