@@ -22,6 +22,8 @@
 - [[Development: General notes]]
 - [[Known Issues]]
 - [[Version history: Patch Notes]]
+- [[How can I help with testing?]]
+
 
 ## Emulator Guides:
 
