@@ -13,7 +13,7 @@ There are two ways of adding mods into Citra
 
 
 
-### From Citra directly 
+### From Citra 
 1. Extract any mod from compressed `.zip` or any other format to folders.
 2. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
 3. Right click on the game you want to add mods into.
