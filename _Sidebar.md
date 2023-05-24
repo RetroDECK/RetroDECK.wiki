@@ -40,7 +40,7 @@
 - [[RetroArch Mesen: Texture Packs]]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
 - [[PPSSPP: Texture Packs]]
-- [[PCXS2: Texture Pack]]
+- [[PCXS2: Texture Packs]]
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
