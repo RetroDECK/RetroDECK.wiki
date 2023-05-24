@@ -1,6 +1,6 @@
 # Yuzu
 
-**NOTE:** `TITLEID` is different for every game.
+`TITLEID` is different for every game.
 
 ## How do I add mods?
 
