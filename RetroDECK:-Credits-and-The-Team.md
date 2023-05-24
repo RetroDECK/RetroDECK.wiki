@@ -16,7 +16,7 @@ Community management/outreach, testing, documentation, feature suggestions and s
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/)
 
 ### [IceNine451](https://github.com/icenine451)
-Creator of the RetroDECK configurator and various features.
+Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various features.
 
 # Collaborators
 
