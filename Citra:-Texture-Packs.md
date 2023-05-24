@@ -1,12 +1,19 @@
 # Citra - 3DS
 
+## Enable Custom Textures
+1. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
+2. Press `Emulation` - `Configure` - `Graphics` - `Use Custom Textures `
+
 ## How do I add texture packs?
 
 **Requirements:** Texture pack files <br>
 
 **NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. If you want to do it in `Game Mode` you need to press the `Steam` button and switch between windows using the window switcher. 
 
+
 There are two ways of adding texture packs into Citra
+
+
 
 ### From Citra directly 
 1. Extract any texture files from compressed `.zip` or any other format to folders.
@@ -18,6 +25,8 @@ There are two ways of adding texture packs into Citra
 7. Resume playing.
 
 ### From the texture folder directly 
+Note: The ~/retrodeck/textrure_packs/citra/` represents the 
+
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/textrure_packs/citra/`. The folders are all named by `TITLEID`.
 3. The texture pack folders into the right `~/retrodeck/mods/yuzu/<TITLEID>`
