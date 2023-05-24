@@ -1,5 +1,5 @@
 # Citra - 3DS
-The `~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra.
+The `~/retrodeck/texture_packs/citra/` represents the `/load/textures` folder in Citra.
 
 **Note:** <br>
 Some texture packs could made for a specific version or region of a game. Make sure you have the right game and textures for it.
@@ -33,5 +33,5 @@ There are two ways of adding texture packs into Citra
 ### From the texture folder directly 
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
-2. Go into `~/retrodeck/textrure_packs/citra/`. The folders are all named by `TITLEID`.
+2. Go into `~/retrodeck/texture_packs/citra/`. The folders are all named by `TITLEID`.
 3. Move textures into the right `~/retrodeck/texture_packs/citra/<TITLEID>` folder.
