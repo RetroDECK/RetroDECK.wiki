@@ -20,7 +20,7 @@ From the `RetroArch Quick Menu`
 * All texture packs go into the `texture_packs//RetroArch-Mupen64Plus/hires_texture/` or `texture_packs/RetroArch-Mupen64Plus/cache/` folder. 
 * The texture pack have to be extracted from .zip or other compressed format into a folder.
 
-## Compressed textures in .htc files
+## Compressed textures in .hts files
 Compressed textures that are stored in .htc files goes into the `texture_packs/RetroArch-Mupen64Plus/cache/` folder.
 
 ## Uncompressed textures in loose folders or files 
