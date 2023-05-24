@@ -9,7 +9,16 @@ Some texture packs could made for a specific version or region of the game. Make
 
 From the `RetroArch Quick Menu`
 
-* Go to `Core Options` -> `GLideN64` -> `Use High-Res Textures` set to `On` and `Use High-Res Texture Cache Compression` set to `On`
+* Go to `Core Options` -> `GLideN64` -> 
+
+`Use High-Res Textures` set to `On`
+`Cache Textures` set to `On`
+`Use High-Res Full Alpha Channel` set to `On`
+`Use Hi-Res Storage` set to `On`
+
+Optional: 
+`Use High-Res Texture Cache Compression` set to `On` - compresses HD Textures into .hts files.
+
 
 * Then save the current configuration for that game under `Core Options` -> `Manage Core Options` -> `Save Game Options`
 
