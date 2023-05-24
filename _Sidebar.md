@@ -32,6 +32,7 @@
 
 ## Mods:
 - [[Yuzu: Mods]]
+- [[Citra: Mods]]
 
 ## Texture Packs:
 
