@@ -19,7 +19,6 @@ There are two ways of adding mods into Yuzu
 6. Right clicking on the game and selecting `Properties`. 
 7. Enable the mods you want to enable by pressing the checkboxes in the `Add-Ons` tab and press OK.
 8. Quit Yuzu
-9. Start up RetroDECK and select the game you want to play with mods. <br>
 
 ### From the mods/yuzu folder
 
@@ -31,4 +30,3 @@ There are two ways of adding mods into Yuzu
 5. Right clicking on the game and selecting `Properties`. 
 6. Enable the mods you want to enable by pressing the checkboxes in the `Add-Ons` tab and press OK.
 7. Quit Yuzu
-8. Start up RetroDECK and select the game you want to play with mods. <br>
