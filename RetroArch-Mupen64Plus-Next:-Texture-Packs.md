@@ -20,11 +20,12 @@ From the `RetroArch Quick Menu`
 `Use Hi-Res Storage` set to `On`<br>
 
 
-Optional: 
+**Optional: **
+
 `Use High-Res Texture Cache Compression` set to `On` - compresses HD Textures into .hts files.
 
 
-* Then save the current configuration for that game under `Core Options` -> `Manage Core Options` -> `Save Game Options`
+Then save the current configuration for that game under `Core Options` -> `Manage Core Options` -> `Save Game Options`
 
 ## How do I add texture packs that can be used by the Mupen64Plus-Next Core?
 
