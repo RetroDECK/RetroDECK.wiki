@@ -20,11 +20,22 @@ Example of renaming:<br>
 `OLDnet.retrodeck.retrodeck/`<br>
 `OLDretrodeck/`
 
-# Can I help you with testing? 
+## Can I help you with testing? 
 Yes, do the backups above and tell in Discord channel `i-want-to-help` that you are interested in testing out Cooker builds.
 You will get some instructions from one of the mods and be promoted to a `BetaTester` role. 
 
 # What is RetroDECK Cooker?
 [RetroDECK Cooker](https://github.com/XargonWan/RetroDECK-cooker) are the bleeding edge development builds of [RetroDECK](https://github.com/XargonWan/RetroDECK). These builds are only for development and testing purposes.
+
+## How do I install cooker builds
+You can download the latest `.flatpak` releases from the above link and install them via CLI or from your desktop directly.
+
+### Why does the cooker release have strange names?
+The names are randomly generated to make it easy to see what build you are running. 
+
+# What are RetroDECK experimental features?
+Experimental features are a showcase of what things we are trying out or working on that you can try out even on stable releases and we would like feedback on them. All these features are just concept we hope to finish in an later major update or scrap if the don't work out.  
+Standard backup procedures apply as written above. 
+
 
 
