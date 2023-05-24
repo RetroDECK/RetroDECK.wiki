@@ -1,5 +1,5 @@
 # Citra - 3DS
-The `~/retrodeck/textrure_packs/citra/` represents the `/load/mods/` folder in Citra.
+The `~/retrodeck/mods/citra/` represents the `/load/mods/` folder in Citra.
 
  
 ## How do I add mods?
