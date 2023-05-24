@@ -4,6 +4,9 @@ The `~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder i
 **Note:** <br>
 Some texture packs could made for a specific version or region of a game. Make sure you have the right game and textures for it.
 
+**Note:**<br>
+`TITLEID` is different for every game.
+
 ## Enable Custom Textures
 * Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
 * Press `Emulation` -> `Configure` -> `Graphics` -> `Use Custom Textures` and set it to `On`.
