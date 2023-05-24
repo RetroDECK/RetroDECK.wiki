@@ -1,7 +1,7 @@
 # RetroArch - NES - Mesen
 The `texture_packs/RetroArch-Mesen/` represents `/retroarch/system/HdPacks/`
 
-## Enable Texture Packs in the Mupen64Plus-Next core for certain games
+## Enable Texture Packs in the Mesen core for certain games
 From the `RetroArch Quick Menu`
 
 Go to `Core Options` -> `Enable HD Packs` set to `On`
