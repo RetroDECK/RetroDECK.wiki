@@ -1,7 +1,8 @@
 # About testing
 
-There are two ways to test features one is in our bleeding edge `RetroDECK Cooker` git. 
-Or by trying out not done `Experimental Features` inside the stable version inside the developer console and providing feedback.
+There are two ways help us to test features in RetroDECK.<br>
+The first one is our bleeding edge `RetroDECK Cooker` channel.<br> 
+The second one is the `Experimental Features` inside the stable version inside the `Developer Options Menu`.
 
 ## 🛑 Warning! Backup before testing! 🛑
 These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
@@ -21,7 +22,7 @@ Example of renaming:<br>
 `OLDretrodeck/`
 
 ## Can I help you with testing? 
-Yes, do the backups above and tell in Discord channel `i-want-to-help` that you are interested in testing out Cooker builds.
+Yes, do the backups above and tell in Discord channel `i-want-to-help` that you are interested in testing out `RetroDECK Cooker`  builds or want to give feedback on `Experimental Features`.
 You will get some instructions from one of the mods and be promoted to a `BetaTester` role. 
 
 # What is RetroDECK Cooker?
