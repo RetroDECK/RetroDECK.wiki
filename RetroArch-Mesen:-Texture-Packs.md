@@ -1,4 +1,5 @@
 # RetroArch - NES - Mesen
+The `texture_packs/RetroArch-Mesen/` represents the `/retroarch/system/HdPacks/`
 
 ## How do I add texture packs that can be used by the Mesen Core?
 
