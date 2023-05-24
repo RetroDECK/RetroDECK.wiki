@@ -39,6 +39,7 @@
 - [[Citra: Texture Packs]]
 - [[RetroArch Mesen: Texture Packs]]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
+- [[PPSSPP: Texture Packs]]
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
