@@ -39,6 +39,8 @@ Standard backup procedures apply as written above.
 
 ## How do I enable them?
 
-From CLI run 
+From CLI run: 
 
-`flatpak run net.retrodeck.retrodeck uuddlrlrstart` and the `Developer Options Menu` should show up inside the Configurator. 
+`flatpak run net.retrodeck.retrodeck uuddlrlrstart`
+
+The `Developer Options Menu` should show up inside the Configurator. 
