@@ -25,14 +25,9 @@ There are two ways of adding texture packs into Citra
 4. Click on `Open Custom Textures Location`.
 5. Paste the texture folders inside that directory, each folder is stored by the `TITLLEID` of the game. 
 6. Quit Citra
-7. Resume playing.
 
 ### From the texture folder directly 
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/textrure_packs/citra/`. The folders are all named by `TITLEID`.
-3. The texture pack folders into the right `~/retrodeck/mods/yuzu/<TITLEID>`
-4. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
-5. Paste the texture files inside that games `TITLLEID` directory.
-6. Quit Citra
-7. Resume playing.
+3. Move textures into the right `~/retrodeck/mods/yuzu/<TITLEID>` folder.
