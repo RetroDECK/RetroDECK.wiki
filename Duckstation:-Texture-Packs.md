@@ -1,5 +1,5 @@
 # Duckstation - PSX
-The `~/retrodeck/texture_packs/duckstaiton/` represents the `/duckstation/textures/` folder in PCSX2.
+The `~/retrodeck/texture_packs/duckstaiton/` represents the `/duckstation/textures/` folder in Duckstation.
 
 **Note:** <br>
 Some texture packs could made for a specific version or region of a game. Make sure you have the right game and textures for it.
