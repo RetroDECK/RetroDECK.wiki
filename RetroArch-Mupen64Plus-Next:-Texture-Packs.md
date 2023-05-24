@@ -20,7 +20,7 @@ From the `RetroArch Quick Menu`
 `Use Hi-Res Storage` set to `On`<br>
 
 
-**Optional: **
+**Optional:**
 
 `Use High-Res Texture Cache Compression` set to `On` - compresses HD Textures into .hts files.
 
