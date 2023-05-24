@@ -1,20 +1,15 @@
 # Citra - 3DS
-The `~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra.
+The `~/retrodeck/textrure_packs/citra/` represents the `/load/mods/` folder in Citra.
 
-
-## Enable Custom Textures
-1. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
-2. Press `Emulation` -> `Configure` -> `Graphics` -> `Use Custom Textures` should be checked. 
-3. Quit Citra
  
-## How do I add texture packs?
+## How do I add mods?
 
-**Requirements:** Texture pack files <br>
+**Requirements:** Mod files <br>
 
 **NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. If you want to do it in `Game Mode` you need to press the `Steam` button and switch between windows using the window switcher. 
 
 
-There are two ways of adding texture packs into Citra
+There are two ways of adding mods into Citra
 
 
 
