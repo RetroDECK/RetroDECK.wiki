@@ -11,10 +11,10 @@ From the `RetroArch Quick Menu`
 
 * Go to `Core Options` -> `GLideN64` -> 
 
-* `Use High-Res Textures` set to `On`
-* `Cache Textures` set to `On`
-* `Use High-Res Full Alpha Channel` set to `On`
-* `Use Hi-Res Storage` set to `On`
+`Use High-Res Textures` set to `On`<br>
+`Cache Textures` set to `On`<br>
+`Use High-Res Full Alpha Channel` set to `On`<br>
+`Use Hi-Res Storage` set to `On`<br>
 
 Optional: 
 `Use High-Res Texture Cache Compression` set to `On` - compresses HD Textures into .hts files.
