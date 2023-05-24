@@ -1,7 +1,7 @@
 # About testing
 
-There are two ways to test features one is in our bleeding edge RetroDECK Cooker Channel. 
-Or by trying out not done experimental features inside the stable version inside the developer console and providing feedback.
+There are two ways to test features one is in our bleeding edge `RetroDECK Cooker` git. 
+Or by trying out not done `Experimental Features` inside the stable version inside the developer console and providing feedback.
 
 ## 🛑 Warning! Backup before testing! 🛑
 These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
