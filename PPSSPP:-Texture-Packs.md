@@ -1,5 +1,5 @@
 # PPSSPP - PSP
-The `~/retrodeck/textrure_packs/ppsspp/` represents the `/PSP/TEXTURES/` folder in PPSSPP.
+The `~/retrodeck/texture_packs/ppsspp/` represents the `/PSP/TEXTURES/` folder in PPSSPP.
 
 **Note:** <br>
 Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
@@ -23,5 +23,5 @@ Some texture packs could made for a specific version or region of the game. Make
 ### How to add textures
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
-2. Go into `~/retrodeck/textrure_packs/ppsspp/`. The folders are all named by `TITLEID`.
-3. Paste the textures into right folder `~/retrodeck/mods/ppsspp/<TITLEID>`
+2. Go into `~/retrodeck/texture_packs/ppsspp/`. The folders are all named by `TITLEID`.
+3. Paste the textures into right folder `~/retrodeck/texture_packs/ppsspp/<TITLEID>`
