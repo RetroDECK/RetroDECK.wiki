@@ -1,0 +1,30 @@
+# Testing
+
+There are two ways to test features one is in our bleeding edge RetroDECK Cooker Channel. 
+Or by trying out not done experimental features inside the stable version inside the developer console and providing feedback. 
+
+## 🛑 Warning! Backup before testing! 🛑
+These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
+We recommend that you don't run any experimental features or cooker builds on your main gaming machine. 
+
+## 🛑 Warning! Expect bugs and issues! 🛑
+These builds can contain several bug with both cooker and experimental features. 
+
+## How do I take a backup?
+
+Backup your `/retrodeck/` and it's content and `/.var/app/net.retrodeck.retrodeck/`. 
+You could copy the entire folders to a secure location or for a quick test you could just rename both of the folders into something else.
+Then RetroDECK will think it's a new install.
+
+Example:<br>
+`OLDnet.retrodeck.retrodeck/`<br>
+`OLDretrodeck/`
+
+# What is RetroDECK Cooker?
+[RetroDECK Cooker](https://github.com/XargonWan/RetroDECK-cooker) are the bleeding edge development builds of [RetroDECK](https://github.com/XargonWan/RetroDECK). These builds are only for development and testing purposes.
+
+
+
+# Can I help you with testing? 
+Yes, do the backups above and tell in Discord channel `i-want-to-help` that you are instrested in testing out Cooker builds.
+You will get some instructions from one of the mods and be promoted to a `BetaTester` role. 
