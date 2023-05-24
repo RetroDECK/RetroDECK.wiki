@@ -2,8 +2,8 @@
 
 ## Enable Custom Textures
 1. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
-2. Press `Emulation` - `Configure` - `Graphics` - `Use Custom Textures `
-
+2. Press `Emulation` -> `Configure` -> `Graphics` -> `Use Custom Textures` should be checked. 
+ 
 ## How do I add texture packs?
 
 **Requirements:** Texture pack files <br>
