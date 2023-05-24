@@ -1,7 +1,4 @@
-""
 # Citra - 3DS
-
-# Yuzu
 
 ## How do I add texture packs?
 
