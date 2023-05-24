@@ -1,7 +1,13 @@
 # RetroArch - N64 - Mupen64Plus-Next
 
-## Enable Texture Packs in the Mupen64Plus-Next core
--
+
+## Enable Texture Packs in the Mupen64Plus-Next core for certain games
+
+From the `RetroArch Quick Menu`
+
+* Go to `Core Options` -> `GLideN64` -> `Use High-Res Textures` set to `On` and `Use High-Res Texture Cache Compression` set to `On`
+
+* Then save the current configuration for that game under `Core Options` -> `Manage Core Options` -> `Save Game Options`
 
 ## How do I add texture packs that can be used by the Mupen64Plus-Next Core?
 
