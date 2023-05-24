@@ -34,8 +34,11 @@ You can download the latest `.flatpak` releases from the above link and install 
 The names are randomly generated to make it easy to see what build you are running. 
 
 # What are RetroDECK experimental features?
-Experimental features are a showcase of what things we are trying out or working on that you can try out even on stable releases and we would like feedback on them. All these features are just concept we hope to finish in an later major update or scrap if the don't work out.  
+Experimental features are a showcase of what proof-of-concepts we are trying out or working on that you can try out even on stable releases and we would like feedback on them. All these features are just conceptual and we hope them release ready in an later major update or scrap them if the don't work out.  
 Standard backup procedures apply as written above. 
 
+## How do I enable them?
 
+From CLI run 
 
+`flatpak run net.retrodeck.retrodeck uuddlrlrstart` and the `Developer Options Menu` should show up inside the Configurator. 
