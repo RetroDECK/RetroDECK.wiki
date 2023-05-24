@@ -1,5 +1,7 @@
 # RetroArch - N64 - Mupen64Plus-Next
 
+**Note:** <br>
+Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
 
 ## Enable Texture Packs in the Mupen64Plus-Next core for certain games
 
@@ -15,7 +17,6 @@ From the `RetroArch Quick Menu`
 
 * All texture packs go into the `texture_packs//RetroArch-Mupen64Plus/hires_texture/` or `texture_packs/RetroArch-Mupen64Plus/cache/` folder. 
 * The texture pack have to be extracted from .zip or other compressed format into a folder.
-* Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
 
 ## Compressed textures in .htc files
 Compressed textures that are stored in .htc files goes into the `texture_packs/RetroArch-Mupen64Plus/cache/` folder.
