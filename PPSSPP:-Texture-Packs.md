@@ -5,7 +5,7 @@ The `~/retrodeck/textrure_packs/ppsspp/` represents the `/PSP/TEXTURES/` folder 
 ## Enable Custom Textures
 1. Open up PPSSPP inside `RetroDECK Configurator` by pressing `Open Emulator` - `PPSSPP`. 
 2. Press `Settings` -> `Tools` -> `Developer Tools` -> `Replace Textures` and set it to `On`. 
-3. Quit Citra
+3. Quit PPSSPP
  
 ## How do I add texture packs?
 
