@@ -21,7 +21,7 @@ There are two ways of adding mods into Citra
 5. Paste the mod files inside that directory, each folder is stored by the `TITLLEID` of the game. 
 6. Quit Citra
 
-### From the texture folder directly 
+### From the mod folder directly 
 
 1. Extract any mod files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/mods/citra/`. The folders are all named by `TITLEID`.
