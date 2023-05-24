@@ -1,6 +1,5 @@
 # RetroArch - NES - Mesen
-The `texture_packs/RetroArch-Mesen/` represents `/retroarch/system/HdPacks/`
-
+The `texture_packs/RetroArch-Mesen/` represents `/retroarch/system/HdPacks/` folder.
 **Note:** <br>
 Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
 
