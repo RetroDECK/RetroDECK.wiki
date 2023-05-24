@@ -8,7 +8,7 @@ These builds and features can make you loose all data including `ROMS`, `BIOS` a
 We recommend that you don't run any experimental features or cooker builds on your main gaming machine. 
 
 ## 🛑 Warning! Expect bugs and issues! 🛑
-These builds can contain several bug with both cooker and experimental features. 
+These builds and experimental features can contain several bugs and be unstable. 
 
 ## How do I take a backup?
 
