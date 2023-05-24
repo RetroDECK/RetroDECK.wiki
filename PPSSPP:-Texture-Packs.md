@@ -25,4 +25,3 @@ Some texture packs could made for a specific version or region of the game. Make
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/textrure_packs/ppsspp/`. The folders are all named by `TITLEID`.
 3. Paste the textures into right folder `~/retrodeck/mods/yuzu/<TITLEID>`
-4. Quit PPSSPP
