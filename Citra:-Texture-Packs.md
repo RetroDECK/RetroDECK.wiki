@@ -1,7 +1,7 @@
 # Citra - 3DS
 The `~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra.
 
-**Note:** 
+**Note:** <br>
 Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
 
 ## Enable Custom Textures
@@ -17,7 +17,6 @@ Some texture packs could made for a specific version or region of the game. Make
 
 
 There are two ways of adding texture packs into Citra
-
 
 
 ### From Citra 
