@@ -16,7 +16,7 @@ Backup your `/retrodeck/` and it's content and `/.var/app/net.retrodeck.retrodec
 You could copy the entire folders to a secure location or for a quick test you could just rename both of the folders into something else.
 Then RetroDECK will think it's a new install.
 
-Example:<br>
+Example of renaming:<br>
 `OLDnet.retrodeck.retrodeck/`<br>
 `OLDretrodeck/`
 
