@@ -1,4 +1,4 @@
-# Testing
+# About testing
 
 There are two ways to test features one is in our bleeding edge RetroDECK Cooker Channel. 
 Or by trying out not done experimental features inside the stable version inside the developer console and providing feedback.
