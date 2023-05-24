@@ -1,7 +1,8 @@
 # RetroArch - NES - Mesen
 The `texture_packs/RetroArch-Mesen/` represents `/retroarch/system/HdPacks/`
 
-Note: Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
+**Note:** 
+Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
 
 ## Enable Texture Packs in the Mesen core for certain games
 From the `RetroArch Quick Menu`
