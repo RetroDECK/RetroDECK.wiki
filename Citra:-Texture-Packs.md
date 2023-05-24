@@ -30,4 +30,4 @@ There are two ways of adding texture packs into Citra
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/textrure_packs/citra/`. The folders are all named by `TITLEID`.
-3. Move textures into the right `~/retrodeck/mods/citra/<TITLEID>` folder.
+3. Move textures into the right `~/retrodeck/texture_packs/citra/<TITLEID>` folder.
