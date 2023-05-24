@@ -35,6 +35,7 @@
 
 ## Texture Packs:
 
+- [[Citra: Texture Packs]]
 - [[RetroArch Mesen: Texture Packs]]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
 
