@@ -38,10 +38,6 @@
 - [[RetroArch Mesen: Texture Packs]]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
 
-- [[Yuzu: Mods]]
-- [[RetroArch Mesen: Texture Packs]]
-- [[RetroArch Mupen64Plus Next: Texture Packs]]
-
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
 - [[Steam Deck: Hotkeys and controls]]
