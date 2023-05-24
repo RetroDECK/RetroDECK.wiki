@@ -1,6 +1,9 @@
 # PPSSPP - PSP
 The `~/retrodeck/textrure_packs/ppsspp/` represents the `/PSP/TEXTURES/` folder in PPSSPP.
 
+**Note:** <br>
+Some texture packs could made for a specific version or region of the game. Make sure you have the right rom and textures for it.
+
 
 ## Enable Custom Textures
 1. Open up PPSSPP inside `RetroDECK Configurator` by pressing `Open Emulator` - `PPSSPP`. 
