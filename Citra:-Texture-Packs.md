@@ -1,4 +1,6 @@
 # Citra - 3DS
+The ~/retrodeck/textrure_packs/citra/` represents the `/load/textures` folder in Citra
+
 
 ## Enable Custom Textures
 1. Open up Citra inside `RetroDECK Configurator` by pressing `Open Emulator` - `Citra`. 
@@ -26,7 +28,6 @@ There are two ways of adding texture packs into Citra
 7. Resume playing.
 
 ### From the texture folder directly 
-Note: The ~/retrodeck/textrure_packs/citra/` represents the 
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/textrure_packs/citra/`. The folders are all named by `TITLEID`.
