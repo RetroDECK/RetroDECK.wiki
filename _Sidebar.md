@@ -33,7 +33,7 @@
 ## Mods:
 - [[Yuzu: Mods]]
 - [[Citra: Mods]]
-- [[Dolphin & Primehack: Mods]]
+- [[Dolphin and Primehack: Mods]]
 
 ## Texture Packs:
 
