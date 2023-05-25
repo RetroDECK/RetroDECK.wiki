@@ -30,12 +30,12 @@
 - [[Playstation 3: RPCS3]]
 - [[Switch: Yuzu]]
 
-## Mods:
+## Mod Guides:
 - [[Yuzu: Mods]]
 - [[Citra: Mods]]
 - [[Dolphin and Primehack: Mods]]
 
-## Texture Packs:
+## Texture Packs Guides:
 
 - [[Citra: Texture Packs]]
 - [[Dolphin and Primehack: Texture Packs]]
