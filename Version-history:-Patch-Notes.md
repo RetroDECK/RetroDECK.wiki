@@ -1,6 +1,6 @@
 # RetroDECK v0.7.0b
 
-### Release Date: TBA
+### Release Date: SOON
 
 # RetroDECK v0.6.6b
 
