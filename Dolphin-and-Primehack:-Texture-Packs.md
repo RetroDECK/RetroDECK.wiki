@@ -40,4 +40,7 @@ Some texture packs could made for a specific version or region of a game. Make s
 
 1. Extract any texture pack files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/texture_packs/dolphin/DynamicInputTextures` or `~/retrodeck/texture_packs/primehack/DynamicInputTextures`. The folders are all named by `GAME_ID`.
-3. Move textures into the right `~/retrodeck/texture_packs/dolphin/DynamicInputTextures/<GAME_ID>` `~/retrodeck/texture_packs/primehack/DynamicInputTextures/<GAME_ID>` folder.
+3. Move textures into the right <br>
+`~/retrodeck/texture_packs/dolphin/DynamicInputTextures/<GAME_ID>` <br>
+`~/retrodeck/texture_packs/primehack/DynamicInputTextures/<GAME_ID>` <br>
+folder.
