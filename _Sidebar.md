@@ -33,10 +33,12 @@
 ## Mods:
 - [[Yuzu: Mods]]
 - [[Citra: Mods]]
+- [[Dolphin & Primehack: Mods]]
 
 ## Texture Packs:
 
 - [[Citra: Texture Packs]]
+- [[Dolphin & Primehack: Texture Packs]]
 - [[Duckstation: Texture Packs]]
 - [[RetroArch Mesen: Texture Packs]]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
