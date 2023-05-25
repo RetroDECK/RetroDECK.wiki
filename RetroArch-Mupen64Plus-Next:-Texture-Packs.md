@@ -23,7 +23,7 @@ Then save the current configuration for that game under `Core Options` -> `Manag
 
 **Optional:**
 
-`Use High-Res Texture Cache Compression` set to `On` - compresses HD Textures into .hts files.
+`Use High-Res Texture Cache Compression` set to `On` - compresses uncompressed HD Textures into .hts files.
 
 
 
