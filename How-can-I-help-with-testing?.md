@@ -37,7 +37,7 @@ You can download the latest `.flatpak` releases from the above link and install 
 Run the following command from where you have downloaded the `.flatpak` file. <br>
 `flatpak install RetroDECK.flatpak`
 
-**NOTE: **<br>
+**NOTE:**<br>
 If you have `RetroDECK` the stable release on your system `RetroDECK-Cooker` will be installed separately since it is a different branch. We do not recommend running cooker on a system where you have a running `RetroDECK` stable.  
 
 ## How do I uninstall RetroDECK Cooker?
