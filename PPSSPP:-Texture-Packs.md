@@ -11,7 +11,6 @@ Some texture packs could made for a specific version or region of the game. Make
 ## Enable Custom Textures
 1. Open up PPSSPP inside `RetroDECK Configurator` by pressing `Open Emulator` - `PPSSPP`. 
 2. Press `Settings` -> `Tools` -> `Developer Tools` -> `Replace Textures` and set it to `On`. 
-3. Quit PPSSPP
  
 ## How do I add texture packs?
 
