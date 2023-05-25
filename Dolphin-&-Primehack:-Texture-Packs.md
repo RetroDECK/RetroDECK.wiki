@@ -3,7 +3,8 @@ Primehack is based on Dolphin so the method is the same.
 
 The `~/retrodeck/texture_packs/dolphin/` & `~/retrodeck/texture_packs/primehack/` contains:
 
-`Textures` that represents the `/load/Textures` folder.
+`Textures` that represents the `/load/Textures` folder.<br>
+
 `DynamicInputTextures` that represents the `/load/DynamicInputTextures` folder.
 
 
