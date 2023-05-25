@@ -26,5 +26,11 @@ Some texture packs could made for a specific version or region of a game. Make s
 ### Directly into the mods folder
 
 1. Extract any mod files from compressed `.zip` or any other format into folders.
-2. Go into `~/retrodeck/mods/dolphin/` or `~/retrodeck/mods/primehack/`. The folders are all named by `GAME_ID`.
-3. Move the mods into the right `~/retrodeck/mods/dolphin/<GAME_ID>` or `~/retrodeck/mods/primehack/<GAME_ID>` folder.
+
+2. Go into mods folders, they contain folders that are all named by `GAME_ID`.<br>
+**Dolphin:**`~/retrodeck/mods/dolphin/` <br>
+**Primehack:**`~/retrodeck/mods/primehack/`. 
+
+3. Move the mods into the right folder: <br>
+**Dolphin:** `~/retrodeck/mods/dolphin/<GAME_ID>` <br>
+**Primehack:** `~/retrodeck/mods/primehack/<GAME_ID>` <br>
