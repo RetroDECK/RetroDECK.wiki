@@ -1,0 +1,42 @@
+# Dolphin / Primehack - GC & Wii
+Primehack is based on Dolphin so the method is the same. 
+
+The `~/retrodeck/texture_packs/dolphin/` & `~/retrodeck/texture_packs/primehack/` contains:
+
+`Textures` that represents the `/load/Textures` folder.
+`DynamicInputTextures` that represents the `/load/DynamicInputTextures` folder.
+
+
+**Note:** <br>
+Some texture packs could made for a specific version or region of a game. Make sure you have the right game and textures for it.
+
+**Note:**<br>
+`GAME_ID` is different for every game.
+
+## Enable Custom Textures
+* Open up Dolphin or Primehack inside `RetroDECK Configurator` by pressing `Open Emulator` - `Dolphin` or `Primehack`. 
+* Press `Options` -> `Graphic Settings`  
+
+`Load Custom Textures` and set it to `On`.<br>
+
+`Prefetch Custom Textures` and set it to `On`.
+ 
+## How do I add texture packs?
+
+**Requirements:** Texture pack files <br>
+
+**NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. 
+
+
+### Standard Textures
+
+1. Extract any texture pack files from compressed `.zip` or any other format into folders.
+2. Go into `~/retrodeck/texture_packs/dolphin/Textures` or `~/retrodeck/texture_packs/primehack/Textures`. The folders are all named by `GAME_ID`.
+3. Move textures into the right `~/retrodeck/texture_packs/dolphin/Textures/<GAME_ID>` or `~/retrodeck/texture_packs/primehack/Textures/<GAME_ID> folder.
+
+
+### Dynamic Input Textures
+
+1. Extract any texture pack files from compressed `.zip` or any other format into folders.
+2. Go into `~/retrodeck/texture_packs/dolphin/DynamicInputTextures` or `~/retrodeck/texture_packs/primehack/DynamicInputTextures`. The folders are all named by `GAME_ID`.
+3. Move textures into the right `~/retrodeck/texture_packs/dolphin/DynamicInputTextures/<GAME_ID>` `~/retrodeck/texture_packs/primehack/DynamicInputTextures/<GAME_ID> folder.
