@@ -30,6 +30,8 @@ You will get some instructions from one of the mods and be promoted to a `BetaTe
 
 ## How do I install cooker builds
 You can download the latest `.flatpak` releases from the above link and install them via CLI.
+
+
 **From CLI:**
 
 Run the following command from where you have downloaded the `.flatpak` file. <br>
