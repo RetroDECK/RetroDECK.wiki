@@ -1,9 +1,7 @@
 # Dolphin / Primehack - GC & Wii
 Primehack is based on Dolphin so the method is the same. 
 
-The `~/retrodeck/texture_packs/dolphin/` & `~/retrodeck/texture_packs/primehack/
-
-that represents the `/load/Textures` folder.<br>
+The `~/retrodeck/texture_packs/dolphin/` & `~/retrodeck/texture_packs/primehack/` represents the `/load/Textures` folder.<br>
 
 
 
