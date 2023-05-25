@@ -13,7 +13,7 @@ From the `RetroArch Quick Menu`
 
 ## How do I add texture packs that can be used by the Mesen Core?
 
-**NOTE:** On the Steam Deck this has to be done in Desktop Mode. 
+**NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`.
 
 * All texture packs go into the `texture_packs/RetroArch-Mesen/` folder. 
 * The texture pack have to be extracted from .zip or other compressed format into a folder.
