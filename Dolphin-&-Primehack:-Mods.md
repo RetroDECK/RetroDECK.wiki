@@ -23,7 +23,7 @@ Some texture packs could made for a specific version or region of a game. Make s
 **NOTE:** On the Steam Deck this could be easier to do in `Desktop Mode`. 
 
 
-### Directly into the mod folder
+### Directly into the mods folder
 
 1. Extract any mod files from compressed `.zip` or any other format into folders.
 2. Go into `~/retrodeck/mods/dolphin/` or `~/retrodeck/mods/primehack/`. The folders are all named by `GAME_ID`.
