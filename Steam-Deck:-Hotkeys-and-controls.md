@@ -52,7 +52,7 @@ If you are looking for a general guide on how to use the Steam Deck controls bey
 [Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
 
 # Hotkey Information
-Be sure to have the `RetroDECK: Official Controller Layout` installed.
+Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`.
 
 If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[[Steam Deck: Installation and updates]]
 
