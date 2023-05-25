@@ -118,21 +118,21 @@ What follows is a breakdown of the Radial System that you access on the `Left To
 ## Main Menu
 
 
-## Quick - Menu
+## Quick
 
-## State - Menu
+## State
 
-## Speed / Frames - Menu
+## Speed / Frames
 
-## Display / Graphics - Menu
+## Display / Graphics
 
-## General Hotkeys - Menu
+## General 
 
-## Steam Deck - Menu
+## Steam Deck
 
-## Emulators Specific: Features - Menu
+## Specific
 
-The `Emulators Specific: Features - Menu` opens up several system specific sub-menus. 
+The `Specific - Menu` opens up several system specific sub-menus. 
 
 ### Switch Menu
 
