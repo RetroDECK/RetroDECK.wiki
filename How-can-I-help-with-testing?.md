@@ -29,7 +29,23 @@ You will get some instructions from one of the mods and be promoted to a `BetaTe
 [RetroDECK Cooker](https://github.com/XargonWan/RetroDECK-cooker) are the bleeding edge development builds of [RetroDECK](https://github.com/XargonWan/RetroDECK). These builds are only for development and testing purposes.
 
 ## How do I install cooker builds
-You can download the latest `.flatpak` releases from the above link and install them via CLI or from your desktop directly.
+You can download the latest `.flatpak` releases from the above link and install them via CLI.
+**From CLI:**
+
+Run the following command from where you have downloaded the `.flatpak` file. <br>
+`flatpak install RetroDECK.flatpak`
+
+**NOTE: **<br>
+If you have `RetroDECK` the stable release on your system `RetroDECK-Cooker` will be installed separately since it is a different branch. We do not recommend running cooker on a system where you have a running `RetroDECK` stable.  
+
+## How do I uninstall RetroDECK Cooker?
+
+**From CLI:**
+
+Run the following command: <br>
+`flatpak remove RetroDECK`
+
+
 
 ### Why does the cooker release have strange names?
 The names are randomly generated to make it easy to see what build you are running. 
