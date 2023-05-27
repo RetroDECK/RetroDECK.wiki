@@ -36,6 +36,7 @@ You can download the latest `.flatpak` releases from the above link and install 
 
 
 **From Desktop:**
+
 You should just be able to double click on the .`flatpak` file and what ever application manager/installer (like Discover) you have installed should be able to install it. If that does not work use the CLI method. 
 
 **From CLI:**
