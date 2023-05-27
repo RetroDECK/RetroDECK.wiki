@@ -30,7 +30,7 @@ You will get some instructions from one of the mods and be promoted to a `BetaTe
 
 ## How do I install cooker builds
 
-**Note: **You need to have set up a sudo password if you want to test on a Steam Deck.
+**NOTE:** You need to have set up a sudo password if you want to test on a Steam Deck.
 
 You can download the latest `.flatpak` releases from the above link and install them via CLI or from the desktop.
 
