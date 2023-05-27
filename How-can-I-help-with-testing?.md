@@ -29,8 +29,14 @@ You will get some instructions from one of the mods and be promoted to a `BetaTe
 [RetroDECK Cooker](https://github.com/XargonWan/RetroDECK-cooker) are the bleeding edge development builds of [RetroDECK](https://github.com/XargonWan/RetroDECK). These builds are only for development and testing purposes.
 
 ## How do I install cooker builds
-You can download the latest `.flatpak` releases from the above link and install them via CLI.
 
+**Note: **You need to have set up a sudo password if you want to test on a Steam Deck.
+
+You can download the latest `.flatpak` releases from the above link and install them via CLI or from the desktop.
+
+
+**From Desktop:**
+You should just be able to double click on the .`flatpak` file and what ever application manager/installer (like Discover) you have installed should be able to install it. If that does not work use the CLI method. 
 
 **From CLI:**
 
