@@ -35,11 +35,11 @@ You can download the latest `.flatpak` releases from the above link and install 
 * You need to have set up a sudo password if you want to test on a Steam Deck. 
 * If you have `RetroDECK` the stable release on your system `RetroDECK-Cooker` will be installed separately since it is a different branch. We do not recommend running cooker on a system where you have a running `RetroDECK` stable.  
 
-**From Desktop:**
+### Desktop:
 
 You should just be able to double click on the .`flatpak` file and what ever application manager/installer (like Discover) you have installed should be able to install it. If that does not work use the CLI method. 
 
-**From CLI:**
+### CLI:
 
 Run the following command from where you have downloaded the `.flatpak` file. <br>
 `flatpak install RetroDECK.flatpak`
@@ -47,7 +47,11 @@ Run the following command from where you have downloaded the `.flatpak` file. <b
 
 ## How do I uninstall RetroDECK Cooker?
 
-**From CLI:**
+### Desktop:
+Just go into your application manager/installer (like Discover), find RetroDECK and press uninstall.
+
+
+### CLI:
 
 Run the following command: <br>
 `flatpak remove RetroDECK`
