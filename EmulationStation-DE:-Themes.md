@@ -12,7 +12,7 @@ RetroDECK uses [ES-DE](https://www.es-de.org) for its interface so any theme tha
 
 ### From the Theme Downloader
 
-Go into `Main Menu` - `UI Settings` - `Theme Downloader`
+Go into `Main Menu` - `UI Settings` - `Theme Downloader` from there you can download a wide array of themes.
 
 ### From the Web
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory).  You can switch to your downloaded theme by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select it.
