@@ -10,6 +10,11 @@ Look over at the [Theme List](https://gitlab.com/es-de/themes/themes-list) and f
 
 RetroDECK uses [ES-DE](https://www.es-de.org) for its interface so any theme that is compatible with ES-DE can also be used with RetroDECK
 
+### From the Theme Downloader
+
+Go into `Main Menu` - `UI Settings` - `Theme Downloader`
+
+### From the Web
 * If you find a theme you would like to use please download it and place it in `~/retrodeck/themes` (make sure the theme has its own folder in that directory).  You can switch to your downloaded theme by pressing the (☰) button to open the menu and then navigate to `UI Settings > Theme Set` to select it.
 
 ## FAQs: Frequently asked questions on Themes
@@ -18,9 +23,7 @@ RetroDECK uses [ES-DE](https://www.es-de.org) for its interface so any theme tha
 
 [Why does the theme layout look squished?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#why-does-the-theme-layout-look-squished)
 
-# RetroDECK: Included Themes
-
-The themes listed below are included by default in RetroDECK.
+# RetroDECK: Included Theme
 
 ## Art Book Next
 
