@@ -12,6 +12,9 @@ It's the home folder of RetroDECK itself, it contains:
 - `saves`, emulators saves file location
 - `screenshots`, emulators screenshots location
 - `states`, emulators save states location
+- `gamelists`, RetroDECK's gamelist location
+- `texture_packs`, emulators texture packs location
+- `mods`, emulators mods location
 - `.themes`, additional themes folder, `~/.var/app/net.retrodeck.retrodeck/config/emulationstation/.emulationstation/themes` is poiting here
 
 ### `~/.var/app/net.retrodeck.retrodeck`
