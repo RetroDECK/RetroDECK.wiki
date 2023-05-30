@@ -115,24 +115,34 @@ These hotkeys also work for RetroArch and are built in.
 
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
-## Main Menu
+**NOTE:**
+That not all radial buttons work for all emulators.<br>
+This is just the first version of the menu and we hope with time be able to account for more emulators and even better art. 
 
+## Main Menu
+The `Main Menu` gives you access to all the menus bellow. 
 
 ## Quick
+The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It features "best of" options from other menus.
 
 ## State
+The `State Menu` is the menu where you handle anything to do with saving and loading states. 
 
 ## Speed / Frames
+The `Speed / Frames Menu` is where you find anything related to: emulation speed, frame limits, fast forwarding and rewinding. 
 
 ## Display / Graphics
+The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
 
 ## General 
+The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input and Video Recording.
 
 ## Steam Deck
+The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
 
 ## Specific
 
-The `Specific - Menu` opens up several system specific sub-menus. 
+The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system specific sub-menus. 
 
 ### Switch Menu
 
