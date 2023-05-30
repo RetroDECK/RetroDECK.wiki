@@ -147,8 +147,30 @@ _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br
 ## State
 The `State Menu` is the menu where you handle anything to do with saving and loading states. 
 
+
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Previous State          |   `Ctrl + J`         | 
+| Next State              |   `Ctrl + K`         | 
+| Save State              |   `Ctrl + S`         | 
+| Load State              |   `Ctrl + A`         | 
+| Undo Load State         |   `Ctrl + 8`         | 
+| Undo Save State         |   `Ctrl + 9`         | 
+
+
 ## Speed / Frames
 The `Speed / Frames Menu` is where you find anything related to: emulation speed, frame limits, fast forwarding and rewinding. 
+
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Fastforward             |   `Ctrl + +`         | 
+| Rewind                  |   `CTRL + -`         |
+| Increase Emulation Speed|   `CTRL + 1`         |
+| Decrease Emulation Speed|   `CTRL + 2`         |
+| Reset Emulation Speed   |   `CTRL + 3`         |
+| Disable Emulation Speed Limit  |   `CTRL + 0`  |
+| Frame limit On/Off     |   `CTRL + Z`          |
+
 
 ## Display / Graphics
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
