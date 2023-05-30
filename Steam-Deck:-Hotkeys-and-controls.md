@@ -137,12 +137,10 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Save State              |   `Ctrl + S`         | 
 | Load State              |   `Ctrl + A`         | 
 | Pause / Resume          |   `Ctrl + A`         | 
-| Fullscreen On/Off *     |   `Ctrl + Enter`     | 
-| Fullscreen Off *        |   `CTRL + O`         |
+| Fullscreen On/Off       |   `Ctrl + Enter`     | 
+| Fullscreen Off          |   `CTRL + N`         |
 | Restart / Reset         |   `CTRL + R`         |
 | Escape                  |   `ESC`              |
-
-_* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
 ## State
 The `State Menu` is the menu where you handle anything to do with saving and loading states. 
@@ -174,6 +172,17 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 
 ## Display / Graphics
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
+
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Fullscreen On/Of f      |   `Ctrl + Enter`     | 
+| Fullscreen Off          |   `CTRL + N`         |
+| Increase Resolution / Upscale |   `Ctrl + U`   | 
+| Decrease Resolution / Upscale |   `Ctrl + Y`   | 
+| Change Widescreen / Aspect Ratio |   `Ctrl + W`   | 
+| Widescreen / Aspect Ratio |   `Ctrl + W`   | 
+| Swap Screens            |   `Ctrl + Tab`       | 
+| Change Dual Screens Layout  |   `Alt + 0`     | 
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
