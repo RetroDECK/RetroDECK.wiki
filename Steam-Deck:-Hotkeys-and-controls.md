@@ -63,7 +63,9 @@ Also note that if you break your controller profile with your tinkering please r
 
 # RetroDECK Hotkeys:
 
+🚧**Please READ:**🚧
 Not all Emulators has full support of all the hotkeys and some are even missing hotkey support. 
+
 Our plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys`RetroDECK Framework` (if possible) to be compatible with the system. 
 
 
