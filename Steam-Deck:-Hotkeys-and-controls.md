@@ -187,6 +187,18 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
 
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Exit Emulator           |   `Ctrl + ESC`       | 
+| Open Menu               |   `Ctrl + M`         | 
+| Take Screenshot         |   `Ctrl + X`         | 
+| Restart / Reset         |   `CTRL + R`         |
+| Change Disc / Next Disc |   `CTRL + D`         |
+| Cheats On/Off           |   `CTRL + C`         |
+| Pause / Resume          |   `Ctrl + A`         | 
+| Turbo On/Off            |   `Ctrl + T`         | 
+| Video Recording On/Off  |   `Ctrl + V`         | 
+
 ## Steam Deck
 The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
 
