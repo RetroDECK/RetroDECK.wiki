@@ -142,7 +142,7 @@ The `Steam Deck Menu` is where you find Steam Deck specific functions and genera
 
 ## Specific
 
-The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/emulator specific sub-menus as bellow:
+The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/emulator specific sub-menus. Here you will find hotkeys not so commonly used but could be good to have easy access to:
 
 ### Switch Menu
 Here you find hotkeys related to Switch emulation: Change GPU Accuracy, Change Docked/Undocked Mode, Add/Remove Amiibo
@@ -151,10 +151,13 @@ Here you find hotkeys related to Switch emulation: Change GPU Accuracy, Change D
 Here you find hotkeys related to the MAME emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
 ### RetroArch Menu
-Here you find hotkeys related to the RetroArch emulator:
+Here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
 
 ### Gamecube / Wii Menu
+Here you find hotkeys related to the Dolphin emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
 
-### DS - Menu
+### NDS - Menu
+Here you find hotkeys related to the MelonDS emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
 ### 3DS - Menu
+Here you find hotkeys related to the Citra emulator: Load and Remove Amiibo
