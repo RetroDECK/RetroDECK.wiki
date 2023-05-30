@@ -221,11 +221,20 @@ The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/
 ### Switch
 The `Switch Menu` here you find hotkeys related to Switch emulation: Change GPU Accuracy, Change Docked/Undocked Mode, Add/Remove Amiibo
 
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Change GPU Accuracy     |   `Alt + G`          |
+| Load / Remove Amiibo    |   `Alt + M`          |
+| Docked / Undocked Mode  |   `Alt + D`          |
+
 ### MAME
 The `MAME Menu` here find hotkeys related to the MAME emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
+
 ### RetroArch
 The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
+
+
 
 ### Gamecube / Wii
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
