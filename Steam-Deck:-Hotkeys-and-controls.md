@@ -244,6 +244,13 @@ The `MAME Menu` here find hotkeys related to the MAME emulator: Servicemode and 
 The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
 
 
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Next Cheat              |   `Ctrl + G`         |
+| Previous Cheat          |   `Ctrl + F`         |
+| Cheats On/Off           |   `Ctrl + C`         |
+| AI Service On/Off       |   `Ctrl + I`         |
+| Netplay Host On/Off     |   `Ctrl + H`         |
 
 ### Gamecube / Wii
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
