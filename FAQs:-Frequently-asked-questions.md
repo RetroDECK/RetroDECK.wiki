@@ -433,17 +433,24 @@ In `~/retrodeck/downloaded_media`
 </details>
 
 
-## I got some weird error message about quota after scraping in a foreign language from screenscraper.fr!
+## I got some weird error message about quota after scraping!
 <details><summary>Click here to see the answer</summary>
 
-The error message mentions something about quota. You have a quota limit on how much you can scrape each day from screenscraper where each item you scrape counts as 1 quota of the daily total.<br>
+The error message mentions something about quota. You have a quota limit on how much you can scrape each day from [Screenscraper.fr ](https://www.screenscraper.fr/) where each item you scrape counts as 1 quota of the daily total.<br>
 You can pay them to get a bit more daily quota and show your support or just wait 24 hours.<br> 
 </details>
 
-### The error message says something about server or service
+## I got some weird error message about about server or service!
 <details><summary>Click here to see the answer</summary>
 
-The website is down, check screenscraper.fr when they get back up.
+The website is down, check [Screenscraper.fr](https://www.screenscraper.fr/) when they get back up.
+
+</details>
+
+## The scraping is too slow!
+<details><summary>Click here to see the answer</summary>
+
+[Screenscraper.fr](https://www.screenscraper.fr/) offers different types of donations that can increase your speed with extra threads. 
 
 </details>
 
