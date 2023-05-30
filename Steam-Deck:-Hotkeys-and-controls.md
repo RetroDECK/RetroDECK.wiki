@@ -202,6 +202,18 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 ## Steam Deck
 The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
 
+
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Escape                  |   `ESC`              |
+| Tab                     |   `Tab`              |
+| Alt + F4                |   `Alt + F4`         |
+| F1                      |   `F1`               |
+| Enter                   |   `Enter`            |
+| Take Steam Screenshot   |   `none`             |
+| Show Steam Deck Keyboard|   `none`             |
+
+
 ## Specific
 
 The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/emulator specific sub-menus. Here you will find hotkeys not so commonly used but could be good to have easy access to:
