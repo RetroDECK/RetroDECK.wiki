@@ -182,7 +182,7 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 | Change Widescreen / Aspect Ratio |   `Ctrl + W`   | 
 | Widescreen / Aspect Ratio |   `Ctrl + W`   | 
 | Swap Screens            |   `Ctrl + Tab`       | 
-| Change Dual Screens Layout  |   `Alt + 0`     | 
+| Change Dual Screens Layout  |   `Alt + O`     | 
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
@@ -230,6 +230,15 @@ The `Switch Menu` here you find hotkeys related to Switch emulation: Change GPU 
 ### MAME
 The `MAME Menu` here find hotkeys related to the MAME emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Service Mode            |   `Alt + 0`          |
+| Service Button 1        |   `Alt + 1`          |
+| Service Button 2        |   `Alt + 2`          |
+| Service Button 3        |   `Alt + 3`          |
+| Service Button 4        |   `Alt + 4`          |
+| Insert Bill / Note      |   `Alt + 5`          |
+| Tilt                    |   `Alt + 6`          |
 
 ### RetroArch
 The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
