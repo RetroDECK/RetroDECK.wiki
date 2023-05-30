@@ -117,7 +117,7 @@ What follows is a breakdown of the Radial System that you access on the `Left To
 
 **NOTE:**
 That not all radial buttons work for all emulators.<br>
-This is just the first version of the menu and we hope with time be able to account for more emulators and even better art. 
+Like everything in RetroDECK we plan to make revisions and updates of the menus. We hope with time be able to add more emulators and even better art. 
 
 ## Main Menu
 The `Main Menu` gives you access to all the menus bellow. 
@@ -157,7 +157,7 @@ The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: Re
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
 
 ### NDS 
-The `NDS` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
+The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
 ### 3DS 
-The `3DS` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
+The `3DS Menu` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
