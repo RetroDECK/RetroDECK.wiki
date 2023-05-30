@@ -135,20 +135,23 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
 
 ## General 
-The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input and Video Recording.
+The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
 
 ## Steam Deck
 The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
 
 ## Specific
 
-The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system specific sub-menus. 
+The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/emulator specific sub-menus as bellow:
 
 ### Switch Menu
+Here you find hotkeys related to Switch emulation: Change GPU Accuracy, Change Docked/Undocked Mode, Add/Remove Amiibo
 
 ### MAME Menu
+Here you find hotkeys related to the MAME emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
 ### RetroArch Menu
+Here you find hotkeys related to the RetroArch emulator:
 
 ### Gamecube / Wii Menu
 
