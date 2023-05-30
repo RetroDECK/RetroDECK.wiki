@@ -255,6 +255,17 @@ The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: Re
 ### Gamecube / Wii
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
 
+
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Golf Mode On/Off        |   `Alt + H`          |
+| Freelook Mode On/Off    |   `Alt + F`          |
+| Freelook Mode Reset     |   `Alt + R`          |
+| Wii Sync Button         |   `Alt + W`          |
+| Wiimote Upright         |   `Alt + Z`          |
+| Wiimote Sideways        |   `Alt + X`          |
+
+
 ### NDS 
 The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
