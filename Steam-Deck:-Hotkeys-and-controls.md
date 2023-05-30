@@ -125,6 +125,22 @@ The `Main Menu` gives you access to all the menus bellow.
 ## Quick
 The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It features "best of" options from other menus.
 
+| Radial Button           | Keyboard Command     |   
+| :---                    | :---:                |    
+| Exit Emulator           |   `Ctrl + ESC`       | 
+| Open Menu               |   `Ctrl + M`         | 
+| Swap Screens            |   `Ctrl + Tab`       | 
+| Take Screenshot         |   `Ctrl + X`         | 
+| Save State              |   `Ctrl + S`         | 
+| Load State              |   `Ctrl + A`         | 
+| Pause / Resume          |   `Ctrl + A`         | 
+| Fullscreen On/Off *     |   `Ctrl + Enter`     | 
+| Fullscreen Off *        |   `CTRL + O`         |
+| Restart / Reset         |   `CTRL + R`         |
+| Escape                  |   `ESC`              |
+
+_* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
+
 ## State
 The `State Menu` is the menu where you handle anything to do with saving and loading states. 
 
