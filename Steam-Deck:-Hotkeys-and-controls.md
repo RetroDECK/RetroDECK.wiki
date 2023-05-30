@@ -115,6 +115,9 @@ These hotkeys also work for RetroArch and are built in.
 
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
+`Radial Button` Shows what the hotkey does. <br>
+`Keyboard Command` Shows what is being sent to the emulator. 
+
 **NOTE:**
 That not all radial buttons work for all emulators.<br>
 Like everything in RetroDECK we plan to make revisions and updates of the menus. We hope with time be able to add more emulators and even better art. 
