@@ -185,7 +185,7 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 | Change Widescreen / Aspect Ratio |   `Ctrl + W`   | 
 | Widescreen / Aspect Ratio |   `Ctrl + W`   | 
 | Swap Screens            |   `Ctrl + Tab`       | 
-| Change Dual Screens Layout  |   `Alt + O`     | 
+| Change Dual Screens Layout  |   `Ctrl + L`     | 
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
