@@ -16,6 +16,7 @@ You need to meet the following prerequisites before you start following this gui
 * Have backup rom files of the games you want to play ready
 
 # Step 1: Installation & Configuration
+Only install RetroDECK from the official channels via flathub! 
 
 ## Steam Deck - Installation<br>
 Read and follow the:
