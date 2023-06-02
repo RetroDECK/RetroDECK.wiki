@@ -14,12 +14,15 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered app
 
 [Flathub Page](https://flathub.org/apps/net.retrodeck.retrodeck)<br/>
 
-## RetroDECK supports the following devices:
+## RetroDECK officially supports the following devices:
 **Steam Deck**
 <br/>
 **Linux Desktop** (after the BETA period)
 <br/>
 **Other SteamOS devices** (after the BETA period)
+
+**Note:**
+You can get it to run on other Linux devices or Linux Desktop today, it is not just as seamless as we want it to be and does not live up to our higher standards. You will need to manually configure the input to match your device if you try it on a none Steam Deck device. 
 
 ## The RetroDECK community:
 
