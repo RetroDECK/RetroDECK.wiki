@@ -2,6 +2,10 @@
     <img src="https://github.com/XargonWan/RetroDECK/blob/main/res/logo.png?raw=true" alt="RetroDECK logo" width="400"/>
 </p>
 
+![Flathub](https://img.shields.io/flathub/downloads/net.retrodeck.retrodeck)
+![Flathub](https://img.shields.io/flathub/v/net.retrodeck.retrodeck)
+![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
+![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
 
 Welcome to the **RetroDECK wiki**!
 
@@ -22,7 +26,8 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered app
 **Other SteamOS devices** (after the BETA period)
 
 **Note:**<br/>
-You can get it to run on other Linux devices or Linux Desktop today, it is not just as seamless as we want it to be and does not live up to our higher standards. You will need to manually configure the input to match your device if you try it on a none Steam Deck device. 
+You can get it to run on other Linux devices or Linux Desktop today, it is not just as seamless as we want it to be and does not live up to our higher standards.<br/> 
+You will need to manually configure the input to match your device and might need to tweak more settings if you try it on a none Steam Deck device.
 
 ## The RetroDECK community:
 
