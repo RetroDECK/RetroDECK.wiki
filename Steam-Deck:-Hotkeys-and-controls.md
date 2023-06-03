@@ -283,12 +283,12 @@ The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalon
 The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
 
-| Radial Button           | Keyboard Command     |   Comment | 
-| :---                    | :---:                |    :---:  |
-| Sunlight +              |   `Alt + +`          | Boktai |
-| Sunlight -              |   `Alt + -`          | Boktai |
-| Play Microphone         |   `Alt + P`          | For games that need a microphone input event |
-| Close/Open Lid          |   `Alt + L`          | For games that needs a open and close the lid event |
+| Radial Button           | Keyboard Command     |
+| :---                    | :---:                | 
+| Sunlight +              |   `Alt + +`          | 
+| Sunlight -              |   `Alt + -`          | 
+| Play Microphone         |   `Alt + P`          | 
+| Close/Open Lid          |   `Alt + L`          | 
 
 ### 3DS 
 The `3DS Menu` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
