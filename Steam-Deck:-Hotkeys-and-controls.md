@@ -187,7 +187,7 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
 
 | Radial Button                    | Keyboard Command |   Comment |
-| :---                             | :---:            |    ---:    |
+| :---                             | :---:            |    :---:    |
 | Fullscreen On/Of f               |   `Ctrl + Enter` | |
 | Fullscreen Off                   |   `CTRL + N`     | |
 | Increase Resolution / Upscale    |   `Ctrl + U`     | |
