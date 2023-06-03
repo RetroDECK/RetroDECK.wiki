@@ -188,7 +188,7 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 
 | Radial Button                    | Keyboard Command |   Comment |
 | :---                             | :---:            |    :---:    |
-| Fullscreen On/Of f               |   `Ctrl + Enter` | |
+| Fullscreen On/Off               |   `Ctrl + Enter`  | |
 | Fullscreen Off                   |   `CTRL + N`     | |
 | Increase Resolution / Upscale    |   `Ctrl + U`     | |
 | Decrease Resolution / Upscale    |   `Ctrl + Y`     | |
