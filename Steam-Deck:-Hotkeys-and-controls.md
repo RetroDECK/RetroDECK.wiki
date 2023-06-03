@@ -114,6 +114,16 @@ These hotkeys also work for RetroArch and are built in.
 | Exit Emulator           |  `START + SELECT`        |
 
 
+
+### Arcade Systems: Additional Hotkeys
+
+This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
+
+| Command                 | Button / Combination     |
+| :---                    | :---:                    |
+| Insert Credit           |  `Select`                |
+
+
 # Steam Deck - Radial Menu System
 
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
