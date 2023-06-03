@@ -186,16 +186,16 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 ## Display / Graphics
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Fullscreen On/Of f      |   `Ctrl + Enter`     | 
-| Fullscreen Off          |   `CTRL + N`         |
-| Increase Resolution / Upscale |   `Ctrl + U`   | 
-| Decrease Resolution / Upscale |   `Ctrl + Y`   | 
-| Change Widescreen / Aspect Ratio |   `Ctrl + W`   | 
-| Widescreen / Aspect Ratio |   `Ctrl + W`   | 
-| Swap Screens            |   `Ctrl + Tab`       | 
-| Change Dual Screens Layout  |   `Ctrl + L`     | 
+| Radial Button                    | Keyboard Command |   Comment |
+| :---                             | :---:            |    ---:    |
+| Fullscreen On/Of f               |   `Ctrl + Enter` | |
+| Fullscreen Off                   |   `CTRL + N`     | |
+| Increase Resolution / Upscale    |   `Ctrl + U`     | |
+| Decrease Resolution / Upscale    |   `Ctrl + Y`     | |
+| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    | |
+| Widescreen / Aspect Ratio        |   `Ctrl + W`     | |
+| Swap Screens                     |   `Ctrl + Tab`   | Swaps screens in NDS, 3DS and WiiU|
+| Change Dual Screens Layout       |   `Ctrl + L`     | Only Citra-SA, others you have to tweak settings manually|
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
