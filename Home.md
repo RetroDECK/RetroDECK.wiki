@@ -104,7 +104,7 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 
 ## Any specific examples of what you need help with?
 
-**Artist/Creators:**
+### Artist/Creators:
 - Create new pixel art for the Radial menus.
 
 - Create easter egg art for various holidays and functions.
@@ -121,7 +121,7 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 
 - Help us make RetroDECK better.
 
-**Developers**
+### Developers
 - Help us put in and make new features.
 
 - Help us make the Configurator a godot application with full controller support.
@@ -130,12 +130,12 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 
 - Help us make RetroDECK better.
 
-**Testers:**
+### Testers:
 - Help us test cooker builds and submit bugs and feedback.
 
 - Help us make RetroDECK better.
 
-Everyone:
+### Everyone:
 
 - Be kind and follow the rules.
 
