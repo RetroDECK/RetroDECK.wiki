@@ -150,7 +150,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Save State              |   `Ctrl + S`         | 
 | Load State              |   `Ctrl + A`         | 
 | Pause / Resume          |   `Ctrl + A`         | 
-| Fullscreen On/Off       |   `Ctrl + Enter`     | 
+| Fullscreen Toggle       |   `Ctrl + Enter`     | 
 | Fullscreen Off          |   `CTRL + N`         |
 | Restart / Reset         |   `CTRL + R`         |
 | Escape                  |   `ESC`              |
@@ -188,7 +188,7 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 
 | Radial Button                    | Keyboard Command |   Comment |
 | :---                             | :---:            |    :---:    |
-| Fullscreen On/Off               |   `Ctrl + Enter`  | |
+| Fullscreen Toggle                |   `Ctrl + Enter` | |
 | Fullscreen Off                   |   `CTRL + N`     | |
 | Increase Resolution / Upscale    |   `Ctrl + U`     | |
 | Decrease Resolution / Upscale    |   `Ctrl + Y`     | |
