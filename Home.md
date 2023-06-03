@@ -48,7 +48,6 @@ Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK
 
 ## The RetroDECK community:
 
-You can visit our:<br/>
 [Website](https://retrodeck.net) <br/>
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
 [Subreddit](https://www.reddit.com/r/retrodeck)<br/>
@@ -120,7 +119,7 @@ Yes! Everybody is welcome to contribute in any way possible if it is personal ti
 
 - Help us make RetroDECK better.
 
-### Developers
+### Developers:
 - Help us put in and make new features.
 
 - Help us make the Configurator a godot application with full controller support.
