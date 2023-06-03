@@ -88,3 +88,6 @@ https://github.com/ZDoom/gzdoom/blob/master/LICENSE
 ## ScummVM
 https://github.com/scummvm/scummvm/blob/master/COPYING
 
+## Capsimg
+https://github.com/rsn8887/capsimg/blob/master/LICENCE.txt
+
