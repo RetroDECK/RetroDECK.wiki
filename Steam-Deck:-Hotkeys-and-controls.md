@@ -193,7 +193,6 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 | Increase Resolution / Upscale    |   `Ctrl + U`     | |
 | Decrease Resolution / Upscale    |   `Ctrl + Y`     | |
 | Change Widescreen / Aspect Ratio |   `Ctrl + W`|    | |
-| Widescreen / Aspect Ratio        |   `Ctrl + W`     | |
 | Swap Screens                     |   `Ctrl + Tab`   | Swaps screens in NDS, 3DS and WiiU|
 | Change Dual Screens Layout       |   `Ctrl + L`     | Only Citra-SA, others you have to tweak settings manually|
 
