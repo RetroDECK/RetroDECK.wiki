@@ -241,7 +241,7 @@ The `Switch Menu` here you find hotkeys related to Switch emulation: Change GPU 
 | Docked / Undocked Mode  |   `Alt + D`          |
 
 ### MAME
-The `MAME Menu` here find hotkeys related to the MAME emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
+The `MAME Menu` here find hotkeys related to the MAME standalone emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
 | Radial Button           | Keyboard Command     |   
 | :---                    | :---:                |    
@@ -283,12 +283,12 @@ The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalon
 The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Sunlight +              |   `Alt + +`          |
-| Sunlight -              |   `Alt + -`          |
-| Play Microphone         |   `Alt + P`          |
-| Close/Open Lid          |   `Alt + L`          |
+| Radial Button           | Keyboard Command     |   Comment | 
+| :---                    | :---:                |    :---:  |
+| Sunlight +              |   `Alt + +`          | Boktai |
+| Sunlight -              |   `Alt + -`          | Boktai |
+| Play Microphone         |   `Alt + P`          | For games that need a microphone input event |
+| Close/Open Lid          |   `Alt + L`          | For games that needs a open and close the lid event |
 
 ### 3DS 
 The `3DS Menu` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
