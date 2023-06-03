@@ -36,13 +36,6 @@ You will need to manually configure the input to match your device and might nee
 
 Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
 
-## The RetroDECK community:
-
-You can visit our:<br/>
-[Website](https://retrodeck.net) <br/>
-[Discord](https://discord.gg/Dz3szYsP8g)<br/>
-[Subreddit](https://www.reddit.com/r/retrodeck)<br/>
-
 ## RetroDECK is currently in in BETA and is not a full release.
 
 - What does "currently in beta" mean?, It means that the software is still under heavy development and big updates can be made that change, add, or remove features.
@@ -53,8 +46,14 @@ You can visit our:<br/>
 - RetroDECK during the BETA period only supports the Steam Deck, but for the full release we should have full Linux Desktop support read more at [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions).
 - The "b" in the versioning stands for BETA but RetroDECK is perfectly fine for daily use even during the beta phase, albeit some features are missing. To see what features are missing check the: [Known Issues page](https://github.com/XargonWan/RetroDECK/wiki/Known-Issues).  
 
+## The RetroDECK community:
 
-### Whats the long term vision and goals?
+You can visit our:<br/>
+[Website](https://retrodeck.net) <br/>
+[Discord](https://discord.gg/Dz3szYsP8g)<br/>
+[Subreddit](https://www.reddit.com/r/retrodeck)<br/>
+
+# Whats the long term vision and goals?
 The long term vision and goals of the project is an all-in-one application to manage your entire retro games library that is: 
 
 - Already configured and should just work with your games.
