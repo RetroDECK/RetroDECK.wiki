@@ -65,9 +65,9 @@ Also note that if you break your controller profile with your tinkering please r
 
 ## 🚧 Please READ: 🚧
 
-**Not all Emulators has hotkey support, some have partial support and some a majority of the hotkeys will work.**
+**Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented**
 
-Our plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys with the `RetroDECK Framework` (if possible) to be compatible with the system. If a emulators later versions adds better hotkey support we plan to map it towards the same functions bellow for a unified experience across as many emulators as possible.  
+The plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys with the `RetroDECK Framework` (if possible) to be compatible with the system. If a emulators later versions adds better hotkey support we plan to map it towards the same functions bellow for a unified experience across as many emulators as possible.  
 
 
 ## Global Hotkeys: Button Combos
