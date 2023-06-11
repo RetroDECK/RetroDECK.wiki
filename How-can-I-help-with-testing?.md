@@ -5,7 +5,7 @@ The first one is our bleeding edge `RetroDECK Cooker` channel.<br>
 The second one is the `Experimental Features` inside the stable version inside the `Developer Options Menu`.
 
 ## 🛑 Warning! Backup before testing! 🛑
-These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
+These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..<br>
 We **recommend** that you don't run any experimental features or cooker builds on your main gaming machine. 
 
 ## 🛑 Warning! Expect bugs and issues! 🛑
