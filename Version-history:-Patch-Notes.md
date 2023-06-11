@@ -28,8 +28,15 @@ Patch Notes: RetroDECK v.0.7b – Amazing Aozora
 ### New - Steam Deck Controller Layout 
 
 Please read up on: https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck%3A-Hotkeys-and-controls 
+- All hotkeys for all emulators have been unified where possible. 
 
-This Steam Deck Controller Layout features radial input menus as well as hotkeys you can access by either holding R4 or L4.  
+This Steam Deck Controller Layout features both 
+
+- Radial input menus on the left touchpad. 
+- Button bound hotkeys you can access by either holding R4 or L4.  
+
+**NOTE:**
+
 If you choose the to install the layout it will reset all emulator configs as it needs to change all the key bindings to match. 
 
 You after installation need to manually enable the config as well under `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
@@ -51,7 +58,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 `retrodeck/texture_packs/` inside you will find easy to access texture pack folders for the following systems: Citra, Dolphin, Duckstation, PCSX2, PPSSPP, Primehack, RetroArch-Mesen, RetroArch-Mupen64Plus 
      
 
-**New folder: Gamelists **
+**New folder: Gamelists**
 
 `retrodeck/gamelists` gamelists are now moved into  by default for ease of access and added security.  
 
