@@ -17,7 +17,7 @@ The choice is yours (you can always install it later via the Configurator if you
 
 - Wii U powered by CEMU 
 
-- (We had hopes to add MAME standalone as well but we had to push it towards a future update because of various issues).  
+- We had hopes to add MAME standalone as well but we had to push it towards a future update because of various issues. That's why there is a MAME submenu in the new radial menus.  It will be added later!
 
  
 
