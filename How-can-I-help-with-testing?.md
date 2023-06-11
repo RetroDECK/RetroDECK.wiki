@@ -6,7 +6,7 @@ The second one is the `Experimental Features` inside the stable version inside t
 
 ## 🛑 Warning! Backup before testing! 🛑
 These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
-We **recommend** that you don't run any experimental features or cooker builds on your main gaming machine without knowing the risks of it. 
+We **recommend** that you don't run any experimental features or cooker builds on your main gaming machine. 
 
 ## 🛑 Warning! Expect bugs and issues! 🛑
 These builds and experimental features can contain several bugs and be unstable. 
