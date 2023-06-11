@@ -6,7 +6,7 @@ The second one is the `Experimental Features` inside the stable version inside t
 
 ## 🛑 Warning! Backup before testing! 🛑
 These builds and features can make you loose all data including `ROMS`, `BIOS` and `Scraped Data` etc..
-We recommend that you don't run any experimental features or cooker builds on your main gaming machine. 
+We **recommend** that you don't run any experimental features or cooker builds on your main gaming machine without knowing the risks of it. 
 
 ## 🛑 Warning! Expect bugs and issues! 🛑
 These builds and experimental features can contain several bugs and be unstable. 
@@ -15,7 +15,7 @@ These builds and experimental features can contain several bugs and be unstable.
 
 Backup your `/retrodeck/` and it's content and `/.var/app/net.retrodeck.retrodeck/`. 
 You could copy the entire folders to a secure location or for a quick test you could just rename both of the folders into something else.
-Then RetroDECK will think it's a new install.
+Then RetroDECK will think it's a fresh install.
 
 Example of renaming:<br>
 `OLDnet.retrodeck.retrodeck/`<br>
