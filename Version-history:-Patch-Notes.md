@@ -1,6 +1,6 @@
 # RetroDECK v0.7.0b - Amazing Aozora 
 
-### Release Date: VERY SOON
+### Release Date: HOPEFULLY VERY SOON
 
 ## Read First – Important Changes!  
 
