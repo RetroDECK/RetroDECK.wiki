@@ -63,7 +63,7 @@ You are free to rebind the keys as you see fit in the RetroDECK: Official Layout
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
 Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
 
-🚧 **Please READ:** 🚧
+##🚧 Please READ: 🚧
 
 **Not all Emulators has hotkey support, some have partial support and some a majority of the hotkeys will work.**
 
