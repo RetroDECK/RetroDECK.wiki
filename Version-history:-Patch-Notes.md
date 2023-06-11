@@ -95,10 +95,10 @@ https://github.com/XargonWan/RetroDECK/wiki
 - Updated RetroArch and the cores to latest versions. 
 - Updated all standalone emulators and to their latest versions. 
 
- 
 
 ## Bugfixes & other changes: 
 
+- Dolphin/Wii mote controls have been redesigned for the Steam Deck to allow both for touch input, right radial and `R2` emulates the Wii Remote Shake needed for certain games. 
 - Updated the RPCS3 to run better and with a better configuration. Read more on the wiki on how to install DLC and patches. 
 - RPCS3 and Duckstations save files where in the wrong directory. They have been moved to fit the overall inside the RetroDECK Framework. If you have any issues, contact us on discord or add them on github.  
 - We made a unique PICO-8 wrapper that makes it runs better in a flatpak environment. 
