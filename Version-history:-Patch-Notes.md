@@ -12,6 +12,110 @@ If you have saves states or just want to go back to the RetroArch version, you c
 * If you decide to install the new `RetroDECK Controller Layout` for the Steam Deck (highly recommended), it will wipe your custom configurations and emulator settings. That’s because all the configs needs to be updated and changed to be compatible. <br>
 The choice is yours (you can always install it later via the Configurator if you change your mind). 
 
+Patch Notes: RetroDECK v.0.7b – Amazing Aozora 
+
+
+## New Emulators 
+
+- Wii U powered by CEMU 
+
+- (We had hopes to add MAME standalone as well but we had to push it towards a future update because of various issues).  
+
+ 
+
+## New General Features  
+
+### New - Steam Deck Controller Layout 
+
+Please read up on: https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck%3A-Hotkeys-and-controls 
+
+This Steam Deck Controller Layout features radial input menus as well as hotkeys you can access by either holding R4 or L4.  
+If you choose the to install the layout it will reset all emulator configs as it needs to change all the key bindings to match. 
+
+You after installation need to manually enable the config as well under `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
+     
+
+### New -  RetroDECK system folders 
+
+Handling modpacks and texture packs has never been easier! You can read more on the wiki! 
+
+https://github.com/XargonWan/RetroDECK/wiki 
+
+**New folder: Mods**
+
+`retrodeck/mods/` Inside you will find easy to access mod folders for the following systems: Citra ,Dolphin, Primehack, Yuzu 
+     
+
+**New folder: Texture Packs** 
+
+`retrodeck/texture_packs/` inside you will find easy to access texture pack folders for the following systems: Citra, Dolphin, Duckstation, PCSX2, PPSSPP, Primehack, RetroArch-Mesen, RetroArch-Mupen64Plus 
+     
+
+**New folder: Gamelists **
+
+`retrodeck/gamelists` gamelists are now moved into  by default for ease of access and added security.  
+
+ 
+
+## New - System features 
+
+- The Configurator has a new home inside the ES-DE main menu and thus the tools menu has been removed.  
+- The Configurator also has a .deskop icon for ease of access for both Steam Deck desktop mode and Linux Desktop users. 
+- Added RetroDECK auto updates on launch, this can be disabled from the Configurator this works in Game Mode for the Steam Deck).  
+     
+## New RetroDECK Configurator features: 
+
+- The Configurator has a new structure, with more menus and options.  
+- The compression tool has been updated to allow for even more formats such as .zip in addition to the standard disc-based formats for certain systems.  
+- The compression tool has been updated to have an even stronger verification before a compression job starts.  
+- Added a global preset to swap A/B and X/Y in all supported emulators (aka N layout). 
+- Added a global preset to enable/disable Widescreen in all supported emulators, globally or per core/emulator. 
+- Added a global preset to enable/disable Ask-to-Exit prompts in all supported emulators. 
+- Added a preset to enable/disable Pegasus and NyNy77 Borders for RetroArch, globally or per core. 
+- Added an option to install Venomalia's Universial Dynamic Input Textures for Dolphin https://github.com/Venomalia/UniversalDynamicInput 
+- Added an RetroDECK: About section  
+- Added an option to install the RetroDECK Steam Deck controller profile 
+- Added an “RetroDECK: Auto Updates” function that enables or disables auto updates on RetroDECK launch.  
+- Added a Semi-automated RPCS3 firmware installer. 
+- The Move Folder tool has been greatly expanded 
+- You can now move the entire folder or different folders as you choose. (WARNING! Please do not try to move the data to more exotic locations). 
+- The basic BIOS checker has been removed.  
+- The advanced BIOS checker has been updated to look for over 120+ BIOS. 
+- RetroAchivements Login: Now logs into all supported emulators/cores at once. 
+- RetroAchivements Logout: Now logs out of all supported emulators/cores at once. 
+- Added RetroAchivements: Hardcore Mode, that lets you toggle hardcore mode for supported emulators/cores with a logged in RetroAchivements account. 
+
+## Updates 
+
+- Updated ES-DE to the latest version. 
+- Updated RetroArch and the cores to latest versions. 
+- Updated all standalone emulators and to their latest versions. 
+
+ 
+
+## Bugfixes & other changes: 
+
+- Updated the RPCS3 to run better and with a better configuration. Read more on the wiki on how to install DLC and patches. 
+- RPCS3 and Duckstations save files where in the wrong directory. They have been moved to fit the overall inside the RetroDECK Framework. If you have any issues, contact us on discord or add them on github.  
+- We made a unique PICO-8 wrapper that makes it runs better in a flatpak environment. 
+- Fixed an avcodec issue that caused some roms for certain emulators to break.  
+- Changed the ES-DE progress bar color 
+- Changed how Yuzu builds are handled and should allow for better Yuzu updates.  
+- Added a low space warning on launch.  
+- Various backend improvements and fixes. 
+- Added the Capsimg for the Amiga RetroArch core. 
+- Implemented ES-DE's experimental theme downloader. For fresh new installs we only now ship one theme: ArtBookNext (as all other themes can be downloaded from the interface). 
+
+## Experimental features: 
+You can enable the RetroDECK: Multi-user system from CLI for testing purposes.  
+Read more here on how to help us with testing: 
+
+https://github.com/XargonWan/RetroDECK/wiki/How-can-I-help-with-testing%3F  
+
+There is also a Q&A on the latest blogpost: 
+
+https://www.reddit.com/r/RetroDeck/comments/13x8dva/retrodeck_status_update_202306/ 
+
 # RetroDECK v0.6.6b
 
 ### Release Date: 2023-04-26
