@@ -95,7 +95,7 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Fast forward            |  `HK + R2`          |   `CTRL + +`          |
 | Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          |
-| Exit Emulator           |  `HK + Start`       |   `CTRL + ESC`        |
+| Exit Emulator           |  `HK + Start`       |   `CTRL + Q`        |
 | Escape                  |  `HK + R3`          |   `ESC`               |
 
 
@@ -143,7 +143,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 
 | Radial Button           | Keyboard Command     |   
 | :---                    | :---:                |    
-| Exit Emulator           |   `Ctrl + ESC`       | 
+| Exit Emulator           |   `Ctrl + Q`         | 
 | Open Menu               |   `Ctrl + M`         | 
 | Swap Screens            |   `Ctrl + Tab`       | 
 | Take Screenshot         |   `Ctrl + X`         | 
@@ -201,7 +201,7 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 
 | Radial Button           | Keyboard Command     |   
 | :---                    | :---:                |    
-| Exit Emulator           |   `Ctrl + ESC`       | 
+| Exit Emulator           |   `Ctrl + Q`         | 
 | Open Menu               |   `Ctrl + M`         | 
 | Take Screenshot         |   `Ctrl + X`         | 
 | Restart / Reset         |   `CTRL + R`         |
