@@ -47,21 +47,21 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 **Example:**<br>
 So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
 
-## Steam Deck Controller Guide - A Visual Introduction
+# Steam Deck Controller Guide - A Visual Introduction
 If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
 [Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
 
-# Hotkey Information
-Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`.
 
-If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[[Steam Deck: Installation and updates]]
+
+# RetroDECK Hotkeys:
+
+## Information
+Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[[Steam Deck: Installation and updates]]
 
 ## Everything is customizable
 You are free to rebind the keys as you see fit in the RetroDECK: Official Layout profile and make your own to better suit your needs. <br>
 But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
 Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
-
-# RetroDECK Hotkeys:
 
 🚧 **Please READ:** 🚧
 
