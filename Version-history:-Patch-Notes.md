@@ -77,7 +77,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 - Added an “RetroDECK: Auto Updates” function that enables or disables auto updates on RetroDECK launch.  
 - Added a Semi-automated RPCS3 firmware installer. 
 - The Move Folder tool has been greatly expanded 
-- You can now move the entire folder or different folders as you choose. (WARNING! Please do not try to move the data to more exotic locations). 
+  - You can now move the entire folder or different folders as you choose. (WARNING! Please do not try to move the data to more exotic locations). 
 - The basic BIOS checker has been removed.  
 - The advanced BIOS checker has been updated to look for over 120+ BIOS. 
 - RetroAchivements Login: Now logs into all supported emulators/cores at once. 
