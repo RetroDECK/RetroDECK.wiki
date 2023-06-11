@@ -55,7 +55,6 @@ https://github.com/XargonWan/RetroDECK/wiki
 
 `retrodeck/gamelists` gamelists are now moved into  by default for ease of access and added security.  
 
- 
 
 ## New - System features 
 
@@ -107,7 +106,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 - Implemented ES-DE's experimental theme downloader. For fresh new installs we only now ship one theme: ArtBookNext (as all other themes can be downloaded from the interface). 
 
 ## Experimental features: 
-You can enable the RetroDECK: Multi-user system from CLI for testing purposes.  
+You can enable the RetroDECK: Multi-user system and other things from CLI for testing purposes.  
 Read more here on how to help us with testing: 
 
 https://github.com/XargonWan/RetroDECK/wiki/How-can-I-help-with-testing%3F  
