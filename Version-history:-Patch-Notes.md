@@ -12,8 +12,6 @@ If you have saves states or just want to go back to the RetroArch version, you c
 * If you decide to install the new `RetroDECK Controller Layout` for the Steam Deck (highly recommended), it will wipe your custom configurations and emulator settings. That’s because all the configs needs to be updated and changed to be compatible. <br>
 The choice is yours (you can always install it later via the Configurator if you change your mind). 
 
-Patch Notes: RetroDECK v.0.7b – Amazing Aozora 
-
 
 ## New Emulators 
 
