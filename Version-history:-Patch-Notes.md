@@ -35,7 +35,11 @@ This Steam Deck Controller Layout features both
 
 **Installation of the layout:**
 
-If you choose the to install the layout, during an upgrade to 0.7b it will reset all emulator configs as it needs to change all the key bindings to match. 
+**From an upgrade:**
+
+A upgrade from a older version to 0.7b you will get a prompt during the upgrade process that asks you if you want to install the layout. If you choose to do this (highly recommended), it will reset your emulators custom configurations if you had them. 
+
+**For everyone (upgrade or fresh install):**
 
 After installation need to manually enable the config as under (you also need to do this for a new RetroDECK install): <br>
 `Controller Settings` -> `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
