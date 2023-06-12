@@ -44,6 +44,9 @@ A upgrade from a older version to 0.7b you will get a prompt during the upgrade 
 After installation need to manually enable the config as under (you also need to do this for a new RetroDECK install): <br>
 `Controller Settings` -> `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
 
+**NOTE:**
+Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented.
+
 
 ### New -  RetroDECK system folders 
 
