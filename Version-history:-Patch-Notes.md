@@ -49,6 +49,7 @@ After installation need to manually enable the config as under (you also need to
 Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented.
 
 **Known issues:**
+
 PPSSPP has an issue with flatpak hotkeys currently on their github so we have mapped ESC `HK + R3` or from the radial menu to Open PPSSPP Menu. So you can shutdown, save and access PPSSPP functions from there. As soon as the issue is solved we will remap everything to the correct hotkeys.
 
 ### New -  RetroDECK system folders 
