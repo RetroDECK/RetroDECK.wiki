@@ -45,6 +45,7 @@ After installation need to manually enable the config as under (you also need to
 `Controller Settings` -> `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
 
 **NOTE:**
+
 Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented.
 
 
