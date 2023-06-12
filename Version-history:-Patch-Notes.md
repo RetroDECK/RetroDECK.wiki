@@ -120,7 +120,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 - Changed how Yuzu builds are handled and should allow for better Yuzu updates.  
 - Added a low space warning on launch.  
 - Various backend improvements and fixes. 
-- Added the Capsimg for the Amiga RetroArch core. 
+- Added the foss Capsimg BIOS for the Amiga RetroArch core. 
 - Implemented ES-DE's experimental theme downloader. For fresh new installs we only now ship one theme: ArtBookNext (as all other themes can be downloaded from the interface). 
 
 ## Experimental features: 
