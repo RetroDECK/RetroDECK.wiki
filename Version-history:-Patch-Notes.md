@@ -33,13 +33,13 @@ This Steam Deck Controller Layout features both
 - Radial input menus on the left touchpad. 
 - Button bound hotkeys you can access by either holding R4 or L4.  
 
-**NOTE:**
+**Installation of the layout:**
 
-If you choose the to install the layout it will reset all emulator configs as it needs to change all the key bindings to match. 
+If you choose the to install the layout, during an upgrade to 0.7b it will reset all emulator configs as it needs to change all the key bindings to match. 
 
-You after installation need to manually enable the config as well under<br>
+After installation need to manually enable the config as under (you also need to do this for a new RetroDECK install): <br>
 `Controller Settings` -> `Controller Layouts` -> `Templates` `RetroDECK: Official Layout` with a version number. 
-     
+
 
 ### New -  RetroDECK system folders 
 
