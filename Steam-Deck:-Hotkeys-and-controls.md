@@ -152,7 +152,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |             | 
 | Fullscreen Toggle       |   `Ctrl + Enter`     |`Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
 | Fullscreen Off          |   `CTRL + N`         |       `Cemu`                |            |
-| Restart / Reset         |   `CTRL + R`         |                      |            |
+| Restart / Reset         |   `CTRL + R`         |RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                                   |            |
 | Escape                  |   `ESC`              |       `PPSSPP`              |            |
 
 ## State
