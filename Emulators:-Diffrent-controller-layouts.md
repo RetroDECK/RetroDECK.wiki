@@ -13,6 +13,10 @@ You can enable a mode that switches the Y-X and A-B buttons for supported Emulat
 | Right             |  `B`   |
 | Bottom            |  `A`   |
 
+
+**Example:**<br>
+So if you are emulating a Nintendo game that calls for the button B to be pressed it corresponds to the right button.
+
 ### Nintendo Layout
 You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
@@ -43,4 +47,4 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 | Bottom            |  `Cross`    |
 
 **Example:**<br>
-So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button.
+So if you are emulating a PlayStation game that calls for the button Square to be pressed it corresponds to the right button.
