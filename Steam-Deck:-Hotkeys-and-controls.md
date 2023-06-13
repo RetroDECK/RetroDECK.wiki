@@ -85,25 +85,21 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
 | Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            |     
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
-| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
-| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |       `Cemu`               |            | 
+| Fullscreen Toggle      |   `HK + X`          |   `CTRL + ENTER`      | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
+| Fullscreen Off         |   `HK + Y`          |   `CTRL + O`          |       `Cemu`               |            | 
 | Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`|                    |            |          
 | Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`|                      |            | 
 | Load State              |  `HK + L1`          |   `CTRL + A`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`                          |            | 
 | Save State              |  `HK + R1`          |   `CTRL + S`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`                        |            | 
 | Rewind                  |  `HK + L2`          |   `CTRL + -`          | `RetroArch` `Duckstation`                     |            | 
 | Fast forward            |  `HK + R2`          |   `CTRL + +`          |  `RetroArch` `Duckstation` `MelonDS` `PCSX2`                                  |            | 
-| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
+| Swap Screens         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                        |            | 
 | Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                                   |            | 
-| Escape   ***               |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
+| Escape   *               |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
 
 
-_* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
-
-_** Swap Screens in dual screen emulators._
-
-_*** PPSSPP right now has a bug regarding hotkeys in their flatpak version so ESC is Open Menu._
+_* PPSSPP right now has a bug regarding hotkeys in their flatpak version so ESC is Open Menu._
 
 ### RetroArch: Additional Hotkeys
 
