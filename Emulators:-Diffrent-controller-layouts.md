@@ -1,12 +1,9 @@
-# General information 
+# Different controller layouts in games
 
-[I see SA refereed in documentation about emulators what does it mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs%3A-Frequently-asked-questions#i-see-sa-refereed-in-documentation-about-emulators-what-does-it-mean)
-## Different controller layouts in games
+## XBOX layout
+Many devices like the `Steam Deck` uses the XBOX layout
 
-### Xbox layout - Steam Deck 
-The Steam Deck uses the Xbox button layout as it's physical buttons.
-
-**Steam Deck/Xbox button layout:**<br>
+**XBOX button layout:**<br>
 
 | Button Placement  | Button |
 | :---              | :---:  |
@@ -30,7 +27,7 @@ Nintendo systems uses the Nintendo layout in game where both the Y-X and A-B but
 
 
 **Example:**<br>
-So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button on the Steam Deck so button B.
+So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button.
 
 
 ### Sony PlayStation Layout
@@ -45,9 +42,4 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 | Bottom            |  `Cross`    |
 
 **Example:**<br>
-So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
-
-# Steam Deck Controller Guide - A Visual Introduction
-If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
-[Steam Deck Controller Guide - A Visual Introduction](https://steamcommunity.com/sharedfiles/filedetails/?id=2804823261)
-
+So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button.
