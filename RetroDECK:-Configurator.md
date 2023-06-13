@@ -145,7 +145,7 @@ Resets the entirety of RetroDECK.
 ⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS! ⚠️
 
 ## RetroDECK: About
-This menu is information about RetroDECK
+This menu contains information about RetroDECK
 
 ### Version history
 Displays the changelogs
