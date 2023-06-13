@@ -32,7 +32,7 @@ So if you are emulating a Nintendo game that calls for the button B to be presse
 **Example:**<br>
 So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button.
 
-## Configurator Switch Mode
+## Configurator Switch Y-X and A-B
 You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
 ## Sony PlayStation Layout
