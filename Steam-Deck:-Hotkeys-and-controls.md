@@ -87,12 +87,12 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
 | Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |       `Cemu`               |            | 
-| Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          |                      |            |          
-| Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          |                      |            | 
-| Load State              |  `HK + L1`          |   `CTRL + A`          |                      |            | 
-| Save State              |  `HK + R1`          |   `CTRL + S`          |                      |            | 
-| Rewind                  |  `HK + L2`          |   `CTRL + -`          |                      |            | 
-| Fast forward            |  `HK + R2`          |   `CTRL + +`          |                      |            | 
+| Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`|                    |            |          
+| Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`|                      |            | 
+| Load State              |  `HK + L1`          |   `CTRL + A`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`                          |            | 
+| Save State              |  `HK + R1`          |   `CTRL + S`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`                        |            | 
+| Rewind                  |  `HK + L2`          |   `CTRL + -`          | `RetroArch` `Duckstation`                     |            | 
+| Fast forward            |  `HK + R2`          |   `CTRL + +`          |  `RetroArch` `Duckstation` `MelonDS` `PCSX2`                                  |            | 
 | Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |                      |            | 
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          |                      |            | 
 | Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |                      |            | 
