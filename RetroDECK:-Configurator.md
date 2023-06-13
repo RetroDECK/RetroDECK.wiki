@@ -144,11 +144,11 @@ Resets the entirety of RetroDECK.
 
 ⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS! ⚠️
 
-## RetroDECK: About
+# RetroDECK: About
 This menu contains information about RetroDECK
 
-### Version history
+## Version history
 Displays the changelogs
 
-### Credits
+## Credits
 Displays the credits
