@@ -83,8 +83,11 @@ What follows is a list of hotkeys:
 `Emulator Support` Shows what emulators support the command. <br>
 `Comment` Just extra comments. <br>
 
-**NOTE:**
-The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
+### The hotkey button 
+The `HK` or `hotkey button` on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
+
+**Example:**
+You want to do the `Pause / Resume` you press and hold either `L4` or `R4` and press `A`
 
 | Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
