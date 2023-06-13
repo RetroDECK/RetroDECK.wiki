@@ -173,11 +173,11 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 | :---                    | :---:                |       :---:           |  :---:     |  
 | Fastforward             |   `Ctrl + +`         | `RetroArch` `Duckstation` `MelonDS` `PCSX2`                       |            | 
 | Rewind                  |   `CTRL + -`         |  `RetroArch` `Duckstation`                     |            |
-| Increase Emulation Speed|   `CTRL + 1`         |                       |            |
-| Decrease Emulation Speed|   `CTRL + 2`         |                       |            |
-| Reset Emulation Speed   |   `CTRL + 3`         |                       |            |
-| Disable Emulation Speed Limit  |   `CTRL + 0`  |                       |            |
-| Frame limit On/Off     |   `CTRL + Z`          |                       |            |
+| Increase Emulation Speed|   `CTRL + 1`         | `Citra` `Dolphin/Primehack` `Duckstation`  `PCSX2`                       |            |
+| Decrease Emulation Speed|   `CTRL + 2`         |`Citra` `Dolphin/Primehack` `Duckstation`  `PCSX2`                        |            |
+| Reset Emulation Speed   |   `CTRL + 3`         | `Duckstation`                      |            |
+| Disable Emulation Speed Limit  |   `CTRL + 0`  |`Dolphin/Primehack`                       |            |
+| Frame limit On/Off     |   `CTRL + Z`          | `PCSX2` `RPCS3`  `Yuzu`                       |            |
 
 
 ## Display / Graphics
