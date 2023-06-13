@@ -190,9 +190,9 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 | :---                             | :---:            |       :---:           |  :---:     |
 | Fullscreen Toggle                |   `Ctrl + Enter` | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            |
 | Fullscreen Off                   |   `CTRL + N`     |      `Cemu`                  |            |
-| Increase Resolution / Upscale    |   `Ctrl + U`     |  `Dolphin/Primehack` `Duckstation` `PCSX2`                    |            |
-| Decrease Resolution / Upscale    |   `Ctrl + Y`     | `Dolphin/Primehack` `Duckstation` `PCSX2`                         |            |
-| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    |  `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            |
+| Increase Resolution / Upscale    |   `Ctrl + U`     |  `Dolphin/Primehack` `Duckstation` `PCSX2`    |            |
+| Decrease Resolution / Upscale    |   `Ctrl + Y`     | `Dolphin/Primehack` `Duckstation` `PCSX2`     |            |
+| Change Widescreen / Aspect Ratio |   `Ctrl + W`     |  `Dolphin/Primehack` `Duckstation` `PCSX2`    |            |
 | Swap Screens                     |   `Ctrl + Tab`   |`Citra` `MelonDS`  `Cemu`                        |    |
 | Change Dual Screens Layout       |   `Ctrl + L`     |   `Citra`|                    |        |
 
