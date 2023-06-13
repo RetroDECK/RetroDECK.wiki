@@ -96,7 +96,7 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                        |            | 
 | Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                                   |            | 
-| Escape                  |  `HK + R3`          |   `ESC`               |                      |            | 
+| Escape                  |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
@@ -153,7 +153,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Fullscreen Toggle       |   `Ctrl + Enter`     |`Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
 | Fullscreen Off          |   `CTRL + N`         |       `Cemu`                |            |
 | Restart / Reset         |   `CTRL + R`         |                      |            |
-| Escape                  |   `ESC`              |                      |            |
+| Escape                  |   `ESC`              |       `PPSSPP`              |            |
 
 ## State
 The `State Menu` is the menu where you handle anything to do with saving and loading states. 
@@ -212,12 +212,12 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | Video Recording On/Off  |   `Ctrl + V`         |                       |            | 
 
 ## Steam Deck
-The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
+The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1. Some of these could also be useful inside the various PC emulation emulators. 
 
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |     
-| Escape                  |   `ESC`              |                       |            | 
+| Escape                  |   `ESC`              |     `PPSSPP`          |            | 
 | Tab                     |   `Tab`              |                       |            | 
 | Alt + F4                |   `Alt + F4`         |                       |            | 
 | F1                      |   `F1`               |                       |            | 
