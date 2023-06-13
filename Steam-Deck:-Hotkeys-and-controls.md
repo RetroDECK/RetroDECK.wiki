@@ -107,8 +107,8 @@ These hotkeys also work for RetroArch and are built in.
 
 | Command                 | Button / Combination     | Emulator Support     |    Comment |
 | :---                    | :---:                    |       :---:          |  :---:     | 
-| Open Menu               |  `L3 + R3`               |                      |            | 
-| Exit Emulator           |  `START + SELECT`        |                      |            | 
+| Open Menu               |  `L3 + R3`               |      `RetroArch`     |            | 
+| Exit Emulator           |  `START + SELECT`        |     `RetroArch`      |            | 
 
 
 
@@ -118,7 +118,7 @@ This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 
 | Command                 | Button / Combination     | Emulator Support     |    Comment |
 | :---                    | :---:                    |       :---:          |  :---:     |  
-| Insert Credit           |  `Select`                |                      |            | 
+| Insert Credit           |  `Select`                |     `RetroArch`      |            | 
 
 
 # Steam Deck - Radial Menu System
