@@ -144,7 +144,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |
 | :---                    | :---:                |       :---:          |  :---:     |    
 | Exit Emulator           |   `Ctrl + Q`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                     |            | 
-| Open Menu               |   `Ctrl + M`         |  RetroArch` `Duckstation` `PCSX2`  `Yuzu`                       |            | 
+| Open Menu               |   `Ctrl + M`         |  `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                       |            | 
 | Swap Screens            |   `Ctrl + Tab`       |  `Citra` `MelonDS`  `Cemu`                     |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
 | Save State              |   `Ctrl + S`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
@@ -202,7 +202,7 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |    
 | Exit Emulator           |   `Ctrl + Q`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
-| Open Menu               |   `Ctrl + M`         | RetroArch` `Duckstation` `PCSX2`  `Yuzu`                         |            | 
+| Open Menu               |   `Ctrl + M`         | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                         |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Restart / Reset         |   `CTRL + R`         |                       |            |
 | Change Disc / Next Disc |   `CTRL + D`         |                       |            |
