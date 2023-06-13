@@ -97,7 +97,7 @@ Opens Yuzu
 
 # RetroDECK: Tools
 
-## Move files
+## Tool: Move files
 
 This option lets you choose the installation path of the RetroDECK folder that handles ROMS,Saves, BIOS etc... to a new location.
 You get the following three options.
@@ -106,11 +106,18 @@ You get the following three options.
 `SD CARD` - Moves the folder to the SD CARD <br>
 `Custom Location` - Choose where you want the RetroDECK folder to be.<br>
 
-## Compress games
-This options enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
+## Tool: Compress games
+This option enables you to compress disc based game image files `.gdi` `.iso` `.bin` `.cue` to the less space demanding `.chd` format.
 You can choose either a single game or many. 
 
+## Install: RetroDECK SD Controller Profile
+This option installs the Steam Deck controller profile to RetroDECK it also resets all emulators configurations to input the correct bindings. 
 
+## Install: PS3 Firmware
+This option downloads and installs the latest PS3 firmware. You will have to press OK to install it. 
+
+## RetroDECK: Change update settings
+This option lets you turn on or off automatic updates on launch.
 
 # RetroDECK: Troubleshooting
 
