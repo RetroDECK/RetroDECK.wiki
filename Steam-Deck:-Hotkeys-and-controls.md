@@ -80,6 +80,8 @@ What follows is a list of hotkeys:
 `Command` Shows what the hotkey does. <br>
 `Button / Combination` Shows the input you need to make to trigger the command. <br>
 `Keyboard Command` Shows what is being sent to the emulator. <br>
+`Emulator Support` Shows what emulators support the command. <br>
+`Comments`Just extra comments. <br>
 
 **NOTE:**
 The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
