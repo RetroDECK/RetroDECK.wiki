@@ -81,22 +81,22 @@ What follows is a list of hotkeys:
 **NOTE:**
 The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
 
-| Command                 | Button / Combination     | Keyboard Command      |     
-| :---                    | :---:                    | :---:                 |     
-| Pause / Resume          |   `HK + A`          |   `CTRL + P`          |    
-| Take Screenshot         |   `HK + B`          |   `CTRL + X`          |
-| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |
-| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |
-| Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          |         
-| Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          |
-| Load State              |  `HK + L1`          |   `CTRL + A`          |
-| Save State              |  `HK + R1`          |   `CTRL + S`          |
-| Rewind                  |  `HK + L2`          |   `CTRL + -`          |
-| Fast forward            |  `HK + R2`          |   `CTRL + +`          |
-| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |
-| Open Menu               |  `HK + Select`      |   `CTRL + M`          |
-| Exit Emulator           |  `HK + Start`       |   `CTRL + Q`        |
-| Escape                  |  `HK + R3`          |   `ESC`               |
+| Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
+| :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
+| Pause / Resume          |   `HK + A`          |   `CTRL + P`          |                      |            |     
+| Take Screenshot         |   `HK + B`          |   `CTRL + X`          |                      |            | 
+| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |                      |            | 
+| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |                      |            | 
+| Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          |                      |            |          
+| Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          |                      |            | 
+| Load State              |  `HK + L1`          |   `CTRL + A`          |                      |            | 
+| Save State              |  `HK + R1`          |   `CTRL + S`          |                      |            | 
+| Rewind                  |  `HK + L2`          |   `CTRL + -`          |                      |            | 
+| Fast forward            |  `HK + R2`          |   `CTRL + +`          |                      |            | 
+| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |                      |            | 
+| Open Menu               |  `HK + Select`      |   `CTRL + M`          |                      |            | 
+| Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |                      |            | 
+| Escape                  |  `HK + R3`          |   `ESC`               |                      |            | 
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
@@ -108,10 +108,10 @@ _** Swap Screens in dual screen emulators._
 
 These hotkeys also work for RetroArch and are built in.
 
-| Command                 | Button / Combination     |
-| :---                    | :---:                    |
-| Open Menu               |  `L3 + R3`               |
-| Exit Emulator           |  `START + SELECT`        |
+| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| :---                    | :---:                    |       :---:          |  :---:     | 
+| Open Menu               |  `L3 + R3`               |                      |            | 
+| Exit Emulator           |  `START + SELECT`        |                      |            | 
 
 
 
@@ -119,9 +119,9 @@ These hotkeys also work for RetroArch and are built in.
 
 This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 
-| Command                 | Button / Combination     |
-| :---                    | :---:                    |
-| Insert Credit           |  `Select`                |
+| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| :---                    | :---:                    |       :---:          |  :---:     |  
+| Insert Credit           |  `Select`                |                      |            | 
 
 
 # Steam Deck - Radial Menu System
@@ -141,89 +141,89 @@ The `Main Menu` gives you access to all the menus bellow.
 ## Quick
 The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It features "best of" options from other menus.
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Exit Emulator           |   `Ctrl + Q`         | 
-| Open Menu               |   `Ctrl + M`         | 
-| Swap Screens            |   `Ctrl + Tab`       | 
-| Take Screenshot         |   `Ctrl + X`         | 
-| Save State              |   `Ctrl + S`         | 
-| Load State              |   `Ctrl + A`         | 
-| Pause / Resume          |   `Ctrl + A`         | 
-| Fullscreen Toggle       |   `Ctrl + Enter`     | 
-| Fullscreen Off          |   `CTRL + N`         |
-| Restart / Reset         |   `CTRL + R`         |
-| Escape                  |   `ESC`              |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |
+| :---                    | :---:                |       :---:          |  :---:     |    
+| Exit Emulator           |   `Ctrl + Q`         |                      |            | 
+| Open Menu               |   `Ctrl + M`         |                      |            | 
+| Swap Screens            |   `Ctrl + Tab`       |                      |            | 
+| Take Screenshot         |   `Ctrl + X`         |                      |            | 
+| Save State              |   `Ctrl + S`         |                      |            | 
+| Load State              |   `Ctrl + A`         |                      |            | 
+| Pause / Resume          |   `Ctrl + A`         |                      |            | 
+| Fullscreen Toggle       |   `Ctrl + Enter`     |                      |            | 
+| Fullscreen Off          |   `CTRL + N`         |                      |            |
+| Restart / Reset         |   `CTRL + R`         |                      |            |
+| Escape                  |   `ESC`              |                      |            |
 
 ## State
 The `State Menu` is the menu where you handle anything to do with saving and loading states. 
 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Previous State          |   `Ctrl + J`         | 
-| Next State              |   `Ctrl + K`         | 
-| Save State              |   `Ctrl + S`         | 
-| Load State              |   `Ctrl + A`         | 
-| Undo Load State         |   `Ctrl + 8`         | 
-| Undo Save State         |   `Ctrl + 9`         | 
+| Radial Button           | Keyboard Command     | Emulator Support     |    Comment |  
+| :---                    | :---:                |       :---:          |  :---:     |      
+| Previous State          |   `Ctrl + J`         |                      |            | 
+| Next State              |   `Ctrl + K`         |                      |            | 
+| Save State              |   `Ctrl + S`         |                      |            | 
+| Load State              |   `Ctrl + A`         |                      |            | 
+| Undo Load State         |   `Ctrl + 8`         |                      |            | 
+| Undo Save State         |   `Ctrl + 9`         |                      |            | 
 
 
 ## Speed / Frames
 The `Speed / Frames Menu` is where you find anything related to: emulation speed, frame limits, fast forwarding and rewinding. 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Fastforward             |   `Ctrl + +`         | 
-| Rewind                  |   `CTRL + -`         |
-| Increase Emulation Speed|   `CTRL + 1`         |
-| Decrease Emulation Speed|   `CTRL + 2`         |
-| Reset Emulation Speed   |   `CTRL + 3`         |
-| Disable Emulation Speed Limit  |   `CTRL + 0`  |
-| Frame limit On/Off     |   `CTRL + Z`          |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |  
+| Fastforward             |   `Ctrl + +`         |                       |            | 
+| Rewind                  |   `CTRL + -`         |                       |            |
+| Increase Emulation Speed|   `CTRL + 1`         |                       |            |
+| Decrease Emulation Speed|   `CTRL + 2`         |                       |            |
+| Reset Emulation Speed   |   `CTRL + 3`         |                       |            |
+| Disable Emulation Speed Limit  |   `CTRL + 0`  |                       |            |
+| Frame limit On/Off     |   `CTRL + Z`          |                       |            |
 
 
 ## Display / Graphics
 The `Display / Graphics Menu` is where you find anything related to: up-scaling/resolution scaling, widescreen or change aspect ratio, fullscreen, swap or change dual screen layout. 
 
-| Radial Button                    | Keyboard Command |   Comment |
-| :---                             | :---:            |    :---:    |
-| Fullscreen Toggle                |   `Ctrl + Enter` | |
-| Fullscreen Off                   |   `CTRL + N`     | |
-| Increase Resolution / Upscale    |   `Ctrl + U`     | |
-| Decrease Resolution / Upscale    |   `Ctrl + Y`     | |
-| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    | |
-| Swap Screens                     |   `Ctrl + Tab`   | Swaps screens in NDS, 3DS and WiiU|
-| Change Dual Screens Layout       |   `Ctrl + L`     | Only Citra-SA, others you have to tweak settings manually|
+| Radial Button                    | Keyboard Command |  Emulator Support     |    Comment |
+| :---                             | :---:            |       :---:           |  :---:     |
+| Fullscreen Toggle                |   `Ctrl + Enter` |                       |            |
+| Fullscreen Off                   |   `CTRL + N`     |                       |            |
+| Increase Resolution / Upscale    |   `Ctrl + U`     |                       |            |
+| Decrease Resolution / Upscale    |   `Ctrl + Y`     |                       |            |
+| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    |                       |            |
+| Swap Screens                     |   `Ctrl + Tab`   |                       |Swaps screens in NDS, 3DS and WiiU|
+| Change Dual Screens Layout       |   `Ctrl + L`     |                       |Only Citra-SA, others you have to tweak settings manually|
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Exit Emulator           |   `Ctrl + Q`         | 
-| Open Menu               |   `Ctrl + M`         | 
-| Take Screenshot         |   `Ctrl + X`         | 
-| Restart / Reset         |   `CTRL + R`         |
-| Change Disc / Next Disc |   `CTRL + D`         |
-| Cheats On/Off           |   `CTRL + C`         |
-| Pause / Resume          |   `Ctrl + A`         | 
-| Turbo On/Off            |   `Ctrl + T`         | 
-| Video Recording On/Off  |   `Ctrl + V`         | 
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |    
+| Exit Emulator           |   `Ctrl + Q`         |                       |            | 
+| Open Menu               |   `Ctrl + M`         |                       |            | 
+| Take Screenshot         |   `Ctrl + X`         |                       |            | 
+| Restart / Reset         |   `CTRL + R`         |                       |            |
+| Change Disc / Next Disc |   `CTRL + D`         |                       |            |
+| Cheats On/Off           |   `CTRL + C`         |                       |            |
+| Pause / Resume          |   `Ctrl + A`         |                       |            | 
+| Turbo On/Off            |   `Ctrl + T`         |                       |            | 
+| Video Recording On/Off  |   `Ctrl + V`         |                       |            | 
 
 ## Steam Deck
 The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1.
 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Escape                  |   `ESC`              |
-| Tab                     |   `Tab`              |
-| Alt + F4                |   `Alt + F4`         |
-| F1                      |   `F1`               |
-| Enter                   |   `Enter`            |
-| Take Steam Screenshot   |   `none`             |
-| Show Steam Deck Keyboard|   `none`             |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |     
+| Escape                  |   `ESC`              |                       |            | 
+| Tab                     |   `Tab`              |                       |            | 
+| Alt + F4                |   `Alt + F4`         |                       |            | 
+| F1                      |   `F1`               |                       |            | 
+| Enter                   |   `Enter`            |                       |            | 
+| Take Steam Screenshot   |   `none`             |                       |            | 
+| Show Steam Deck Keyboard|   `none`             |                       |            | 
 
 
 ## Specific
@@ -233,66 +233,66 @@ The `Specific Menu` or `Specific Emulator Hotkeys Menu` opens up several system/
 ### Switch
 The `Switch Menu` here you find hotkeys related to Switch emulation: Change GPU Accuracy, Change Docked/Undocked Mode, Add/Remove Amiibo
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Change GPU Accuracy     |   `Alt + G`          |
-| Load / Remove Amiibo    |   `Alt + M`          |
-| Docked / Undocked Mode  |   `Alt + D`          |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |    
+| :---                    | :---:                |       :---:           |  :---:     |     
+| Change GPU Accuracy     |   `Alt + G`          |                       |            | 
+| Load / Remove Amiibo    |   `Alt + M`          |                       |            | 
+| Docked / Undocked Mode  |   `Alt + D`          |                       |            | 
 
 ### MAME
 The `MAME Menu` here find hotkeys related to the MAME standalone emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Service Mode            |   `Alt + 0`          |
-| Service Button 1        |   `Alt + 1`          |
-| Service Button 2        |   `Alt + 2`          |
-| Service Button 3        |   `Alt + 3`          |
-| Service Button 4        |   `Alt + 4`          |
-| Insert Bill / Note      |   `Alt + 5`          |
-| Tilt                    |   `Alt + 6`          |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |     
+| Service Mode            |   `Alt + 0`          |                       |            | 
+| Service Button 1        |   `Alt + 1`          |                       |            | 
+| Service Button 2        |   `Alt + 2`          |                       |            | 
+| Service Button 3        |   `Alt + 3`          |                       |            | 
+| Service Button 4        |   `Alt + 4`          |                       |            | 
+| Insert Bill / Note      |   `Alt + 5`          |                       |            | 
+| Tilt                    |   `Alt + 6`          |                       |            | 
 
 ### RetroArch
 The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Next Cheat              |   `Ctrl + G`         |
-| Previous Cheat          |   `Ctrl + F`         |
-| Cheats On/Off           |   `Ctrl + C`         |
-| AI Service On/Off       |   `Ctrl + I`         |
-| Netplay Host On/Off     |   `Ctrl + H`         |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |     
+| Next Cheat              |   `Ctrl + G`         |                       |            | 
+| Previous Cheat          |   `Ctrl + F`         |                       |            | 
+| Cheats On/Off           |   `Ctrl + C`         |                       |            | 
+| AI Service On/Off       |   `Ctrl + I`         |                       |            | 
+| Netplay Host On/Off     |   `Ctrl + H`         |                       |            | 
 
 ### Gamecube / Wii
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
 
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Golf Mode On/Off        |   `Alt + H`          |
-| Freelook Mode On/Off    |   `Alt + F`          |
-| Freelook Mode Reset     |   `Alt + R`          |
-| Wii Sync Button         |   `Alt + W`          |
-| Wiimote Upright         |   `Alt + Z`          |
-| Wiimote Sideways        |   `Alt + X`          |
+| Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
+| :---                    | :---:                |       :---:           |  :---:     |     
+| Golf Mode On/Off        |   `Alt + H`          |                       |            | 
+| Freelook Mode On/Off    |   `Alt + F`          |                       |            | 
+| Freelook Mode Reset     |   `Alt + R`          |                       |            | 
+| Wii Sync Button         |   `Alt + W`          |                       |            | 
+| Wiimote Upright         |   `Alt + Z`          |                       |            | 
+| Wiimote Sideways        |   `Alt + X`          |                       |            | 
 
 
 ### NDS 
 The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator: Send Close/Open Lid, Send Play Microphone and Sunlight + / -.
 
 
-| Radial Button           | Keyboard Command     |
-| :---                    | :---:                | 
-| Sunlight +              |   `Alt + +`          | 
-| Sunlight -              |   `Alt + -`          | 
-| Play Microphone         |   `Alt + P`          | 
-| Close/Open Lid          |   `Alt + L`          | 
+| Radial Button           | Keyboard Command     | Emulator Support     |    Comment |  
+| :---                    | :---:                |      :---:           |  :---:     |
+| Sunlight +              |   `Alt + +`          |                      |            | 
+| Sunlight -              |   `Alt + -`          |                      |            | 
+| Play Microphone         |   `Alt + P`          |                      |            | 
+| Close/Open Lid          |   `Alt + L`          |                      |            | 
 
 ### 3DS 
 The `3DS Menu` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
 
-| Radial Button           | Keyboard Command     |   
-| :---                    | :---:                |    
-| Load Amiibo             |   `Alt + M`          |
-| Remove Amiibo           |   `Alt + N`          |
+| Radial Button           | Keyboard Command     | Emulator Support     |    Comment |     
+| :---                    | :---:                |      :---:           |  :---:     |    
+| Load Amiibo             |   `Alt + M`          |                      |            | 
+| Remove Amiibo           |   `Alt + N`          |                      |            | 
