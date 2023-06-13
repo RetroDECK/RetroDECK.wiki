@@ -143,3 +143,12 @@ Resets all the emulators at once
 Resets the entirety of RetroDECK.
 
 ⚠️ WARNING! BACK UP YOUR DATA BEFORE RUNNING THIS! ⚠️
+
+## RetroDECK: About
+This menu is some information about RetroDECK
+
+### Version history
+Displays the changelogs
+
+### Credits
+Displays the credits
