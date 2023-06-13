@@ -96,13 +96,14 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                        |            | 
 | Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                                   |            | 
-| Escape                  |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
+| Escape   ***               |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
 
 
 _* Some Emulators have a Fullscreen toggle while others have separate inputs.<br>_
 
 _** Swap Screens in dual screen emulators._
 
+_*** PPSSPP right now has a bug regarding hotkeys in their flatpak version so ESC is Open Menu._
 
 ### RetroArch: Additional Hotkeys
 
