@@ -56,7 +56,10 @@ If you are looking for a general guide on how to use the Steam Deck controls bey
 # RetroDECK Hotkeys:
 
 ## Information
-Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. If you are unsure how to install the controller layout please check Step 3 on the guide at the wiki page. <br>[[Steam Deck: Installation and updates]]
+Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. 
+- Add the Official Layout under `Controller Settings` -> `Controller Layouts` -> `Templates` in the Steam Deck called `RetroDECK: Official Layout` with a version number and apply 
+
+Read more on  <br>[[Steam Deck: Installation and updates]]
 
 ## Everything is customizable
 You are free to rebind the keys as you see fit in the RetroDECK: Official Layout profile and make your own to better suit your needs. <br>
