@@ -4,7 +4,6 @@
 Many devices like the `Steam Deck` uses the XBOX layout
 
 **XBOX button layout:**<br>
-You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
 | Button Placement  | Button |
 | :---              | :---:  |
@@ -18,7 +17,6 @@ You can enable a mode that switches the Y-X and A-B buttons for supported Emulat
 So if you are emulating a Nintendo game that calls for the button B to be pressed it corresponds to the right button.
 
 ### Nintendo Layout
-You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
 <br>
 
@@ -34,8 +32,10 @@ You can enable a mode that switches the Y-X and A-B buttons for supported Emulat
 **Example:**<br>
 So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button.
 
+## Configurator Switch Mode
+You can enable a mode that switches the Y-X and A-B buttons for supported Emulators inside the `RetroDECK Configurator`. 
 
-### Sony PlayStation Layout
+## Sony PlayStation Layout
 The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 
 **Sony PlayStation - button layout:**<br>
