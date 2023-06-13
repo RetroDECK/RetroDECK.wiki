@@ -39,7 +39,7 @@ Enables or disables ask to exit prompts in all supported emulators and cores.
 Note: If you disable this, the emulators will directly exit. 
 
 ## RetroArch: Presets & Settings
-In this menu you will find presets and settings for RetroArch
+In this menu you will find presets and settings for RetroArch.
 
 ### Borders: Enable/Disable
 
@@ -50,10 +50,13 @@ Enable / Disable borders across the RetroArch cores you choose.
 Enable / Disable rewind across all  of RetroArch (this may impact performance on some more demanding systems).
 
 ## Wii & Gamecube: Presets & Settings
-In this menu you will find presets and settings for Dolphin and Primehack
+In this menu you will find presets and settings for Dolphin and Primehack.
 
+### Dolphin Textures: Universal Dynamic Input
+Enable / Disable Venomalias's Universal Dynamic Input Texture for Dolphin.
 
-
+### Primehack Textures: Universal Dynamic Input
+Enable / Disable Venomalias's Universal Dynamic Input Texture for Primehack.
 
 # Open Emulator
 Here you launch and configure each emulators settings, the option you choose will open that emulators GUI. For documentation on how to change the settings of each emulators settings please check the website of each emulator.
