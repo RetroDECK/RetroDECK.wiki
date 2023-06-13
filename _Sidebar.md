@@ -10,6 +10,7 @@
 - [[How to: Manage your games]]
 - [[Emulators: What's included?]]
 - [[Emulators: BIOS and Firmware]]
+- [[Emulators: Diffrent controller layouts]]
 - [[Emulators: Supported folders and files]]
 - [[EmulationStation DE: Themes]]
 
