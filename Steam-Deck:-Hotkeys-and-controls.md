@@ -131,7 +131,7 @@ This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
 `Radial Button` Shows what the hotkey does. <br>
-`Keyboard Command` Shows what is being sent to the emulator. 
+`Keyboard Command` Shows what is being sent to the emulator.<br> 
 `Emulator Support` Shows what emulators support the command. <br>
 `Comments` Just extra comments. <br>
 
