@@ -84,9 +84,9 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
 | Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            |     
-| Take Screenshot         |   `HK + B`          |   `CTRL + X`          |                      |            | 
-| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |                      |            | 
-| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |                      |            | 
+| Take Screenshot         |   `HK + B`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
+| Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
+| Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |       `Cemu`               |            | 
 | Previous State Slot     |  `HK + D-Pad Left`  |   `CTRL + J`          |                      |            |          
 | Next State Slot         |  `HK + D-Pad Right` |   `CTRL + K`          |                      |            | 
 | Load State              |  `HK + L1`          |   `CTRL + A`          |                      |            | 
@@ -146,7 +146,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Exit Emulator           |   `Ctrl + Q`         |                      |            | 
 | Open Menu               |   `Ctrl + M`         |                      |            | 
 | Swap Screens            |   `Ctrl + Tab`       |                      |            | 
-| Take Screenshot         |   `Ctrl + X`         |                      |            | 
+| Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
 | Save State              |   `Ctrl + S`         |                      |            | 
 | Load State              |   `Ctrl + A`         |                      |            | 
 | Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |             | 
@@ -203,7 +203,7 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | :---                    | :---:                |       :---:           |  :---:     |    
 | Exit Emulator           |   `Ctrl + Q`         |                       |            | 
 | Open Menu               |   `Ctrl + M`         |                       |            | 
-| Take Screenshot         |   `Ctrl + X`         |                       |            | 
+| Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Restart / Reset         |   `CTRL + R`         |                       |            |
 | Change Disc / Next Disc |   `CTRL + D`         |                       |            |
 | Cheats On/Off           |   `CTRL + C`         |                       |            |
