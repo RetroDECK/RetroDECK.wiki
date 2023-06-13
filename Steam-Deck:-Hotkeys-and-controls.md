@@ -93,9 +93,9 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 | Save State              |  `HK + R1`          |   `CTRL + S`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`                        |            | 
 | Rewind                  |  `HK + L2`          |   `CTRL + -`          | `RetroArch` `Duckstation`                     |            | 
 | Fast forward            |  `HK + R2`          |   `CTRL + +`          |  `RetroArch` `Duckstation` `MelonDS` `PCSX2`                                  |            | 
-| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |                      |            | 
-| Open Menu               |  `HK + Select`      |   `CTRL + M`          |                      |            | 
-| Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |                      |            | 
+| Swap Screens **         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
+| Open Menu               |  `HK + Select`      |   `CTRL + M`          | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                        |            | 
+| Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                                   |            | 
 | Escape                  |  `HK + R3`          |   `ESC`               |                      |            | 
 
 
@@ -143,15 +143,15 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |
 | :---                    | :---:                |       :---:          |  :---:     |    
-| Exit Emulator           |   `Ctrl + Q`         |                      |            | 
-| Open Menu               |   `Ctrl + M`         |                      |            | 
-| Swap Screens            |   `Ctrl + Tab`       |                      |            | 
+| Exit Emulator           |   `Ctrl + Q`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                     |            | 
+| Open Menu               |   `Ctrl + M`         |  RetroArch` `Duckstation` `PCSX2`  `Yuzu`                       |            | 
+| Swap Screens            |   `Ctrl + Tab`       |  `Citra` `MelonDS`  `Cemu`                     |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`           |            | 
-| Save State              |   `Ctrl + S`         |                      |            | 
-| Load State              |   `Ctrl + A`         |                      |            | 
+| Save State              |   `Ctrl + S`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
+| Load State              |   `Ctrl + A`         | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                     |            | 
 | Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |             | 
-| Fullscreen Toggle       |   `Ctrl + Enter`     |                      |            | 
-| Fullscreen Off          |   `CTRL + N`         |                      |            |
+| Fullscreen Toggle       |   `Ctrl + Enter`     |`Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
+| Fullscreen Off          |   `CTRL + N`         |       `Cemu`                |            |
 | Restart / Reset         |   `CTRL + R`         |                      |            |
 | Escape                  |   `ESC`              |                      |            |
 
@@ -161,10 +161,10 @@ The `State Menu` is the menu where you handle anything to do with saving and loa
 
 | Radial Button           | Keyboard Command     | Emulator Support     |    Comment |  
 | :---                    | :---:                |       :---:          |  :---:     |      
-| Previous State          |   `Ctrl + J`         |                      |            | 
-| Next State              |   `Ctrl + K`         |                      |            | 
-| Save State              |   `Ctrl + S`         |                      |            | 
-| Load State              |   `Ctrl + A`         |                      |            | 
+| Previous State          |   `Ctrl + J`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
+| Next State              |   `Ctrl + K`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
+| Save State              |   `Ctrl + S`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
+| Load State              |   `Ctrl + A`         | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                     |            | 
 | Undo Load State         |   `Ctrl + 8`         |                      |            | 
 | Undo Save State         |   `Ctrl + 9`         |                      |            | 
 
@@ -174,8 +174,8 @@ The `Speed / Frames Menu` is where you find anything related to: emulation speed
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |  
-| Fastforward             |   `Ctrl + +`         |                       |            | 
-| Rewind                  |   `CTRL + -`         |                       |            |
+| Fastforward             |   `Ctrl + +`         | `RetroArch` `Duckstation` `MelonDS` `PCSX2`                       |            | 
+| Rewind                  |   `CTRL + -`         |  `RetroArch` `Duckstation`                     |            |
 | Increase Emulation Speed|   `CTRL + 1`         |                       |            |
 | Decrease Emulation Speed|   `CTRL + 2`         |                       |            |
 | Reset Emulation Speed   |   `CTRL + 3`         |                       |            |
@@ -188,21 +188,21 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 
 | Radial Button                    | Keyboard Command |  Emulator Support     |    Comment |
 | :---                             | :---:            |       :---:           |  :---:     |
-| Fullscreen Toggle                |   `Ctrl + Enter` |                       |            |
-| Fullscreen Off                   |   `CTRL + N`     |                       |            |
+| Fullscreen Toggle                |   `Ctrl + Enter` | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            |
+| Fullscreen Off                   |   `CTRL + N`     |      `Cemu`                  |            |
 | Increase Resolution / Upscale    |   `Ctrl + U`     |                       |            |
 | Decrease Resolution / Upscale    |   `Ctrl + Y`     |                       |            |
 | Change Widescreen / Aspect Ratio |   `Ctrl + W`|    |                       |            |
-| Swap Screens                     |   `Ctrl + Tab`   |                       |Swaps screens in NDS, 3DS and WiiU|
-| Change Dual Screens Layout       |   `Ctrl + L`     |                       |Only Citra-SA, others you have to tweak settings manually|
+| Swap Screens                     |   `Ctrl + Tab`   |`Citra` `MelonDS`  `Cemu`                        |    |
+| Change Dual Screens Layout       |   `Ctrl + L`     |   `Citra`|                    |        |
 
 ## General 
 The `General Menu` or `General Emulation Menu` is where you find various global generic emulation hotkeys: Quit/Exit, Restart, Take Screenshot, Change CD, Pause, Turbo Input, Cheats and Video Recording.
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |    
-| Exit Emulator           |   `Ctrl + Q`         |                       |            | 
-| Open Menu               |   `Ctrl + M`         |                       |            | 
+| Exit Emulator           |   `Ctrl + Q`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
+| Open Menu               |   `Ctrl + M`         | RetroArch` `Duckstation` `PCSX2`  `Yuzu`                         |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Restart / Reset         |   `CTRL + R`         |                       |            |
 | Change Disc / Next Disc |   `CTRL + D`         |                       |            |
