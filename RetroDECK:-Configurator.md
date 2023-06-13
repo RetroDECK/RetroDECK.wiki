@@ -121,6 +121,9 @@ This option lets you turn on or off automatic updates on launch.
 
 # RetroDECK: Troubleshooting
 
+## Backup: RetroDECK Userdata 
+Creates backups of the user data folders
+
 ## Check & Verify: Multi-file structure 
 Verifies to the structure of multi disc/file games that uses `.m3u` files. 
 
