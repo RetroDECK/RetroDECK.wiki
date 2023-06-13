@@ -17,7 +17,7 @@ Many devices like the `Steam Deck` uses the XBOX layout
 
 
 **Example:**<br>
-So if you are emulating a Nintendo game that calls for the button B to be pressed it corresponds to the right button.
+So if you are emulating a Nintendo game that calls for the button `B` to be pressed it corresponds to the right button.
 
 ### Nintendo Layout
 
@@ -32,7 +32,7 @@ So if you are emulating a Nintendo game that calls for the button B to be presse
 
 
 **Example:**<br>
-So if you are emulating a Nintendo game that calls for the button A to be pressed it corresponds to the right button.
+So if you are emulating a Nintendo game that calls for the button `A` to be pressed it corresponds to the right button.
 
 
 
@@ -48,4 +48,4 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 | Bottom            |  `Cross`    |
 
 **Example:**<br>
-So if you are emulating a PlayStation game that calls for the button Square to be pressed it corresponds to the right button.
+So if you are emulating a PlayStation game that calls for the button `Square` to be pressed it corresponds to the right button.
