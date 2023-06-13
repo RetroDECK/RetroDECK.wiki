@@ -83,7 +83,7 @@ The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on wha
 
 | Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
-| Pause / Resume          |   `HK + A`          |   `CTRL + P`          |                      |            |     
+| Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            |     
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          |                      |            | 
 | Fullscreen Toggle *     |   `HK + X`          |   `CTRL + ENTER`      |                      |            | 
 | Fullscreen Off *        |   `HK + Y`          |   `CTRL + O`          |                      |            | 
@@ -149,7 +149,7 @@ The `Quick Menu` or `Quick Access Menu` Menu is the most populated menu. It feat
 | Take Screenshot         |   `Ctrl + X`         |                      |            | 
 | Save State              |   `Ctrl + S`         |                      |            | 
 | Load State              |   `Ctrl + A`         |                      |            | 
-| Pause / Resume          |   `Ctrl + A`         |                      |            | 
+| Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |             | 
 | Fullscreen Toggle       |   `Ctrl + Enter`     |                      |            | 
 | Fullscreen Off          |   `CTRL + N`         |                      |            |
 | Restart / Reset         |   `CTRL + R`         |                      |            |
@@ -207,7 +207,7 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | Restart / Reset         |   `CTRL + R`         |                       |            |
 | Change Disc / Next Disc |   `CTRL + D`         |                       |            |
 | Cheats On/Off           |   `CTRL + C`         |                       |            |
-| Pause / Resume          |   `Ctrl + A`         |                       |            | 
+| Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Turbo On/Off            |   `Ctrl + T`         |                       |            | 
 | Video Recording On/Off  |   `Ctrl + V`         |                       |            | 
 
