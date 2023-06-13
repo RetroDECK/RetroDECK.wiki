@@ -41,10 +41,13 @@ Note: If you disable this, the emulators will directly exit.
 ## RetroArch: Presets & Settings
 In this menu you will find presets and settings for RetroArch
 
+### Borders: Enable/Disable
 
-### Change Rewind Settings
+Enable / Disable borders across the RetroArch cores you choose.
 
-Enable / Disable rewind across all of RetroArch (this may impact performance on some more demanding systems).
+### Rewind: Enable/Disable
+
+Enable / Disable rewind across all  of RetroArch (this may impact performance on some more demanding systems).
 
 ## Wii & Gamecube: Presets & Settings
 In this menu you will find presets and settings for Dolphin and Primehack
