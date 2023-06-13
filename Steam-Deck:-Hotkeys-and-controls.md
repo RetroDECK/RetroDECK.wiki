@@ -190,9 +190,9 @@ The `Display / Graphics Menu` is where you find anything related to: up-scaling/
 | :---                             | :---:            |       :---:           |  :---:     |
 | Fullscreen Toggle                |   `Ctrl + Enter` | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                      |            |
 | Fullscreen Off                   |   `CTRL + N`     |      `Cemu`                  |            |
-| Increase Resolution / Upscale    |   `Ctrl + U`     |                       |            |
-| Decrease Resolution / Upscale    |   `Ctrl + Y`     |                       |            |
-| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    |                       |            |
+| Increase Resolution / Upscale    |   `Ctrl + U`     |  `Dolphin/Primehack` `Duckstation` `PCSX2`                    |            |
+| Decrease Resolution / Upscale    |   `Ctrl + Y`     | `Dolphin/Primehack` `Duckstation` `PCSX2`                         |            |
+| Change Widescreen / Aspect Ratio |   `Ctrl + W`|    |  `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            |
 | Swap Screens                     |   `Ctrl + Tab`   |`Citra` `MelonDS`  `Cemu`                        |    |
 | Change Dual Screens Layout       |   `Ctrl + L`     |   `Citra`|                    |        |
 
@@ -205,11 +205,11 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | Open Menu               |   `Ctrl + M`         | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                         |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
 | Restart / Reset         |   `CTRL + R`         |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                                                          |            |
-| Change Disc / Next Disc |   `CTRL + D`         |                       |            |
-| Cheats On/Off           |   `CTRL + C`         |                       |            |
+| Change Disc / Next Disc |   `CTRL + D`         | `RetroArch` `Dolphin/Primehack` `Duckstation`                      |            |
+| Cheats On/Off           |   `CTRL + C`         | `RetroArch` `Duckstation`                     |            |
 | Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
-| Turbo On/Off            |   `Ctrl + T`         |                       |            | 
-| Video Recording On/Off  |   `Ctrl + V`         |                       |            | 
+| Turbo On/Off            |   `Ctrl + T`         | `Duckstation`                       |            | 
+| Video Recording On/Off  |   `Ctrl + V`         |`RetroArch` `Dolphin/Primehack`  `PCSX2` `RPCS3`                       |            | 
 
 ## Steam Deck
 The `Steam Deck Menu` is where you find Steam Deck specific functions and general computer hotkeys: Steam Screenshot, Show Steam Deck Keyboard, Escape, Alt + F4, Tab, Enter and F1. Some of these could also be useful inside the various PC emulation emulators. 
@@ -235,22 +235,24 @@ The `Switch Menu` here you find hotkeys related to Switch emulation: Change GPU 
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |    
 | :---                    | :---:                |       :---:           |  :---:     |     
-| Change GPU Accuracy     |   `Alt + G`          |                       |            | 
-| Load / Remove Amiibo    |   `Alt + M`          |                       |            | 
-| Docked / Undocked Mode  |   `Alt + D`          |                       |            | 
+| Change GPU Accuracy     |   `Alt + G`          |   `Yuzu`              |            | 
+| Load / Remove Amiibo    |   `Alt + M`          |   `Yuzu`              |            | 
+| Docked / Undocked Mode  |   `Alt + D`          |   `Yuzu`              |            | 
 
 ### MAME
 The `MAME Menu` here find hotkeys related to the MAME standalone emulator: Servicemode and buttons 1-4, Insert None Bills (not credits that is Select) and tilt.
 
+**MAME SUPPORT IS NOT IN YET WILL BE IN A LATER UPDATE**
+
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |     
-| Service Mode            |   `Alt + 0`          |                       |            | 
-| Service Button 1        |   `Alt + 1`          |                       |            | 
-| Service Button 2        |   `Alt + 2`          |                       |            | 
-| Service Button 3        |   `Alt + 3`          |                       |            | 
-| Service Button 4        |   `Alt + 4`          |                       |            | 
-| Insert Bill / Note      |   `Alt + 5`          |                       |            | 
-| Tilt                    |   `Alt + 6`          |                       |            | 
+| Service Mode            |   `Alt + 0`          |   `MAME`              |            | 
+| Service Button 1        |   `Alt + 1`          |   `MAME`              |             | 
+| Service Button 2        |   `Alt + 2`          |   `MAME`                    |            | 
+| Service Button 3        |   `Alt + 3`          |   `MAME`                    |            | 
+| Service Button 4        |   `Alt + 4`          |    `MAME`                   |            | 
+| Insert Bill / Note      |   `Alt + 5`          |    `MAME`                  |            | 
+| Tilt                    |   `Alt + 6`          |     `MAME`                  |            | 
 
 ### RetroArch
 The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: RetroArch Cheat Mangement, AI Service and Netplay Host.
@@ -258,11 +260,11 @@ The `RetroArch Menu` here you find hotkeys related to the RetroArch emulator: Re
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |     
-| Next Cheat              |   `Ctrl + G`         |                       |            | 
-| Previous Cheat          |   `Ctrl + F`         |                       |            | 
-| Cheats On/Off           |   `Ctrl + C`         |                       |            | 
-| AI Service On/Off       |   `Ctrl + I`         |                       |            | 
-| Netplay Host On/Off     |   `Ctrl + H`         |                       |            | 
+| Next Cheat              |   `Ctrl + G`         | `RetroArch`                      |            | 
+| Previous Cheat          |   `Ctrl + F`         | `RetroArch`                      |            | 
+| Cheats On/Off           |   `Ctrl + C`         | `RetroArch`                      |            | 
+| AI Service On/Off       |   `Ctrl + I`         | `RetroArch`                      |            | 
+| Netplay Host On/Off     |   `Ctrl + H`         |  `RetroArch`                     |            | 
 
 ### Gamecube / Wii
 The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalone emulator: Golf Mode, Freelook Mode On/Off/Reset, Wii Sync Button and Wii Mote Sideways / Upright. 
@@ -270,12 +272,12 @@ The `Gamecube / Wii Menu` here you find hotkeys related to the Dolphin standalon
 
 | Radial Button           | Keyboard Command     |  Emulator Support     |    Comment |   
 | :---                    | :---:                |       :---:           |  :---:     |     
-| Golf Mode On/Off        |   `Alt + H`          |                       |            | 
-| Freelook Mode On/Off    |   `Alt + F`          |                       |            | 
-| Freelook Mode Reset     |   `Alt + R`          |                       |            | 
-| Wii Sync Button         |   `Alt + W`          |                       |            | 
-| Wiimote Upright         |   `Alt + Z`          |                       |            | 
-| Wiimote Sideways        |   `Alt + X`          |                       |            | 
+| Golf Mode On/Off        |   `Alt + H`          |  `Dolphin/Primehack`                     |            | 
+| Freelook Mode On/Off    |   `Alt + F`          |`Dolphin/Primehack`                       |            | 
+| Freelook Mode Reset     |   `Alt + R`          | `Dolphin/Primehack`                      |            | 
+| Wii Sync Button         |   `Alt + W`          | `Dolphin/Primehack`                      |            | 
+| Wiimote Upright         |   `Alt + Z`          | `Dolphin/Primehack`                      |            | 
+| Wiimote Sideways        |   `Alt + X`          | `Dolphin/Primehack`                      |            | 
 
 
 ### NDS 
@@ -284,15 +286,15 @@ The `NDS Menu` here you find hotkeys related to the MelonDS standalone emulator:
 
 | Radial Button           | Keyboard Command     | Emulator Support     |    Comment |  
 | :---                    | :---:                |      :---:           |  :---:     |
-| Sunlight +              |   `Alt + +`          |                      |            | 
-| Sunlight -              |   `Alt + -`          |                      |            | 
-| Play Microphone         |   `Alt + P`          |                      |            | 
-| Close/Open Lid          |   `Alt + L`          |                      |            | 
+| Sunlight +              |   `Alt + +`          |`MelonDS`                      |            | 
+| Sunlight -              |   `Alt + -`          | `MelonDS`                     |            | 
+| Play Microphone         |   `Alt + P`          |`MelonDS`                      |            | 
+| Close/Open Lid          |   `Alt + L`          | `MelonDS`                       |            | 
 
 ### 3DS 
 The `3DS Menu` here you find hotkeys related to the Citra standalone emulator: Load and Remove Amiibo
 
 | Radial Button           | Keyboard Command     | Emulator Support     |    Comment |     
 | :---                    | :---:                |      :---:           |  :---:     |    
-| Load Amiibo             |   `Alt + M`          |                      |            | 
-| Remove Amiibo           |   `Alt + N`          |                      |            | 
+| Load Amiibo             |   `Alt + M`          |`Citra`               |            | 
+| Remove Amiibo           |   `Alt + N`          |`Citra`               |            | 
