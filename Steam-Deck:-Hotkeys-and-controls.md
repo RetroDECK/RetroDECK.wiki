@@ -87,6 +87,7 @@ What follows is a list of hotkeys:
 The `HK` or `hotkey button` on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
 
 **Example:**
+
 You want to do the command `Pause / Resume`. <br>
 You press and hold either `L4` or `R4` and press `A` to trigger the command.
 
