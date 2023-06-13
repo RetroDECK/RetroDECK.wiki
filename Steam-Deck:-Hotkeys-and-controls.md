@@ -81,7 +81,7 @@ What follows is a list of hotkeys:
 `Button / Combination` Shows the input you need to make to trigger the command. <br>
 `Keyboard Command` Shows what is being sent to the emulator. <br>
 `Emulator Support` Shows what emulators support the command. <br>
-`Comments` Just extra comments. <br>
+`Comment` Just extra comments. <br>
 
 **NOTE:**
 The `HK` button on the Steam Deck is either one of `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
@@ -133,7 +133,7 @@ What follows is a breakdown of the Radial System that you access on the `Left To
 `Radial Button` Shows what the hotkey does. <br>
 `Keyboard Command` Shows what is being sent to the emulator.<br> 
 `Emulator Support` Shows what emulators support the command. <br>
-`Comments` Just extra comments. <br>
+`Comment` Just extra comments. <br>
 
 **NOTE:**
 
