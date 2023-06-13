@@ -162,8 +162,8 @@ The `State Menu` is the menu where you handle anything to do with saving and loa
 | Next State              |   `Ctrl + K`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
 | Save State              |   `Ctrl + S`         |`RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                      |            | 
 | Load State              |   `Ctrl + A`         | `RetroArch` `Dolphin/Primehack` `Duckstation` `PCSX2`                     |            | 
-| Undo Load State         |   `Ctrl + 8`         |                      |            | 
-| Undo Save State         |   `Ctrl + 9`         |                      |            | 
+| Undo Load State         |   `Ctrl + 8`         | `Dolphin/Primehack`                    |            | 
+| Undo Save State         |   `Ctrl + 9`         |  `Dolphin/Primehack` `Duckstation`                   |            | 
 
 
 ## Speed / Frames
@@ -201,7 +201,7 @@ The `General Menu` or `General Emulation Menu` is where you find various global 
 | Exit Emulator           |   `Ctrl + Q`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2` `RPCS3`  `Yuzu`                      |            | 
 | Open Menu               |   `Ctrl + M`         | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                         |            | 
 | Take Screenshot         |   `Ctrl + X`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
-| Restart / Reset         |   `CTRL + R`         |                       |            |
+| Restart / Reset         |   `CTRL + R`         |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`                                                          |            |
 | Change Disc / Next Disc |   `CTRL + D`         |                       |            |
 | Cheats On/Off           |   `CTRL + C`         |                       |            |
 | Pause / Resume          |   `Ctrl + P`         | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            | 
