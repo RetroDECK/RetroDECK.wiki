@@ -18,9 +18,8 @@ So if you are emulating a Nintendo game that calls for the button B to be presse
 
 ### Nintendo Layout
 
-<br>
-
 **Nintendo - button layout:**<br>
+
 | Button Placement  | Button |
 | :---              | :---:  |
 | Top               |  `X`   |
