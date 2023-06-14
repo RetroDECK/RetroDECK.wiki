@@ -78,7 +78,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 
 - The Configurator has a new home inside the ES-DE main menu and thus the tools menu has been removed.  
 - The Configurator also has a .deskop icon for ease of access for both Steam Deck desktop mode and Linux Desktop users. 
-- Added RetroDECK auto updates on launch, this can be disabled from the Configurator this works in Game Mode for the Steam Deck).  
+- Added RetroDECK auto updates on launch, this can be disabled from the Configurator this works in Game Mode for the Steam Deck.  
      
 ## New RetroDECK Configurator features: 
 
@@ -97,7 +97,7 @@ https://github.com/XargonWan/RetroDECK/wiki
 - The Move Folder tool has been greatly expanded 
   - You can now move the entire folder or different folders as you choose. (WARNING! Please do not try to move the data to more exotic locations). 
 - The basic BIOS checker has been removed.  
-- The advanced BIOS checker has been updated to look for over 120+ BIOS. 
+- The BIOS checker has been updated to look for over 120+ BIOS. 
 - RetroAchivements Login: Now logs into all supported emulators/cores at once. 
 - RetroAchivements Logout: Now logs out of all supported emulators/cores at once. 
 - Added RetroAchivements: Hardcore Mode, that lets you toggle hardcore mode for supported emulators/cores with a logged in RetroAchivements account. 
