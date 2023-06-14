@@ -129,7 +129,7 @@ Read more here on how to help us with testing:
 
 https://github.com/XargonWan/RetroDECK/wiki/How-can-I-help-with-testing%3F  
 
-There is also a Q&A on the latest blogpost: 
+There is also a Q&A on the latest blog post: 
 
 https://www.reddit.com/r/RetroDeck/comments/13x8dva/retrodeck_status_update_202306/ 
 
