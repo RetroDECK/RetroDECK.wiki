@@ -53,7 +53,7 @@ So if you are emulating a PlayStation game that calls for the button `Square` to
 
 **Regional differences:**
 
-Depending on the region of your Playstation game the buttons `Circle` and `X` switches the meaning for confirm and cancel. 
+Depending on the region of your Playstation game, the buttons `Circle` and `X` switches the meaning for confirm and cancel. They are still at physical location but it is good to keep in mind if you are used to backing out of menus with a certain button.
 
 **Example:**
 
