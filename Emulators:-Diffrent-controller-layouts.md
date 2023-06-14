@@ -51,7 +51,7 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 
 So if you are emulating a PlayStation game that calls for the button `Square` to be pressed it corresponds to the right button.
 
-**Note:**
+**Regional differences:**
 
 Depending on the region of your Playstation game the buttons `Circle` and `X` has a switches the meaning for confirm and cancel. 
 
