@@ -42,10 +42,18 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 | Top               |  `Triangle` |
 | Left              |  `Square`   |
 | Right             |  `Circle`   |
-| Bottom            |  `Cross`    |
+| Bottom            |  `X`    |
 
 **Example:**<br>
 So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
+
+**Note:**
+
+Depending on the region of your Playstation game the buttons `Circle` and `X` has a switches the meaning for confirm and cancel. 
+
+**Example:**
+
+In the EU/US `X` is confirm while in Japan `X` is cancel.
 
 # Steam Deck Controller Guide - A Visual Introduction
 If you are looking for a general guide on how to use the Steam Deck controls beyond RetroDECK please check this steam community guide:<br>
