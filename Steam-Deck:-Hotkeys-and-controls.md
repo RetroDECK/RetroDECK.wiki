@@ -97,7 +97,7 @@ What follows is a list of hotkeys:
 
 | Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
-| Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2` `RPCS3`  `Yuzu`             |            |     
+| Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2`  `Yuzu`             |            |     
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`   `Yuzu`           |            | 
 | Fullscreen Toggle      |   `HK + X`          |   `CTRL + ENTER`      | `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2`  `Yuzu`             |            | 
 | Fullscreen Off         |   `HK + Y`          |   `CTRL + O`          |       `Cemu`               |            | 
