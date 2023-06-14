@@ -47,7 +47,7 @@ The Sony PlayStation uses it's icon glyphs to represent it's buttons.
 **Example:**<br>
 So if you are emulating a PlayStation game that calls for the button Triangle to be pressed it corresponds to the top button on the Steam Deck so button Y.
 
-**Note:**
+**Regional differences:**
 
 Depending on the region of your Playstation game the buttons `Circle` and `X` has a switches the meaning for confirm and cancel. 
 
