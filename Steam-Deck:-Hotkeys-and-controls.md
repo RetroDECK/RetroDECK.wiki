@@ -74,7 +74,9 @@ The plan is to map as much as we can into the RetroDECK Hotkey System below. We 
 
 ## Known issues
 * `PPSSPP` has a bug in with multi-input hotkeys in their flatpak version, so we did a workaround and bound ESC is Open Menu. This allows you to access all of the emulator features and can quit.
-* `RPCS3` hotkeys/shortcuts do not work and is an issue in RPCS3.
+* `RPCS3` hotkeys/shortcuts do not work and is an issue in RPCS3 and they are a new experimental feature. To exit you have to shut down RPCS3 from the `Switch Window` inside the Steam Deck interface. 
+* `CEMU` has almost no hotkey support.
+* `XEMU` has no hotkey support.
 
 ## Global Hotkeys: Button Combos
 
