@@ -72,6 +72,9 @@ Also note that if you break your controller profile with your tinkering please r
 
 The plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys with the `RetroDECK Framework` (if possible) to be compatible with the system. If a emulators later versions adds better hotkey support we plan to map it towards the same functions bellow for a unified experience across as many emulators as possible.  
 
+## Known issues
+* `PPSSPP` right now has a bug regarding hotkeys in their flatpak version, so as a workaround ESC is Open Menu. This allows you to access all of the emulator features and can quit.
+* `RPCS3` hotkeys/shortcuts do not work and is an issue in RPCS3.
 
 ## Global Hotkeys: Button Combos
 
@@ -110,10 +113,10 @@ What follows is a list of hotkeys:
 | Swap Screens         |  `HK + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
 | Open Menu               |  `HK + Select`      |   `CTRL + M`          | `RetroArch` `Duckstation` `PCSX2`  `Yuzu`                        |            | 
 | Exit Emulator           |  `HK + Start`       |   `CTRL + Q`          |`RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`   `Yuzu`                                   |            | 
-| Escape   *               |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
+| Escape                  |  `HK + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
 
 
-_* PPSSPP right now has a bug regarding hotkeys in their flatpak version so ESC is Open Menu._
+
 
 ### RetroArch: Additional Hotkeys
 
