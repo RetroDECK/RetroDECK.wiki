@@ -17,7 +17,7 @@ Many devices like the `Steam Deck` uses the XBOX layout
 
 
 **Example:**<br>
-So if you are emulating a Nintendo game that calls for the button `B` to be pressed it corresponds to the right button.
+So if you are emulating a Xbox game that calls for the button `B` to be pressed it corresponds to the right button.
 
 ### Nintendo Layout
 
