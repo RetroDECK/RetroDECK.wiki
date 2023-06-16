@@ -11,8 +11,6 @@ Welcome to the **RetroDECK wiki**!
 
 ### This wiki is currently under construction
 
-**Some parts are being rewritten for the next major update and might not be accurate with the current stable version**
-
 # What is RetroDECK?
 RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered application that builds in a variety of emulators and other software that allows you to play your favorite retro (and even not-so-retro) games in a tidy contained flatpak sandbox environment. It's inspired by embedded emulation systems like AmberELEC, EmuELEC, CoreELEC, Lakka, and Batocera.
 
