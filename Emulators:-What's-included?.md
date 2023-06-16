@@ -1,8 +1,7 @@
 # General information
-The goal is to add more emulators/cores over course of the development cycle.<br>
-Please note that RetroDECK is still under development and some emulators might not be configured properly. 
+The goal is to add more emulators and functions over course of the development cycle.
 
-What follows is a list of whats currently included in RetroDECK
+What follows is a list of whats currently included in RetroDECK:
 
 # RetroArch
 RetroDECK ships will all cores under the stable branch of RetroArch.
