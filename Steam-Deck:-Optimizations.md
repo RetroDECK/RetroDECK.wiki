@@ -12,6 +12,7 @@ This increases the VRAM to 4GB in the BIOS, this can give you improvements in ce
 
 ## Setup a sudo password
 This is a requirement for many optimizations and solutions, it also makes your Deck safer.
+It enables you to run commands/applications heighten sudo privileges.
 
 * Go to `Desktop Mode`
 * Open `Konsole` or another `Terminal` 
@@ -20,7 +21,8 @@ This is a requirement for many optimizations and solutions, it also makes your D
 * After you are done you can close the terminal
 
 ### What is sudo?
-Sudo is the systems `superuser` or `administrator` and it enables you to run commands/applications heighten sudo privileges or in the windows world called `run as administrator`. 
+`Sudo` the `su` in `sudo` refers to the `superuser` or `administrator` while the do in `sudo` is just do. 
+The command stands for `superuser do` and in the windows world it is called `run as administrator`. 
 
 
 
