@@ -1,7 +1,7 @@
 # Any other recommended software?
 
 The following software works great with the Steam Deck and might enhance your RetroDECK experience (these are entirely optional to install). 
-
+There is a guide on how to install several of them under [Steam Deck: Optimizations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck%3A-Optimizations). 
 ## CryoUtilities
 Scripts and utilities to improve performance and manage storage on the Steam Deck.
 
