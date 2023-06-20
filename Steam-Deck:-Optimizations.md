@@ -12,6 +12,9 @@ This increases the VRAM to 4GB in the BIOS, this can give you improvements in ce
 
 ## Install CryoUtilities
 This requires that you have set up a sudo password
+
+This will create a 16GB SWAP file that can improve the performance for some emulators. Note that it will take up that extra space on your Steam Deck.
+
 There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=17s)
 
 * Go to `Desktop Mode`
@@ -22,4 +25,5 @@ There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=1
 * After installation is complete you will find a new desktop icon `CryoUtilities`
 * Click on `CryoUtilities`
 * Click on `Recommended Settings`
+* It should now be done
 
