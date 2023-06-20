@@ -23,7 +23,7 @@ It enables you to run commands/applications heighten sudo privileges.
 ### What is sudo?
 **Sudo**
 
-The command stands for `superuser do` and in the windows world it is called `run as administrator`. 
+The command stands for `superuser do` and in the windows world it is called `run as administrator`. <br>
 The su in `sudo` refers to the `superuser` or in the windows called the `administrator` while the do in `sudo` is just do. 
 
 
