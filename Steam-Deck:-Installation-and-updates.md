@@ -18,6 +18,7 @@
 - Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out our other software recommendations [[Steam Deck: Software recommendations]].
+- Check various optional optimizations that can make some emulators run even better [[Steam Deck: Optimizations]].
 
 
 ## Full step by step guide:
@@ -48,6 +49,7 @@
 
 ### Step 4 (Optional): Extras
 - Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- Check various optional optimizations that can make some emulators run even better [[Steam Deck: Optimizations]].
 - Read up on the [[Steam Deck: Hotkeys and controls]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out our other software recommendations [[Steam Deck: Software recommendations]].
