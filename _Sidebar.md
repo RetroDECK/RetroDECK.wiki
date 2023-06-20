@@ -49,6 +49,7 @@
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
 - [[Steam Deck: Hotkeys and controls]]
+- [[Steam Deck: Optimizations]]
 - [[Steam Deck: Software recommendations]]
 
 ## Linux Desktop
