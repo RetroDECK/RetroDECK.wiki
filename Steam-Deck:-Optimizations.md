@@ -1,4 +1,6 @@
-# What are some optimizations for the Steam Deck to make Emulation even better? 
+# What are some optimizations for the Steam Deck to make emulation even better? 
+These optimizations are entirely optional and but they can give you better performance on some more demanding emulators.
+
 
 ## Increase the VRAM to 4GB
 This increases the VRAM to 4GB in the BIOS, this can give you improvements in certain emulators. 
