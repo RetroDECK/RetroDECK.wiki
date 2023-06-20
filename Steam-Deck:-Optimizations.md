@@ -24,10 +24,7 @@ It enables you to run commands/applications heighten sudo privileges.
 **Sudo**
 
 The command stands for `superuser do` and in the windows world it is called `run as administrator`. <br>
-The su in `sudo` refers to the `superuser` or in the windows called the `administrator` while the do in `sudo` is just do. 
-
-
-
+Su in `sudo` refers to the `superuser` or in the windows called the `administrator` while the do in `sudo` is just do. 
 
 ## Install CryoUtilities
 This requires that you have set up a sudo password
