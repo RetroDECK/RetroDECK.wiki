@@ -62,6 +62,6 @@ In Game Mode:
 * `Menu Button - (•••)`
 *  Go into Decky Loader
 *  From the Store install Power Tools
-*  This will add a 🔌 icon to the `Menu Button - (•••)`
+*  This will add a 🔌 icon to the `Menu Button - (•••)` where you can access Power Tools.
 
 
