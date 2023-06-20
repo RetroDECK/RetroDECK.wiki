@@ -44,7 +44,7 @@ There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=1
 * It should now be done
 
 ## Install Decky Loader 
-Decky Loader is a homebrew plugin launcher for the Steam Deck. 
+Decky Loader is a homebrew plugin launcher for the Steam Deck and it also enables `CEF Remote Debugging` during installation.
 This requires that you have set up a sudo password.
 
 * Go to `Desktop Mode`
