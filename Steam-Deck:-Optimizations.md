@@ -21,7 +21,7 @@ It enables you to run commands/applications heighten sudo privileges.
 * After you are done you can close the terminal
 
 ### What is sudo?
-`Sudo` the `su` in `sudo` refers to the `superuser` or `administrator` while the do in `sudo` is just do. 
+`Sudo` the su in `sudo` refers to the `superuser` or `administrator` while the do in `sudo` is just do. 
 The command stands for `superuser do` and in the windows world it is called `run as administrator`. 
 
 
