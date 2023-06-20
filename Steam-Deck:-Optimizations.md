@@ -44,13 +44,24 @@ There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=1
 * It should now be done
 
 ## Install Decky Loader 
-Decky Loader is a homebrew plugin launcher for the Steam Deck and it also enables `CEF Remote Debugging` during installation.
+Decky Loader is a [homebrew plugin store](https://beta.deckbrew.xyz/) for the Steam Deck and it also enables `CEF Remote Debugging` during installation.
 This requires that you have set up a sudo password.
 
 * Go to `Desktop Mode`
 * Open `Konsole` or another `Terminal` 
 * Type `curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
-* Decky Loader should now be installed.
+* Decky Loader should now be installed and you can go back into `Game Mode`.
+* To access Decky Loader you only need to press the `Menu Button - (•••)`
 
+### Install Power Tools
+Power Tools allows you to tweak various performance settings of the Steam Deck.
+What the best setting is differs per emulator or even per game.
+Decky Loader is a requirement.
+
+In Game Mode:
+* `Menu Button - (•••)`
+*  Go into Decky Loader
+*  From the Store install Power Tools
+*  This will add a 🔌 icon to the `Menu Button - (•••)`
 
 
