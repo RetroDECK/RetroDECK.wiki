@@ -10,6 +10,18 @@ This increases the VRAM to 4GB in the BIOS, this can give you improvements in ce
 * Change`UMA Frame buffer Size` to 4GB
 * Save and Exit
 
+## Setup a sudo password
+This is a requirement for many optimizations and solutions, it also makes your Deck safer.
+
+**What is sudo?**
+Sudo is the systems `superuser` or `administrator` and it enables you to run commands/applications heighten sudo privileges or in the windows world called `run as administrator`. 
+
+* Go to `Desktop Mode`
+* Open `Konsole` or another `Terminal` 
+* Type `passwd`
+* You will now set your new sudo password 
+* After you are done you can close the terminal
+
 ## Install CryoUtilities
 This requires that you have set up a sudo password
 
@@ -18,9 +30,9 @@ This will create a 16GB SWAP file that can improve the performance for some emul
 There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=17s)
 
 * Go to `Desktop Mode`
-* Go to the [CryoUtilities](https://github.com/CryoByte33/steam-deck-utilities) github page
+* Open a web browser and go to the [CryoUtilities](https://github.com/CryoByte33/steam-deck-utilities) github page
 * Click on releases
-* Download the latest `cryo_utilities` version and save to the Desktop or Home folder 
+* Download the latewst `cryo_utilities` version and save to the Desktop or Home folder 
 * Double click on the file and it will begin the installation 
 * After installation is complete you will find a new desktop icon `CryoUtilities`
 * Click on `CryoUtilities`
