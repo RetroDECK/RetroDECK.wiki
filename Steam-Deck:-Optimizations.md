@@ -27,7 +27,7 @@ The command stands for `superuser do` and in the windows world it is called `run
 Su in `sudo` refers to the `superuser` or in the windows called the `administrator` while the do in `sudo` is just do. 
 
 ## Install CryoUtilities
-This requires that you have set up a sudo password
+This requires that you have set up a sudo password.
 
 This will create a 16GB SWAP file that can improve the performance for some emulators. Note that it will take up that extra space on your Steam Deck.
 
@@ -42,4 +42,15 @@ There is a official video [here](https://www.youtube.com/watch?v=C9EjXYZUqUs&t=1
 * Click on `CryoUtilities`
 * Click on `Recommended Settings`
 * It should now be done
+
+## Install Decky Loader 
+Decky Loader is a homebrew plugin launcher for the Steam Deck. 
+This requires that you have set up a sudo password.
+
+* Go to `Desktop Mode`
+* Open `Konsole` or another `Terminal` 
+* Type `curl -L https://github.com/SteamDeckHomebrew/decky-installer/releases/latest/download/install_release.sh | sh`
+* Decky Loader should now be installed.
+
+
 
