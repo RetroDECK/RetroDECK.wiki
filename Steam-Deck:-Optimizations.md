@@ -53,7 +53,7 @@ This requires that you have set up a sudo password.
 * Decky Loader should now be installed and you can go back into `Game Mode`.
 * To access Decky Loader you only need to press the `Menu Button - (•••)`
 
-### Install Power Tools
+### Decky Loader: Install Power Tools
 Power Tools allows you to tweak various performance settings of the Steam Deck.
 What the best setting is differs per emulator or even per game.
 Decky Loader is a requirement.
