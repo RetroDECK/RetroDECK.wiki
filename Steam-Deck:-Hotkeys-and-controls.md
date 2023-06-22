@@ -92,7 +92,7 @@ The plan is to map as much as we can into the RetroDECK Hotkey System below. We 
 ## Global Hotkeys: Button Combos
 
 ### The hotkey button 
-The `HK` or `hotkey button` on the Steam Deck is `L4` or `R4` or `Select` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
+The `HK` or `hotkey button` on the Steam Deck is `L4` or `R4` or `Select` depending on what is closest for the button combo you are trying to press, all trigger the same functions.
 
 **Example:**
 
@@ -153,6 +153,10 @@ This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 
 What follows is a breakdown of the Radial System that you access on the `Left Touchpad`. 
 
+### Is there a quick way to go back to the top of the radial menu system? 
+Yes, just press  on the `HK` trigger buttons: `L4` or `R4` or `Select` 
+
+## Radial Menu System
 `Radial Button` Shows what the hotkey does. <br>
 `Keyboard Command` Shows what is being sent to the emulator.<br> 
 `Emulator Support` Shows what emulators support the command. <br>
