@@ -64,16 +64,19 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
 
-We do plan to support Linux Desktop in the future. But during the BETA we are focusing on the Steam Deck. Technically it is working, but the user experience might not be that great (it could contain desktop specific bugs and other issues). If you want to try it make sure that your distribution has native flatpak support else, you might need to install it. 
+Technically it is working, but the user experience might not be that great it could contain desktop specific bugs and other issues.
+You will also need to manually configure the input to match your desktop and might need to tweak more settings. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it.
+We will have a bigger desktop focus after the beta period is over.
 
 </details> 
 
-## Will you support other SteamOS based hand held devices?
+## Will you support other SteamOS or Linux handheld gaming devices with flatpak support?
 <details><summary>Click here to see the answer</summary> 
 
-We do plan to support other SteamOS based devices in the future. But during the BETA we are focusing on the Steam Deck.
-You can still run it but you might need to do some configurations by yourself.
 
+We do plan to support other SteamOS based devices in the future. But during the BETA we are focusing on the Steam Deck.
+You can get it to run on other Linux based devices it is not just as seamless as we want it to be and does not live up to our higher standards.
+You will need to manually configure the input to match your device and might need to tweak more settings if you try it on a none Steam Deck device. There might also be some hardware specific bugs.
 </details> 
 
 
@@ -82,6 +85,17 @@ You can still run it but you might need to do some configurations by yourself.
 No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
 As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality.
 </details> 
+
+## Will you support MacOS?
+<details><summary>Click here to see the answer</summary> 
+Not supported and not planned.
+</details>
+
+## Will you support Android/IOS?
+<details><summary>Click here to see the answer</summary> 
+Not supported and not planned.
+</details>
+
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
