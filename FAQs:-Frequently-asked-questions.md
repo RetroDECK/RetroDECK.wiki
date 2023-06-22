@@ -73,7 +73,7 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 Technically it is working, but the user experience might not be that great it could contain desktop specific bugs and other issues.
 You will also need to manually configure the input to match your desktop and might need to tweak more settings. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it.
-We will have a bigger desktop focus after the beta period is over.
+We will start to tackle desktop bugs and have a bigger desktop focus after the beta period is over.
 
 </details> 
 
