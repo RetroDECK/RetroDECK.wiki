@@ -25,13 +25,13 @@ You will need to manually configure the input to match your device and might nee
 
 ### Steam Deck
 
-Fully supported from the start.
+Supported from the start and RetroDECK is tailored to the Steam Deck during the BETA period. The goal is that all the configurations are ready out-of-the-box and optimized towards the Steam Deck.
 
 ### Linux Desktop
 
 It semi-works today but most inputs are configured for the Steam Deck during the beta period. We will have a bigger desktop focus after the beta period is over and there can be desktop specific bugs.
 
-### Other SteamOS devices
+### Other SteamOS or Linux handheld gaming devices with flatpak support
 After the BETA period.
 
 ### Windows/MacOS
