@@ -26,11 +26,11 @@ You will need to manually configure the input to match your device and might nee
 
 Fully supported from the start.
 
-### Linux Desktop** 
+### Linux Desktop
 
 It semi-works today but most inputs are configured for the Steam Deck during the beta period. We will have a bigger desktop focus after the beta period is over and there can be desktop specific bugs.
 
-### Other SteamOS devices** 
+### Other SteamOS devices
 After the BETA period.
 
 ### Windows/MacOS
