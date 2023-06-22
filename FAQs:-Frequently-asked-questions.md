@@ -28,6 +28,13 @@ Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory)
 
 </details> 
 
+## What is sudo?
+<details><summary>Click here to see the answer</summary>
+The command stands for "superuser do" and in the windows world it is called "run as administrator".
+Su in "sudo" refers to the "superuser" or in the windows called the "administrator". 
+
+</details> 
+
 ## Retrodeck is a flatpak, what is it?
 
 <details><summary>Click here to see the answer</summary>
