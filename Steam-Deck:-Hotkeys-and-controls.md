@@ -92,12 +92,12 @@ The plan is to map as much as we can into the RetroDECK Hotkey System below. We 
 ## Global Hotkeys: Button Combos
 
 ### The hotkey button 
-The `HK` or `hotkey button` on the Steam Deck is `L4` or `R4` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
+The `HK` or `hotkey button` on the Steam Deck is `L4` or `R4` or `Select` depending on what is closest for the button combo you are trying to press, both trigger the same functions.
 
 **Example:**
 
 You want to do the command `Pause / Resume`. <br>
-You press and hold either `L4` or `R4` and press `A` to trigger the command.
+You press and hold either `L4` or `R4` or `Select` and press `A` to trigger the command.
 
 ### Button combo list
 The global hotkeys are activated by pressing the hotkey button and holding it while pressing the corresponding other button input.
