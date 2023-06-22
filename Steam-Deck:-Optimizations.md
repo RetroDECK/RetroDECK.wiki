@@ -13,6 +13,8 @@ This increases the VRAM to 4GB in the BIOS, this can give you improvements in ce
 * Save and Exit
 
 ## Setup a sudo password
+[What is sudo?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#what-is-sudo)
+
 This is a requirement for many optimizations and solutions, it also makes your Deck safer.
 It enables you to run commands/applications heighten sudo privileges.
 
@@ -21,12 +23,6 @@ It enables you to run commands/applications heighten sudo privileges.
 * Type `passwd`
 * You will now set your new sudo password 
 * After you are done you can close the terminal
-
-### What is sudo?
-**Sudo**
-
-The command stands for `superuser do` and in the windows world it is called `run as administrator`. <br>
-Su in `sudo` refers to the `superuser` or in the windows called the `administrator` while the do in `sudo` is just do. 
 
 ## Install CryoUtilities
 This requires that you have set up a sudo password.
