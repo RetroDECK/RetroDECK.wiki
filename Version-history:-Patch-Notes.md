@@ -1,6 +1,36 @@
-# RetroDECK v0.7.0b - Amazing Aozora 
+#  RetroDECK v0.7.1b
 
 ### Release Date: EXTREMELY SOON
+
+## Bugfixes & other changes: 
+- PPSSPP `L` and `R` where incorrectly bound.
+
+## Steam Deck - Global Controller Layout:
+We have done some  changes based on community feedback of the `RetroDECK Official Layout`.
+Just go into the `templates` tab on the steam deck and reapply the new profile ending with 0.7.1b (there is no need to reinstall the entire layout from the Configurator, just re-apply the template).
+
+**Layout Changes:**
+- `Select` is now a hotkey trigger while holding (`L4` and `R4` are still triggers as well).
+- `Open Menu` is removed from `Select`.
+- `R5`  = `A` button (this allows for great Wii controls on the right touchpad and pressing down the R5 for A).
+- `L5` = `B` button.
+
+**Global hotkey changes:**
+- `Open Menu` is on `Y`.
+- `Increase Emulation Speed`  is on `Dpad-UP`.
+- `Decrease Emulation Speed` is on `Dpad-Down`.
+- `Fullscreen OFF` command is removed (as emulators have migrated to toggle).
+
+## Known issues
+The auto-updater is not working (we are working on it), you will have to update RetroDECK from `Discover`. 
+Or if you got `Flatseal` installed you can get the auto-updater working by pressing on `RetroDECK`  -> `Session Bus` ->`Talks` and add a new talk called `org.freedesktop.Flatpak`
+
+The team apologizes for the inconvenience.
+
+
+# RetroDECK v0.7.0b - Amazing Aozora 
+
+### Release Date: 2023-06-16
 
 ## Read First – Important Changes!  
 
