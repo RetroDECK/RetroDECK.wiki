@@ -3,7 +3,7 @@
 ### Release Date: EXTREMELY SOON
 
 ## Bugfixes & other changes: 
-- PPSSPP `L` and `R` where incorrectly bound.
+- Fixed an issue with PPSSPP that made `L` and `R` incorrectly bound.
 - Fixed an issue in the Configurator that prevented the Yuzu preset for swapping A/B X/Y from working.
 - Updated Yuzu presets to handle new config syntax in the RetroDECK Framework.
 - Fixed an rsync permissions issue in the RetroDECK Framework.  
