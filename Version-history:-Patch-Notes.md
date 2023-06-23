@@ -4,6 +4,11 @@
 
 ## Bugfixes & other changes: 
 - PPSSPP `L` and `R` where incorrectly bound.
+- Fixed an issue with the Yuzu preset for swapping ABXY buttons in the Configurator.
+- Updated Yuzu presets to handle new config syntax in the RetroDECK Framework.
+- Fixed an rsync permissions issue.  
+- Change auto-update to notification of update only, until permissions error can be worked out. 
+- Fixed an issue to make sure the RD controller layout file at update with each RD update.
 
 ## Steam Deck - Global Controller Layout:
 We have done some  changes based on community feedback of the `RetroDECK Official Layout`.
@@ -22,9 +27,7 @@ Just go into the `templates` tab on the steam deck and reapply the new profile e
 - `Fullscreen OFF` command is removed (as emulators have migrated to toggle).
 
 ## Known issues
-The auto-updater is not working (we are working on it), you will have to update RetroDECK from `Discover`. 
-Or if you got `Flatseal` installed you can get the auto-updater working by pressing on `RetroDECK`  -> `Session Bus` ->`Talks` and add a new talk called `org.freedesktop.Flatpak`
-
+The auto-updater is not working (we are working on it).
 The team apologizes for the inconvenience.
 
 
