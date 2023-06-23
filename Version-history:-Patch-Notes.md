@@ -4,9 +4,9 @@
 
 ## Bugfixes & other changes: 
 - PPSSPP `L` and `R` where incorrectly bound.
-- Fixed an issue with the Yuzu preset for swapping ABXY buttons in the Configurator.
+- Fixed an issue in the Configurator that prevented the Yuzu preset for swapping A/B X/Y from working.
 - Updated Yuzu presets to handle new config syntax in the RetroDECK Framework.
-- Fixed an rsync permissions issue.  
+- Fixed an rsync permissions issue in the RetroDECK Framework.  
 - Change auto-update to notification of update only, until permissions error can be worked out. 
 - Fixed an issue to make sure the RD controller layout file at update with each RD update.
 
