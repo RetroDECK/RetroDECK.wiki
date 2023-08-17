@@ -11,7 +11,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 Community management/outreach, testing, documentation, feature suggestions and some design. 
 
 <details><summary>.</summary>
-Internal Meme Lord, Leader of the Nordic Pizza Cult, Instigator of the internal Pizza war, Banana Warlock.  
+Internal meme lord, Leader of the Nordic Pizza Cult, Instigator of the internal pizza war, Banana Warlock.  
 </details>
 
 ## Developers 
@@ -20,7 +20,7 @@ Internal Meme Lord, Leader of the Nordic Pizza Cult, Instigator of the internal 
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/).
 
 <details><summary>.</summary>
-General of the Italian legion in the internal Pizza war.
+General of the Italian legion in the internal pizza war.
 </details>
 
 ### [IceNine451](https://github.com/icenine451)
