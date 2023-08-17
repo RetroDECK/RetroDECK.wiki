@@ -20,14 +20,14 @@ Internal Meme Lord, Leader of the Nordic Pizza Cult, Instigator of the internal 
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/).
 
 <details><summary>.</summary>
-General of the Italian legion in the internal Pizza war  
+General of the Italian legion in the internal Pizza war.
 </details>
 
 ### [IceNine451](https://github.com/icenine451)
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various cool things.
 
 <details><summary>.</summary>
-Freedom lovin murican Cheese Crust Pizza Patriot.  
+Freedom loving leader of the Murican Cheese Crust Patriots in the pizza war. 
 </details>
 
 ### [Lx32](https://github.com/Lx32) 
@@ -35,7 +35,7 @@ Develops various new features, functions and tools.
 
 
 <details><summary>.</summary>
-Commander of the Italian Pizza legion
+1st Commander of the Italian Pizza legion in the Pizza war.
 </details>
 
 ## Testers
@@ -44,7 +44,7 @@ Commander of the Italian Pizza legion
 Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
 
 <details><summary>.</summary>
-Commander of the Italian Pizza legion
+2ns Commander of the Italian Pizza legion in the Pizza war.
 </details>
 
 # Collaborators
