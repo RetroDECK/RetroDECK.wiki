@@ -27,7 +27,7 @@ General of the "Italian Pizza Legion" in the internal pizza war.
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various cool things.
 
 <details><summary>.</summary>
-Freedom loving leader of the "Murican Cheese Crust Patriots" in the pizza war. 
+Freedom loving leader of the "Murican Cheese Crust Patriots" in the internal pizza war. 
 </details>
 
 ### [Lx32](https://github.com/Lx32) 
@@ -35,7 +35,7 @@ Develops various new features, functions and tools.
 
 
 <details><summary>.</summary>
-1st Commander of the "Italian Pizza Legion" in the pizza war.
+1st Commander of the "Italian Pizza Legion" in the internal pizza war.
 </details>
 
 ## Testers
@@ -44,7 +44,7 @@ Develops various new features, functions and tools.
 Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
 
 <details><summary>.</summary>
-2nd Commander of the "Italian Pizza Legion" in the pizza war (might be a spy for the Nordic Cult or Muricans).
+2nd Commander of the "Italian Pizza Legion" in the internal pizza war (might be a spy for the Nordic Cult or Muricans).
 </details>
 
 # Collaborators
