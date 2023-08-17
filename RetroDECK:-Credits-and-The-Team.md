@@ -11,7 +11,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 Community management/outreach, testing, documentation, feature suggestions and some design. 
 
 <details><summary>.</summary>
-Internal meme lord, Leader of the Nordic Pizza Cult, Instigator of the internal pizza war, Banana Warlock.  
+Internal meme lord, Leader of the Nordic Pizza Heresy Cult, Instigator of the internal pizza war, Banana Warlock.  
 </details>
 
 ## Developers 
