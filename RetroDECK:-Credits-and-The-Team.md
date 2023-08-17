@@ -19,12 +19,12 @@ RetroDECK project founder and also one of the founding members of [AmberELEC](ht
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various cool things.
 
 ### [Lx32](https://github.com/Lx32) 
-Develops various new features and tools.
+Develops various new features, functions and tools.
 
 ## Testers
 
 ### [dottormac](https://github.com/redeemer666)
-Does bleeding edge cooker testing and feature suggestions. 
+Does bleeding edge cooker testing (lives in the danger zone) and some feature suggestions. 
 
 # Collaborators
 
