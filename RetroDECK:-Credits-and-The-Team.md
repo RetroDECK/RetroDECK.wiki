@@ -20,7 +20,7 @@ Internal meme lord and leader of the "Nordic Pizza Heresy Cult". Instigator of t
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/).
 
 <details><summary>.</summary>
-General of the Italian legion in the internal pizza war.
+General of the "Italian Pizza Legion" in the internal pizza war.
 </details>
 
 ### [IceNine451](https://github.com/icenine451)
@@ -35,7 +35,7 @@ Develops various new features, functions and tools.
 
 
 <details><summary>.</summary>
-1st Commander of the Italian Pizza legion in the Pizza war.
+1st Commander of the "Italian Pizza Legion" in the pizza war.
 </details>
 
 ## Testers
@@ -44,7 +44,7 @@ Develops various new features, functions and tools.
 Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
 
 <details><summary>.</summary>
-2nd Commander of the Italian Pizza legion in the Pizza war.
+2nd Commander of the "Italian Pizza Legion" in the pizza war.
 </details>
 
 # Collaborators
