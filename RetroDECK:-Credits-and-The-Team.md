@@ -10,21 +10,42 @@ If you feel you have contributed to the project but lacks mention, please contac
 ### [Lazorne](https://github.com/Lazorne)
 Community management/outreach, testing, documentation, feature suggestions and some design. 
 
+<details><summary>.</summary>
+Internal Meme Lord, Leader of the Nordic Pizza Cult, Instigator of the internal Pizza war, Banana Warlock.  
+</details>
+
 ## Developers 
 
 ### [XargonWan](https://github.com/XargonWan)
 RetroDECK project founder and also one of the founding members of [AmberELEC](https://amberelec.org/).
 
+<details><summary>.</summary>
+General of the Italian legion in the internal Pizza war  
+</details>
+
 ### [IceNine451](https://github.com/icenine451)
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various cool things.
+
+<details><summary>.</summary>
+Freedom lovin murican Cheese Crust Pizza Patriot.  
+</details>
 
 ### [Lx32](https://github.com/Lx32) 
 Develops various new features, functions and tools.
 
+
+<details><summary>.</summary>
+Commander of the Italian Pizza legion
+</details>
+
 ## Testers
 
 ### [dottormac](https://github.com/redeemer666)
-Does bleeding edge cooker testing (lives in the danger zone) and some feature suggestions. 
+Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
+
+<details><summary>.</summary>
+Commander of the Italian Pizza legion
+</details>
 
 # Collaborators
 
