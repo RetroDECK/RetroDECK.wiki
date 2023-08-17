@@ -24,7 +24,7 @@ Develops various new features and tools.
 ## Testers
 
 ### [dottormac](https://github.com/redeemer666)
-Does testing and feature suggestions. 
+Does bleeding edge cooker testing and feature suggestions. 
 
 # Collaborators
 
