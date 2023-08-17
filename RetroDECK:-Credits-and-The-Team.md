@@ -18,6 +18,14 @@ RetroDECK project founder and also one of the founding members of [AmberELEC](ht
 ### [IceNine451](https://github.com/icenine451)
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various features.
 
+### [Lx32](https://github.com/Lx32) 
+Develops various new features.
+
+## Testers
+
+### [dottormac](https://github.com/redeemer666)
+Does testing and feature suggestions. 
+
 # Collaborators
 
 ### [Niroku / Atari](https://github.com/Hew-ux)
