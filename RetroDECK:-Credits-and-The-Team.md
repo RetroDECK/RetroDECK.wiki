@@ -44,7 +44,7 @@ Develops various new features, functions and tools.
 Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
 
 <details><summary>.</summary>
-2ns Commander of the Italian Pizza legion in the Pizza war.
+2nd Commander of the Italian Pizza legion in the Pizza war.
 </details>
 
 # Collaborators
