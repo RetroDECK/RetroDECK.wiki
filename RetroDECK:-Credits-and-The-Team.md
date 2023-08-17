@@ -44,7 +44,7 @@ Develops various new features, functions and tools.
 Does bleeding edge cooker testing (lives in the danger zone), some feature suggestions and design. 
 
 <details><summary>.</summary>
-2nd Commander of the "Italian Pizza Legion" in the pizza war (might be a spy for the Nordics or Muricans).
+2nd Commander of the "Italian Pizza Legion" in the pizza war (might be a spy for the Nordic Cult or Muricans).
 </details>
 
 # Collaborators
