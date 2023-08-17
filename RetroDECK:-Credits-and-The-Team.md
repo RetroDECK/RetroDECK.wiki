@@ -11,7 +11,7 @@ If you feel you have contributed to the project but lacks mention, please contac
 Community management/outreach, testing, documentation, feature suggestions and some design. 
 
 <details><summary>.</summary>
-Internal meme lord, Leader of the Nordic Pizza Heresy Cult, Instigator of the internal pizza war, Banana Warlock.  
+Internal meme lord and leader of the "Nordic Pizza Heresy Cult". Instigator of the internal pizza war and "Banana Warlock".  
 </details>
 
 ## Developers 
@@ -27,7 +27,7 @@ General of the Italian legion in the internal pizza war.
 Creator of the `RetroDECK configurator`, the `RetroDECK Framework` and various cool things.
 
 <details><summary>.</summary>
-Freedom loving leader of the Murican Cheese Crust Patriots in the pizza war. 
+Freedom loving leader of the "Murican Cheese Crust Patriots" in the pizza war. 
 </details>
 
 ### [Lx32](https://github.com/Lx32) 
