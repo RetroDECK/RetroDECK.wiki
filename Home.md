@@ -62,6 +62,7 @@ Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK
 
 [Website](https://retrodeck.net) <br/>
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
+[Lemmy](https://lemmy.zip/c/retrodeck)<br/>
 [Subreddit](https://www.reddit.com/r/retrodeck)<br/>
 
 # Whats the long term vision and goals?
