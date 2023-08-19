@@ -1,4 +1,4 @@
-# RetroDECK - 0.7.1b
+# RetroDECK 0.7.1b
 
 ### Release Date: 2023-08-XX
 
