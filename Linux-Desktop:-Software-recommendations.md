@@ -20,9 +20,19 @@ _Made by Philipk_
 
 ## JRomManager
 A Mame and Retrogaming Rom Manager. <br>
-This more complex application allows you to manage and verify your roms. It's already in on flathub and downloadable in Discover.
+This more complex application allows you to manage and verify your roms via .dat files. It's already in on flathub and downloadable in Discover.
 
 _Made by optyfr_
 
 [JRomManager](https://flathub.org/apps/details/com.github.optyfr.JRomManager)<br>
+
+## RomM 
+RomM (stands for Rom Manager) is a game library manager focused in retro gaming. Manage and organize all of your games from a web browser.
+Inspired by [Jellyfin](https://jellyfin.org/), allows you to manage all your games from a modern interface while enriching them with IGDB metadata.
+
+_Made by zurdi15_
+
+[RomM](https://github.com/zurdi15/romm)
+
+
 
