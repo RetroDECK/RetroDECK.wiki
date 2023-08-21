@@ -114,7 +114,7 @@ Our goal is to implement and configure a selection of the best emulators for eac
 ## Will you implement none emulator software inside of RetroDECK like Batocera?
 <details><summary>Click here to see the answer</summary>
 
-Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example that plays game like GZDoom would be ok. But another project like a multimedia center solution like Kodi would not fit. 
+Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example: GZDoom would be ok. But another project like a multimedia center solution like Kodi would not fit. 
 
 </details>
 
@@ -195,7 +195,7 @@ Yes, as RetroDECK is completely standalone.
 
 ## Are you related anyway to Batocera?
 <details><summary>Click here to see the answer</summary>
-No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system).<br> We have one team member that works on the Batocera project: [Atari](https://github.com/Hew-ux/batocera.linux).
+No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system). RetroDECK and Batocera also have good dialog together with representatives of each projects inside the internal development channels.   
 
 </details> 
 
@@ -205,7 +205,7 @@ No, but RetroDECK had some dialog before the project started with some of the Ba
 
 - Batocera is a retro emulation operative system that you need to boot into separately (like from an SDCard) or replace your current OS. <br> For the Steam Deck you lose access to the SteamOS features and your emulation gaming is separate from your SteamOS gamemode gaming. That said; Batocera has many years of development time, is a great mature OS with a lot of features.
 
-- EmuDeck is a shell script that you download and run. The script downloads & configures all the separate emulators & plugins for you from various sources. 
+- EmuDeck is a shell script that you download and run. The script downloads & configures all the separate emulators & plugins for you from various sources for various operative systems. 
 
 - RetroDECK is an all-in-one application that already provides everything you need without to many extra steps for the user.It is on flathub and thus allows the users to update the application via standard safe operative system update methods. 
 You can see RetroDECK as the in between of EmuDeck and Batocera. We hope that one day we can offer a complete Batocera-like experience right inside your operative system. 
