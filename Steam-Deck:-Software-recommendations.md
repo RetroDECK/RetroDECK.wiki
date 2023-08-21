@@ -4,6 +4,10 @@ The following software works great with the Steam Deck and might enhance your Re
 
 There is a guide on how to install several of them under [Steam Deck: Optimizations](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck%3A-Optimizations). 
 
+# Steam Deck specific recommendations 
+
+For general Linux Desktop recommendations go to [Linux Desktop: Software recommendations](https://github.com/XargonWan/RetroDECK/wiki/Linux-Desktop:-Software-recommendations) as many of them also work on the Steam Deck.
+
 ## CryoUtilities
 Scripts and utilities to improve performance and manage storage on the Steam Deck.
 
