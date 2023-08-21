@@ -27,7 +27,7 @@ _Made by optyfr_
 [JRomManager](https://flathub.org/apps/details/com.github.optyfr.JRomManager)<br>
 
 ## RomM 
-RomM (stands for Rom Manager) is a game library manager focused in retro gaming. Manage and organize all of your games from a web browser.
+RomM is a game library roms manager focused in retro gaming. Manage and organize all of your games from a web browser.
 Inspired by [Jellyfin](https://jellyfin.org/), allows you to manage all your games from a modern interface while enriching them with IGDB metadata.
 
 _Made by zurdi15_
