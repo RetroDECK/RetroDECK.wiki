@@ -371,6 +371,13 @@ If you find some better configurations however, you may contribute by sharing it
 
 </details>
 
+## Will you support Lightguns (Sinden, Gun4IR, Samco etc...)?
+<details><summary>Click here to see the answer</summary>
+
+The long term answer is yes, but there are several issues that need to be addressed from various dependencies that are beyond the scope of what RetroDECK can do by it self. We are talking to and taking notes about all the issues that needs to be addressed. Right now the best way to use lightgun hardware is to use Batocera as they have developed native support in their OS. 
+
+</details>
+
 # Steam Deck emulation questions:
 
 ## XBOX games are slow on the Steam Deck
