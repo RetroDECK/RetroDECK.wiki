@@ -4,7 +4,7 @@ The following software works great with the Linux Desktop and might enhance your
 
 ## Flips 
 Flips is a software that let you patch romhacks IPS & BPS files onto the rom files.
-It's already in discover. 
+It's already on flathub. 
 
 _Made by Alcaro_
 
@@ -12,7 +12,7 @@ _Made by Alcaro_
 
 ## BoilR 
 
-BoilR will show games from other games platforms in your Steam library. It uses the Steam 3rd party shortcuts feature and does not require you to set up anything. You can also use BoilR to manually and automatically download custom art from SteamGridDB. It's already in discover.
+BoilR will show games from other games platforms in your Steam library. It uses the Steam 3rd party shortcuts feature and does not require you to set up anything. You can also use BoilR to manually and automatically download custom art from SteamGridDB. It's already in flathub.
 
 _Made by Philipk_
 
