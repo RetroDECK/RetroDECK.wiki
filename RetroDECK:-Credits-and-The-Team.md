@@ -58,6 +58,9 @@ Maker of EmulationStation Desktop Edition
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
 
+### [Zurdi](https://github.com/zurdi15)
+Creator of RomM and other projects. 
+
 # Additional credits
 
 ### [RavenKilit](https://github.com/RavenKilit)
