@@ -38,7 +38,7 @@ We have done some  changes based on community feedback
 - `Fullscreen OFF` command is removed (as emulators have migrated to toggle).
 
 ## Known issues
-- The built in auto-updater is not working (we are working on it).
+- The built in auto-updater is not working (we are working on it). Discover is ok.
 - Some emulators don't have hotkey support or have bugs affecting their hotkeys.
 
 
