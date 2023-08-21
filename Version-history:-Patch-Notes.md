@@ -1,6 +1,6 @@
 # RetroDECK 0.7.1b
 
-### Release Date: 2023-08-XX
+### Release Date: 2023-08-21
 
 ## Information:
 - Steam Deck users update RetroDECK from `Discover` in Desktop Mode.
