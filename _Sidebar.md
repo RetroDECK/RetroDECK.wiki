@@ -53,7 +53,7 @@
 - [[Steam Deck: Software recommendations]]
 
 ## Linux Desktop
-- (More information later)
+- [[Linux Desktop: Software recommendations]]
 
 ## Other Devices
 - (More information later)
