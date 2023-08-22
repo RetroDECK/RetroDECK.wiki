@@ -42,10 +42,6 @@ DO NOT : Break the space time continuum with time travel and/or para dimensional
 
 
 
-
-"Vivi e lascia vivere"
-RetroDECK Team 
-
 # Lemmy / Reddit
 
 ### 1. DO NOT: Post links/discussion of illegal, copyrighted, pirated or leaked content.
@@ -77,3 +73,8 @@ RetroDECK Team
 
 * Spread intentional misinformation.
 * Impersonate another: entity, company or person.
+
+
+
+# Vivi e lascia vivere
+// RetroDECK Team 
