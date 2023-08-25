@@ -33,16 +33,8 @@ You can get it to run on other Linux based devices it is not just as seamless as
 You will need to manually configure the input to match your device and might need to tweak more settings if you try it on a none Steam Deck device. There might also be some hardware specific bugs. 
 
 ## Do you have any plans for other systems? 
+RetroDECK does not have plans to support Windows, macOS, Android, or iOS.<br>For similar functionality on Windows you could explore [Retrobat](https://www.retrobat.org/) as an alternative.
 
-### Windows
-Not supported and not planned.<br>
-As an alternative you could try [Retrobat](https://www.retrobat.org/) that offers similar functionality.
-
-### MacOS
-Not supported and not planned.
-
-### Android/IOS
-Not supported and not planned.
 
 ## How do I start using RetroDECK?
 
