@@ -21,8 +21,8 @@ html_theme = "sphinx_rtd_theme"
 # The suffix(es) of source filenames.
 # You can specify multiple suffix as a list of string:
 #
-source_suffix = [".rst", ".md", ".html"]
+source_suffix = [".md", ".html", ".rst"]
 # source_suffix = '.rst'
 
 # The master toctree document.
-master_doc = "home"
+master_doc = "Home"
