@@ -25,4 +25,4 @@ source_suffix = [".rst", ".md", ".html"]
 # source_suffix = '.rst'
 
 # The master toctree document.
-master_doc = "index"
+master_doc = "home"
