@@ -11,6 +11,7 @@
 - Updated theme
 - Changelog is now scrollable
 ---
+<!--FULLSTOP-->
 
 # RetroDECK 0.7.1b
 
