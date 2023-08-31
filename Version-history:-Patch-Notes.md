@@ -2,8 +2,14 @@
 
 ### Release Date: TBA
 
-## Change log:
-- TBA
+## Updates:
+- All updateable emulators
+- Updated ES-DE to 2.1.1
+
+## Bug fixes:
+- Redone the patches for ES-DE
+- Updated theme
+- Changelog is now scrollable
 ---
 
 # RetroDECK 0.7.1b
