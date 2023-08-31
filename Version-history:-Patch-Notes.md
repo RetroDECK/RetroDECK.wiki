@@ -1,3 +1,11 @@
+# RetroDECK 0.7.2b
+
+### Release Date: TBA
+
+## Change log:
+- TBA
+---
+
 # RetroDECK 0.7.1b
 
 ### Release Date: 2023-08-22
@@ -40,7 +48,7 @@ We have done some  changes based on community feedback
 ## Known issues
 - The built in auto-updater is not working (we are working on it). Discover is ok.
 - Some emulators don't have hotkey support or have bugs affecting their hotkeys.
-
+---
 
 # RetroDECK v0.7.0b - Amazing Aozora 
 
@@ -176,6 +184,7 @@ https://github.com/XargonWan/RetroDECK/wiki/How-can-I-help-with-testing%3F
 There is also a Q&A on the latest blog post: 
 
 https://www.reddit.com/r/RetroDeck/comments/13x8dva/retrodeck_status_update_202306/ 
+---
 
 # RetroDECK v0.6.6b
 
@@ -188,6 +197,7 @@ This patch is a quick hotfix for ES-DE.
 ## Bug fixes and other changes:
 - ES-DE had the wrong buildflag and pushed the update notification.
 - Reverted to the Swanstation Core for RetroArch
+---
 
 # RetroDECK v0.6.5b
 
@@ -218,6 +228,7 @@ Newer versions will be shipped with v0.7b
 
 - Fixed an audio issue in the Primehack configuration
 - Various backend fixes
+---
 
 # RetroDECK v0.6.3b 
 
@@ -242,6 +253,7 @@ Newer versions will be shipped with v0.7b
 - Implemented new configurations for Yuzu and Citra thanks to the  big config file changes in the latest emulator updates in both emulators.
 - Removed some leftover files from Legacy PCSX2.
 - Removed the legacy "Reset Tools" command from Configurator and CLI.
+---
 
 # RetroDECK v0.6.2b 
 
@@ -271,6 +283,7 @@ Newer versions will be shipped with v0.7b
 
 ## Updates:
 - Updated all Emulators, RetroArch and libreretro cores. <br> (PLEASE NOTE! ES-DE was not updated to version 2.0, this will be done in the next major version of RetroDECK as we need more time to work on the new theme format). 
+---
 
 # RetroDECK v0.6.1b
 
@@ -293,6 +306,7 @@ Newer versions will be shipped with v0.7b
 * Fixed a bug where the symlinks were recursively placed inside the prepeared paths
 * Fixed issue with missing symlink after RetroDECK base directory was moved somewhere else
 * Fixed Duckstation preconfiguration
+---
 
 # RetroDECK v0.6.0b
 
@@ -326,6 +340,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 
 ## Fixes
 * PCSX2-QT is now looking for saves in the correct directory `~/retrodeck/saves/ps2/memcards` and not in `~/retrodeck/saves/ps2/pcsx2/memcards`
+---
 
 # RetroDECK v0.5.3b
 
@@ -347,6 +362,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 * Added Citra SA sysdata folder to RetroDECK BIOS folder
 * Added Yuzu save folders to RetroDECK saves folder
 * A progress window during emulator initialization where it can look like RetroDECK has crashed
+---
 
 # RetroDECK v0.5.2b
 
@@ -361,6 +377,7 @@ These emulators are updated to the latest version available on 31/10/2022.
 # RetroDECK v0.5.1b
 
 ### Release Date: 2022-10-13
+---
 
 ## Bug fixes in 0.5.1b
 
@@ -511,7 +528,7 @@ If you have playing on the SNES, the save will need to be moved to:
 If you have been playing on the Genesis/Megadrive, the save will need to be moved to:
 
 `/retrodeck/states/genesis/Street Fighter 2.savestate`
-
+---
 
 ## Major features in 0.5.0b
 
