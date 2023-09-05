@@ -10,15 +10,21 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 ## We will use those funds to:
 
 ### Pay the running upkeep costs.
-Web hosting, developer accounts, certificates, software licenses, build servers.
+* Web hosting
+* Developer accounts
+* Certificates 
+* Software licenses 
+* Build servers
 
 ### Buy new hardware and target new devices.  
-SteamOS based devices and Linux based devices.
+* New SteamOS based devices.
+* New Linux based devices.
+* In some cases better development hardware 
 
 ### Buy new peripherals that we want to work out of the box:
-* Various big brand and small brand controllers
-* Lightguns
-* Special peripherals
+* Various big brand and small brand controllers.
+* Lightguns.
+* Special peripherals.
 
 
 # EmulationStation Desktop Edition (ES-DE)
