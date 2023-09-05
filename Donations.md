@@ -26,6 +26,8 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 * Lightguns.
 * Special peripherals.
 
+### Do more broad Linux good will
+
 ## Where to donate?
 
 Patreon: https://www.patreon.com/RetroDECK
