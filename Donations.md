@@ -1,4 +1,4 @@
-# About donations
+# Information
 RetroDECK is nothing without our dependencies without them this project and many others like us can not exist. 
 If you don't want to donate to RetroDECK and you might want to donate to the ES-DE interface or a specific emulator. 
 We support you no matter what, what ever choice you take from this list will be a good one for us all. 
@@ -24,6 +24,8 @@ SteamOS based devices and Linux based devices.
 # EmulationStation Desktop Edition (ES-DE)
 
 By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
+
+## ES-DE will use those funds to:
 
 From their Patreon:
 _Support me in covering basic project costs such as web hosting, developer accounts and signing certificates as well as with buying hardware needed for development and testing._
