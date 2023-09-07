@@ -7,7 +7,7 @@ We support you no matter what, what ever choice you take from this list will be 
 
 We are trying to list current and future software we want to include in RetroDECK.
 There are even more emulators, software, frontends and assets out there that are not part of the RetroDECK project for various other systems.
-This is not a complete list of all Emulators or Frontends. 
+This is not a complete list of all Emulators or Frontends for the entire internet. 
 
 # RetroDECK
 
