@@ -305,3 +305,7 @@ We have not found a donation link to this project at this time or the project do
 ## Capsimg
 
 [Licenses](https://github.com/rsn8887/capsimg/blob/master/LICENCE.txt) 
+
+## Pixelitos
+
+[Licenses](https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE)
