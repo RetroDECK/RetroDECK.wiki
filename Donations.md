@@ -60,7 +60,7 @@ By donating to LibreRetro you support the development of RetroArch, Libretro and
 
 ### LibreRetro will use those funds to:
 
-Keep the development of their many projects alive as well as pay for the upkeep costs of hosting.  
+Keep the development of their many projects alive as well as pay for the upkeep costs.
 
 ### Where to donate / support the project?
 
