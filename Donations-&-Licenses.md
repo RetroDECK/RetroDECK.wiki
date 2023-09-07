@@ -181,3 +181,13 @@ Ryujinx is an open-source Nintendo Switch emulator, created by gdkchan, written 
 
 ### Licenses
 [Licenses](https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt) 
+
+## Xenia
+
+Xenia is an experimental emulator for the Xbox 360. 
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/xenia_project) 
+
+### Licenses
+[Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE) 
