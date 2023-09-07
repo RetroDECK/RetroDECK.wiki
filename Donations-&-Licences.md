@@ -55,6 +55,10 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 [Patreon](https://www.patreon.com/EmulationStation_DE)
 
+### Licenses
+https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE
+https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses
+
 
 # Emulators
 
