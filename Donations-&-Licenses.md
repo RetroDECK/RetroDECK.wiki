@@ -71,6 +71,8 @@ EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launchin
 
 ## Kenny.nl
 
+![](https://kenney.nl/data/img/logo.png)
+
 Over the last couple of years Kenny.nl have released [30,000+](https://kenney.nl/assets) images, audio files and 3D models for anyone to use in any kind of project, all dedicated to the public domain. Thanks to your donation Kenny.nl can create even more content and support developers, students and teachers all over the world.
 
 ### Where to donate / support the project?
