@@ -132,3 +132,8 @@ We have not found a donation link to this project at this time
 
 ### License 
 [License](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
+
+## Dolphin
+
+### Licenses 
+[LICENSES](https://github.com/dolphin-emu/dolphin/tree/master/LICENSES) 
