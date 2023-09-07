@@ -211,3 +211,14 @@ PPSSPP can run your PSP games on your PC or Android phone in full HD resolution 
 
 ### Licenses
 [Licenses](https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT) 
+
+## melonDS
+
+melonDS aims at providing fast and accurate Nintendo DS emulation. While it is still a work in progress, it has a pretty solid set of features:
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/Arisotura)
+[Paypal](https://paypal.me/Arisotura)
+
+### Licenses
+[Licenses](https://github.com/melonDS-emu/melonDS/blob/master/LICENSE) 
