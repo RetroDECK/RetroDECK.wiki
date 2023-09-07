@@ -72,11 +72,13 @@ Over the last couple of years I've released [30,000+](https://kenney.nl/assets) 
 ### Kenny.nl will use those funds to:
 Keep the Kenny.nl project going
 
-
 ### Where to donate / support the project?
 [Patreon](https://www.patreon.com/kenney) 
 
 [itch.io](https://kenney.itch.io/kenney-donation) 
+
+### Licenses 
+CC0 & CC1 
 
 # Emulators
 
