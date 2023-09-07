@@ -272,4 +272,10 @@ A free and open-source application that emulates the original Microsoft Xbox gam
 ### Licenses
 [Licenses](https://github.com/xemu-project/xemu/tree/master/licenses)
 
+# Software
 
+# Other
+
+## Capsimg
+
+[Licenses](https://github.com/rsn8887/capsimg/blob/master/LICENCE.txt) 
