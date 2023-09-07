@@ -139,7 +139,7 @@ DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusi
 ### Where to donate / support the project?
 We have not found a donation link to this project at this time or the project does not support donations. 
 
-### License 
+### Licenses
 [Licenses](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
 
 ## PPSSPP
