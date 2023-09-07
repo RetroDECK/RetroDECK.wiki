@@ -10,6 +10,7 @@ There are even more emulators, software, frontends and assets out there that are
 This is not a complete list of all Emulators or Frontends for the entire internet. 
 
 # RetroDECK
+<img src="https://github.com/XargonWan/RetroDECK/raw/main/res/logo.png" width="750">
 
 By donating to RetroDECK you support this project and the vision of a unified packaged retro experience. 
 
@@ -50,6 +51,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 # Frontends 
 
 ## EmulationStation Desktop Edition (ES-DE)
+![](https://es-de.org/____impro/1/onewebmedia/ES-DE_logo.png?etag=%226071-6041244a%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=240%2B168)
 
 EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launching games from your multi-platform game collection.
 
