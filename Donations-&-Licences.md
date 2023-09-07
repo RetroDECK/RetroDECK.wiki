@@ -45,14 +45,11 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 ## EmulationStation Desktop Edition (ES-DE)
 
-By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
+EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launching games from your multi-platform game collection.
 
-### ES-DE will use those funds to:
-
-From their Patreon:
-_Support me in covering basic project costs such as web hosting, developer accounts and signing certificates as well as with buying hardware needed for development and testing._
 
 ### Where to donate / support the project?
+By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
 
 [Website - Paypal](https://es-de.org/)
 
@@ -69,9 +66,6 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 Over the last couple of years I've released [30,000+](https://kenney.nl/assets) images, audio files and 3D models for anyone to use in any kind of project, all dedicated to the public domain. Thanks to your donation I can create even more content and support developers, students and teachers all over the world.
 
-### Kenny.nl will use those funds to:
-Keep the Kenny.nl project going
-
 ### Where to donate / support the project?
 [Patreon](https://www.patreon.com/kenney) 
 
@@ -84,11 +78,7 @@ CC0 & CC1
 
 ## LibreRetro
 
-By donating to LibreRetro you support the development of RetroArch, Libretro and Lakka
-
-### LibreRetro will use those funds to:
-
-Keep the development of their many projects alive as well as pay for the upkeep costs.
+The LibreRetro Team makes RetroArch, Libretro and Lakka
 
 ### Where to donate / support the project?
 
@@ -108,9 +98,6 @@ Keep the development of their many projects alive as well as pay for the upkeep 
 ## RPCS3
 
 The world's first free and open-source PlayStation 3 emulator/debugger, written in C++ for Windows, Linux, macOS and FreeBSD.
-
-### RPCS3 will use those funds to:
-Keep the development of RPCS3 alive as well as pay for the upkeep costs.
 
 ### Where to donate / support the project?
 **NOTE:** 
