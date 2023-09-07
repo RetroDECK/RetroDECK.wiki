@@ -73,7 +73,7 @@ Over the last couple of years Kenny.nl have released [30,000+](https://kenney.nl
 ### Licenses 
 CC0 & CC1 
 
-# Emulators
+# Emulators: Multi Emulators
 
 ## LibreRetro
 
@@ -93,6 +93,21 @@ The LibreRetro Team makes RetroArch, Libretro and Lakka
 
 ### Licenses 
 [Licenses](https://docs.libretro.com/development/licenses/) 
+
+## MAME
+
+MAME is a multi-purpose emulation framework.
+
+MAME's purpose is to preserve decades of software history. As electronic technology continues to rush forward, MAME prevents this important "vintage" software from being lost and forgotten. 
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Copy License](https://github.com/mamedev/mame/blob/master/COPYING) 
+[Licenses](https://github.com/mamedev/mame#license) 
+
+# Emulators: Sony
 
 ## RPCS3
 
@@ -119,6 +134,31 @@ We have not found a donation link to this project at this time or the project do
 ### License 
 [Licenses](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
 
+## PPSSPP
+
+PPSSPP can run your PSP games on your PC or Android phone in full HD resolution or even higher. It can also upscale textures to make them sharper, and you can enable post-processing shaders to adjust color and brightness the way you like, and other effects.
+
+### Where to donate / support the project?
+[PPSSPP Gold](https://www.ppsspp.org/buygold)  
+
+### Licenses
+[Licenses](https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT) 
+
+## PCSX2
+
+PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware and this allows you to play PS2 games on your PC, with many additional features and benefits.
+
+### Where to donate / support the project?
+
+[Github Sponsor](https://github.com/sponsors/PCSX2)
+
+
+### Licenses
+[Licenses](https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3) 
+
+
+# Emulators: Nintendo
+
 ## Dolphin
 Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
 
@@ -137,19 +177,6 @@ Primehack does not take donations
 
 ### Licenses
 [Licenses](https://github.com/Kekun/primehack/tree/master/LICENSES) 
-
-## MAME
-
-MAME is a multi-purpose emulation framework.
-
-MAME's purpose is to preserve decades of software history. As electronic technology continues to rush forward, MAME prevents this important "vintage" software from being lost and forgotten. 
-
-### Where to donate / support the project?
-We have not found a donation link to this project at this time or the project does not support donations. 
-
-### Licenses
-[Copy License](https://github.com/mamedev/mame/blob/master/COPYING) 
-[Licenses](https://github.com/mamedev/mame#license) 
 
 ## Yuzu
 
@@ -182,36 +209,6 @@ Ryujinx is an open-source Nintendo Switch emulator, created by gdkchan, written 
 ### Licenses
 [Licenses](https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt) 
 
-## Xenia
-
-Xenia is an experimental emulator for the Xbox 360. 
-
-### Where to donate / support the project?
-[Patreon](https://www.patreon.com/xenia_project) 
-
-### Licenses
-[Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE)
-
-## Cemu
-
-Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. It's written in C/C++ and is being actively developed with new features and fixes to increase compatibility, convenience and usability.
-
-### Where to donate / support the project?
-[Patreon](https://www.patreon.com/cemu)  
-
-### Licenses
-[Licenses](https://github.com/cemu-project/Cemu/blob/main/LICENSE.txt) 
-
-## PPSSPP
-
-PPSSPP can run your PSP games on your PC or Android phone in full HD resolution or even higher. It can also upscale textures to make them sharper, and you can enable post-processing shaders to adjust color and brightness the way you like, and other effects.
-
-### Where to donate / support the project?
-[PPSSPP Gold](https://www.ppsspp.org/buygold)  
-
-### Licenses
-[Licenses](https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT) 
-
 ## melonDS
 
 melonDS aims at providing fast and accurate Nintendo DS emulation. While it is still a work in progress, it has a pretty solid set of features:
@@ -226,15 +223,27 @@ melonDS aims at providing fast and accurate Nintendo DS emulation. While it is s
 [Licenses](https://github.com/melonDS-emu/melonDS/blob/master/LICENSE) 
 
 
-## PCSX2
 
-PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware and this allows you to play PS2 games on your PC, with many additional features and benefits.
+## Cemu
+
+Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. It's written in C/C++ and is being actively developed with new features and fixes to increase compatibility, convenience and usability.
 
 ### Where to donate / support the project?
-
-[Github Sponsor](https://github.com/sponsors/PCSX2)
-
+[Patreon](https://www.patreon.com/cemu)  
 
 ### Licenses
-[Licenses](https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3) 
+[Licenses](https://github.com/cemu-project/Cemu/blob/main/LICENSE.txt) 
+
+# Emulators: Microsoft
+
+## Xenia
+
+Xenia is an experimental emulator for the Xbox 360. 
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/xenia_project) 
+
+### Licenses
+[Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE)
+
 
