@@ -330,6 +330,8 @@ We have not found a donation link to this project at this time or the project do
 
 ## GZDoom
 
+<img src="https://zdoom.org/w/images/2/25/Circle_gzdoom.png" width="150">
+
 GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities 
 
 ### Where to donate / support the project?
@@ -354,6 +356,10 @@ ScummVM allows you to play classic graphic point-and-click adventure games, text
 
 
 ## Solarus
+
+<img src="https://gitlab.com/solarus-games/solarus/-/blob/dev/images/solarus_logo.svg" width="150">
+
+<img src="https://github.com/scummvm/scummvm/blob/master/icons/scummvm.svg" width="150">
 
 Solarus is a free and open-source 2D game engine written in C++, that can run games scripted in Lua. It has been designed with 16-bit classic Action-RPGs in mind, and is available on a wide range of platforms.
 
