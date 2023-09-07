@@ -150,3 +150,13 @@ We have not found a donation link to this project at this time or the project do
 ### Licenses
 [Copy License](https://github.com/mamedev/mame/blob/master/COPYING) 
 [Licenses](https://github.com/mamedev/mame#license) 
+
+## Yuzu
+
+Yuzu is the world's most popular, open-source, Nintendo Switch emulator — started by the creators of Citra.
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/yuzuteam) 
+
+### Licenses
+[Licenses](https://github.com/yuzu-emu/yuzu/blob/master/LICENSE.txt) 
