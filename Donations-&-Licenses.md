@@ -218,6 +218,7 @@ melonDS aims at providing fast and accurate Nintendo DS emulation. While it is s
 
 ### Where to donate / support the project?
 [Patreon](https://www.patreon.com/Arisotura)
+
 [Paypal](https://paypal.me/Arisotura)
 
 ### Licenses
