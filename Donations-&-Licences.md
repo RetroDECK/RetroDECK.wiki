@@ -131,6 +131,8 @@ Dolphin does not take donations
 
 ## Primehack
 
+PrimeHack is a modified version of [Dolphin-Emu](https://github.com/dolphin-emu/dolphin) solely for playing Metroid Prime Trilogy for Wii with keyboard and mouse on a PC.
+
 ### Where to donate / support the project?
 Primehack does not take donations
 
