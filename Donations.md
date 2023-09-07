@@ -7,7 +7,7 @@ We support you no matter what, what ever choice you take from this list will be 
 
 By donating to RetroDECK you support this project and the vision of a unified packaged retro experience. 
 
-We will use those funds to:
+### We will use those funds to:
 
 **Pay the running upkeep costs**
 * Web hosting
