@@ -143,7 +143,7 @@ Before donating check the current status on their Patreon.
 
 ## Duckstation
 
-
+![](https://github.com/stenzek/duckstation/blob/e6d5fa43af49c3407af8229f893dbdd738c9d3dd/src/duckstation-qt/resources/icons/duck_128.png?raw=true)
 
 DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusing on playability, speed, and long-term maintainability. The goal is to be as accurate as possible while maintaining performance suitable for low-end devices. "Hack" options are discouraged, the default configuration should support all playable games with only some of the enhancements having compatibility issues.
 
