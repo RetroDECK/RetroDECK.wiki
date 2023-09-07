@@ -77,3 +77,21 @@ Keep the development of their many projects alive as well as pay for the upkeep 
 [Liberapay](https://liberapay.com/Libretro/donate)
 
 [BountySource](https://salt.bountysource.com/checkout/amount?team=libretro)
+
+
+## RPCS3
+
+The world's first free and open-source PlayStation 3 emulator/debugger, written in C++ for Windows, Linux, macOS and FreeBSD.
+
+### RPCS3 will use those funds to:
+Keep the development of RPCS3 alive as well as pay for the upkeep costs.
+
+### Where to donate / support the project?
+**NOTE:** 
+
+Since the beginning of the Ukraine war, RPCS3 became unable to manage funds from the Patreon directly due to sanctions imposed on Russia.
+Before donating check the current status on their Patreon.  
+
+[Patreon](https://patreon.com/Nekotekina)
+
+[Alipay](https://rpcs3.net/alipay)
