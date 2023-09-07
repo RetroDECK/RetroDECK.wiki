@@ -367,6 +367,19 @@ Solarus is a free and open-source 2D game engine written in C++, that can run ga
 ### Licenses
 [Licenses](https://gitlab.com/solarus-games/solarus/-/blob/dev/license.txt)
 
+
+## IKEMEN Go 
+
+<img src="https://github.com/ikemen-engine/Ikemen-GO/blob/master/external/icons/IkemenCylia_256.png" width="150">
+
+IKEMEN Go is a remake of the IKEMEN (open source fighting games engine that supports M.U.G.E.N resources) in Google’s Programming Language “Go”.
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Licenses](https://github.com/ikemen-engine/Ikemen-GO/blob/master/License.txt)
+
 # Other Licenses
 Here we showcase the licenses of projects / functions we might use in part, got inspired by the code/solutions or want to give special credit.
 
