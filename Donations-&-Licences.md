@@ -114,7 +114,7 @@ DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusi
 
 
 ### Where to donate / support the project?
-We have not found a donation link to this project at this time 
+We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### License 
 [License](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
@@ -137,3 +137,16 @@ Primehack does not take donations
 
 ### Licenses
 [Licenses](https://github.com/Kekun/primehack/tree/master/LICENSES) 
+
+## MAME
+
+MAME is a multi-purpose emulation framework.
+
+MAME's purpose is to preserve decades of software history. As electronic technology continues to rush forward, MAME prevents this important "vintage" software from being lost and forgotten. 
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Copy License](https://github.com/mamedev/mame/blob/master/COPYING) 
+[Licenses](https://github.com/mamedev/mame#license) 
