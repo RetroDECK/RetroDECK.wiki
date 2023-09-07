@@ -180,7 +180,7 @@ Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS an
 Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
 
 ### Where to donate / support the project?
-Dolphin does not take donations
+We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### Licenses 
 [Licenses](https://github.com/dolphin-emu/dolphin/tree/master/LICENSES) 
@@ -190,7 +190,7 @@ Dolphin does not take donations
 PrimeHack is a modified version of [Dolphin-Emu](https://github.com/dolphin-emu/dolphin) solely for playing Metroid Prime Trilogy for Wii with keyboard and mouse on a PC.
 
 ### Where to donate / support the project?
-Primehack does not take donations
+We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### Licenses
 [Licenses](https://github.com/Kekun/primehack/tree/master/LICENSES) 
@@ -273,6 +273,32 @@ A free and open-source application that emulates the original Microsoft Xbox gam
 [Licenses](https://github.com/xemu-project/xemu/tree/master/licenses)
 
 # Software
+
+## GZDoom
+
+GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities 
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/mborgerson) 
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Licenses](https://github.com/ZDoom/gzdoom/blob/master/LICENSE)
+
+## ScummVM
+
+ScummVM allows you to play classic graphic point-and-click adventure games, text adventure games, and RPGs, as long as you already have the game data files. ScummVM replaces the executable files shipped with the games, which means you can now play your favorite games on all your favorite devices.
+
+### Where to donate / support the project?
+[Website - Paypal](https://www.scummvm.org/) 
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Licenses](https://github.com/scummvm/scummvm/blob/master/COPYING)
 
 # Other
 
