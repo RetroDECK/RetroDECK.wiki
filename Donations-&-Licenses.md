@@ -274,6 +274,16 @@ A free and open-source application that emulates the original Microsoft Xbox gam
 
 # Software
 
+## OpenBOR
+
+OpenBOR is a royalty free sprite-based side scrolling gaming engine. From humble beginnings in 2004, it has since grown into the most versatile, easy to use, and powerful engine of its type you will find anywhere. 
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time or the project does not support donations. 
+
+### Licenses
+[Licenses](https://github.com/DCurrent/openbor/blob/master/LICENSE)
+
 ## GZDoom
 
 GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities 
