@@ -196,7 +196,7 @@ Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS an
 
 ## Dolphin
 
-![](https://github.com/dolphin-emu/dolphin/blob/master/Data/dolphin-emu.png?raw=true)
+<img src="https://github.com/dolphin-emu/dolphin/blob/master/Data/dolphin-emu.png" width="250">
 
 Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
 
@@ -208,7 +208,7 @@ We have not found a donation link to this project at this time or the project do
 
 ## Primehack
 
-![](https://github.com/Kekun/primehack/blob/master/Data/dolphin-emu.png?raw=true)
+<img src="https://github.com/Kekun/primehack/blob/master/Data/dolphin-emu.png" width="250">
 
 PrimeHack is a modified version of [Dolphin-Emu](https://github.com/dolphin-emu/dolphin) solely for playing Metroid Prime Trilogy for Wii with keyboard and mouse on a PC.
 
