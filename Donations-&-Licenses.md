@@ -305,7 +305,7 @@ ScummVM allows you to play classic graphic point-and-click adventure games, text
 [Licenses](https://github.com/scummvm/scummvm/blob/master/COPYING)
 
 # Other Licenses
-Here we showcase the licenses of projects / functions we might use in part, got inspired by the code or want to give special credit.
+Here we showcase the licenses of projects / functions we might use in part, got inspired by the code/solutions or want to give special credit.
 
 ## Capsimg
 
