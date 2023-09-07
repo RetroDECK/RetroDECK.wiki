@@ -87,7 +87,7 @@ Maker of [pixelitos](https://github.com/ItzSelenux/pixelitos-icon-theme)
 # Special Thanks
  We want give special thanks to: 
 * Our [Patreons](https://www.patreon.com/RetroDECK) that keeps the build servers running and provide feedback.
-* All related emulation projects.
+* All related emulation, frontend and software projects that we are dependent on. More info here: [[Donations & Licenses]]
 * All people that have put both time and money into emulation projects.
 * All the users who help others with support, guidance and good spirit.
 * All the users who help with testing and reporting issues.
