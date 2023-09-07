@@ -47,10 +47,29 @@ By donating to ES-DE you support the development of the interface RetroDECK and 
 From their Patreon:
 _Support me in covering basic project costs such as web hosting, developer accounts and signing certificates as well as with buying hardware needed for development and testing._
 
-### Where to donate? 
+### Where to donate / support the project?
 
 Website - Paypal: 
 https://es-de.org/
 
 Patreon: 
 https://www.patreon.com/EmulationStation_DE
+
+## LibreRetro
+
+By donating to LibreRetro you support the development of RetroArch, Libretro and Lakka
+
+**LibreRetro will use those funds to:**
+Keep the development of their many projects alive as well as pay for the upkeep costs of hosting.  
+
+### Where to donate / support the project?
+
+[Teespring](https://teespring.com/stores/retroarch)
+
+[Patreon](https://www.patreon.com/libretro)
+
+[YouTube Membership](https://www.youtube.com/channel/UCjAimkVp-G_o6HK5MXujk9A/join)
+
+[Liberapay](https://liberapay.com/Libretro/donate)
+
+[BountySource](https://salt.bountysource.com/checkout/amount?team=libretro)
