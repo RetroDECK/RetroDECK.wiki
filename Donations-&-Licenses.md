@@ -81,7 +81,7 @@ CC0 & CC1
 
 # Emulators: Multi Emulators
 
-## LibreRetro
+## LibreRetro - RetroArch
 
 The LibreRetro Team makes RetroArch, Libretro and Lakka
 
