@@ -3,7 +3,7 @@ RetroDECK is nothing without our dependencies without them this project and many
 If you don't want to donate to RetroDECK and you might want to donate to the ES-DE interface or a specific emulator. 
 We support you no matter what, what ever choice you take from this list will be a good one for us all. 
 
-## RetroDECK
+# RetroDECK
 
 By donating to RetroDECK you support this project and the vision of a unified packaged retro experience. 
 
@@ -38,7 +38,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 [Patreon](https://www.patreon.com/RetroDECK)
 
-# Front-ends 
+# Frontends 
 
 ## EmulationStation Desktop Edition (ES-DE)
 
