@@ -62,6 +62,6 @@
 - [[RetroDECK: Credits and The Team]]
 - [[RetroDECK: The story of RetroDECK]]
 - [[RetroDECK: Social media rules]]
-- [[Licences]]
+- [[Donations & Licenses]]
 - [[Archive]]
 
