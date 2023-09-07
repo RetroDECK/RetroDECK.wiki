@@ -103,3 +103,14 @@ Before donating check the current status on their Patreon.
 [Patreon](https://patreon.com/Nekotekina)
 
 [Alipay](https://rpcs3.net/alipay)
+
+## Duckstation
+
+DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusing on playability, speed, and long-term maintainability. The goal is to be as accurate as possible while maintaining performance suitable for low-end devices. "Hack" options are discouraged, the default configuration should support all playable games with only some of the enhancements having compatibility issues.
+
+
+### Where to donate / support the project?
+We have not found a donation link to this project at this time 
+
+### License 
+[License](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
