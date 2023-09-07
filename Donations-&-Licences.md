@@ -160,3 +160,14 @@ Yuzu is the world's most popular, open-source, Nintendo Switch emulator — star
 
 ### Licenses
 [Licenses](https://github.com/yuzu-emu/yuzu/blob/master/LICENSE.txt) 
+
+## Citra
+
+Citra is the world's most popular, open-source, Nintendo 3DS emulator.
+It is written in C++ with portability in mind and builds are actively maintained for Windows, Linux, Android and macOS.
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/citraemu) 
+
+### Licenses
+[Licenses](https://github.com/citra-emu/citra/blob/master/license.txt) 
