@@ -83,7 +83,7 @@ Over the last couple of years Kenny.nl have released [30,000+](https://kenney.nl
 ### Licenses 
 CC0 & CC1 
 
-# Emulators: Multi Emulators
+# Emulators: Multi-system
 
 ## LibreRetro - RetroArch
 
