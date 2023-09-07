@@ -87,6 +87,8 @@ CC0 & CC1
 
 ## LibreRetro - RetroArch
 
+![](https://docs.libretro.com/image/branding/invader.png)
+
 The LibreRetro Team makes RetroArch, Libretro and Lakka
 
 ### Where to donate / support the project?
@@ -105,6 +107,8 @@ The LibreRetro Team makes RetroArch, Libretro and Lakka
 [Licenses](https://docs.libretro.com/development/licenses/) 
 
 ## MAME
+<img src="https://www.mamedev.org/_include/img/logo-mame.png" width="350">
+
 
 MAME is a multi-purpose emulation framework.
 
