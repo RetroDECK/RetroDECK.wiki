@@ -303,3 +303,6 @@ ScummVM allows you to play classic graphic point-and-click adventure games, text
 ## Pixelitos
 
 [Licenses](https://github.com/ItzSelenux/pixelitos-icon-theme/blob/main/LICENSE)
+
+## Lutris 
+[Licenses](https://github.com/lutris/lutris/blob/master/LICENSE) 
