@@ -108,7 +108,7 @@ The LibreRetro Team makes RetroArch, Libretro and Lakka
 [Licenses](https://docs.libretro.com/development/licenses/) 
 
 ## MAME
-<img src="https://www.mamedev.org/_include/img/logo-mame.png" width="150">
+<img src="https://www.mamedev.org/_include/img/logo-mame.png" width="180">
 
 
 MAME is a multi-purpose emulation framework.
@@ -128,7 +128,7 @@ We have not found a donation link to this project at this time or the project do
 
 ## RPCS3
 
-![](https://avatars.githubusercontent.com/u/8070735?s=200&v=4)
+<img src="https://avatars.githubusercontent.com/u/8070735?s=200&v=4" width="150">
 
 The world's first free and open-source PlayStation 3 emulator/debugger, written in C++ for Windows, Linux, macOS and FreeBSD.
 
@@ -158,7 +158,7 @@ We have not found a donation link to this project at this time or the project do
 
 ## PPSSPP
 
-<img src="https://github.com/hrydgard/ppsspp/blob/master/icons/icon-114.pn" width="150">
+<img src="https://github.com/hrydgard/ppsspp/blob/master/icons/icon-114.png" width="150">
 
 PPSSPP can run your PSP games on your PC or Android phone in full HD resolution or even higher. It can also upscale textures to make them sharper, and you can enable post-processing shaders to adjust color and brightness the way you like, and other effects.
 
