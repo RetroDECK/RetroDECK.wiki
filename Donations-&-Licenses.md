@@ -144,7 +144,8 @@ Before donating check the current status on their Patreon.
 
 ## Duckstation
 
-![](https://github.com/stenzek/duckstation/blob/e6d5fa43af49c3407af8229f893dbdd738c9d3dd/src/duckstation-qt/resources/icons/duck_128.png?raw=true)
+
+<img src="https://github.com/stenzek/duckstation/blob/e6d5fa43af49c3407af8229f893dbdd738c9d3dd/src/duckstation-qt/resources/icons/duck_128.png" width="150">
 
 DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusing on playability, speed, and long-term maintainability. The goal is to be as accurate as possible while maintaining performance suitable for low-end devices. "Hack" options are discouraged, the default configuration should support all playable games with only some of the enhancements having compatibility issues.
 
@@ -157,7 +158,7 @@ We have not found a donation link to this project at this time or the project do
 
 ## PPSSPP
 
-![](https://github.com/hrydgard/ppsspp/blob/master/icons/icon-114.png?raw=true)
+<img src="https://github.com/hrydgard/ppsspp/blob/master/icons/icon-114.pn" width="150">
 
 PPSSPP can run your PSP games on your PC or Android phone in full HD resolution or even higher. It can also upscale textures to make them sharper, and you can enable post-processing shaders to adjust color and brightness the way you like, and other effects.
 
@@ -169,7 +170,7 @@ PPSSPP can run your PSP games on your PC or Android phone in full HD resolution 
 
 ## PCSX2
 
-![](https://github.com/PCSX2/pcsx2/blob/master/pcsx2-qt/resources/icons/logo.png)
+<img src="https://github.com/PCSX2/pcsx2/blob/master/pcsx2-qt/resources/icons/logo.png" width="150">
 
 PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware and this allows you to play PS2 games on your PC, with many additional features and benefits.
 
@@ -182,7 +183,7 @@ PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to 
 
 ## Vita3K
 
-![](https://github.com/Vita3K/Vita3K/blob/master/data/image/icon.png?raw=true)
+<img src="https://github.com/Vita3K/Vita3K/blob/master/data/image/icon.png" width="150">
 
 Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS and Android.
 
@@ -197,7 +198,7 @@ Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS an
 
 ## Dolphin
 
-<img src="https://github.com/dolphin-emu/dolphin/blob/master/Data/dolphin-emu.png" width="250">
+<img src="https://github.com/dolphin-emu/dolphin/blob/master/Data/dolphin-emu.png" width="150">
 
 Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
 
@@ -209,7 +210,7 @@ We have not found a donation link to this project at this time or the project do
 
 ## Primehack
 
-<img src="https://github.com/Kekun/primehack/blob/master/Data/dolphin-emu.png" width="250">
+<img src="https://github.com/Kekun/primehack/blob/master/Data/dolphin-emu.png" width="150">
 
 PrimeHack is a modified version of [Dolphin-Emu](https://github.com/dolphin-emu/dolphin) solely for playing Metroid Prime Trilogy for Wii with keyboard and mouse on a PC.
 
