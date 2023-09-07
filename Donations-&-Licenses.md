@@ -127,6 +127,8 @@ We have not found a donation link to this project at this time or the project do
 
 ## RPCS3
 
+![](https://avatars.githubusercontent.com/u/8070735?s=200&v=4)
+
 The world's first free and open-source PlayStation 3 emulator/debugger, written in C++ for Windows, Linux, macOS and FreeBSD.
 
 ### Where to donate / support the project?
@@ -140,6 +142,8 @@ Before donating check the current status on their Patreon.
 [Alipay](https://rpcs3.net/alipay)
 
 ## Duckstation
+
+
 
 DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusing on playability, speed, and long-term maintainability. The goal is to be as accurate as possible while maintaining performance suitable for low-end devices. "Hack" options are discouraged, the default configuration should support all playable games with only some of the enhancements having compatibility issues.
 
