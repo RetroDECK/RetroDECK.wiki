@@ -10,7 +10,7 @@ There are even more emulators, software, frontends and assets out there that are
 This is not a complete list of all Emulators or Frontends for the entire internet. 
 
 # RetroDECK
-<img src="https://github.com/XargonWan/RetroDECK/raw/main/res/logo.png" width="750">
+<img src="https://github.com/XargonWan/RetroDECK/raw/main/res/logo.png" width="550">
 
 By donating to RetroDECK you support this project and the vision of a unified packaged retro experience. 
 
@@ -52,7 +52,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 ## EmulationStation Desktop Edition (ES-DE)
 
-<img src="https://es-de.org/____impro/1/onewebmedia/ES-DE_logo.png" width="250">
+<img src="https://es-de.org/____impro/1/onewebmedia/ES-DE_logo.png" width="150">
 
 EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launching games from your multi-platform game collection.
 
@@ -72,7 +72,7 @@ EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launchin
 
 ## Kenny.nl
 
-<img src="https://kenney.nl/data/img/logo.png" width="250">
+<img src="https://kenney.nl/data/img/logo.png" width="150">
 
 Over the last couple of years Kenny.nl have released [30,000+](https://kenney.nl/assets) images, audio files and 3D models for anyone to use in any kind of project, all dedicated to the public domain. Thanks to your donation Kenny.nl can create even more content and support developers, students and teachers all over the world.
 
@@ -88,7 +88,7 @@ CC0 & CC1
 
 ## LibreRetro - RetroArch
 
-<img src="https://docs.libretro.com/image/branding/invader.png" width="250">
+<img src="https://docs.libretro.com/image/branding/invader.png" width="150">
 
 The LibreRetro Team makes RetroArch, Libretro and Lakka
 
@@ -108,7 +108,7 @@ The LibreRetro Team makes RetroArch, Libretro and Lakka
 [Licenses](https://docs.libretro.com/development/licenses/) 
 
 ## MAME
-<img src="https://www.mamedev.org/_include/img/logo-mame.png" width="250">
+<img src="https://www.mamedev.org/_include/img/logo-mame.png" width="150">
 
 
 MAME is a multi-purpose emulation framework.
