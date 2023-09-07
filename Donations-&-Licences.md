@@ -69,9 +69,13 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 Over the last couple of years I've released [30,000+](https://kenney.nl/assets) images, audio files and 3D models for anyone to use in any kind of project, all dedicated to the public domain. Thanks to your donation I can create even more content and support developers, students and teachers all over the world.
 
+### Kenny.nl will use those funds to:
+Keep the Kenny.nl project going
+
 
 ### Where to donate / support the project?
 [Patreon](https://www.patreon.com/kenney) 
+
 [itch.io](https://kenney.itch.io/kenney-donation) 
 
 # Emulators
