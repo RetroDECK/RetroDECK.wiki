@@ -160,10 +160,19 @@ PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to 
 
 [Github Sponsor](https://github.com/sponsors/PCSX2)
 
-
 ### Licenses
 [Licenses](https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3) 
 
+## Vita3K
+
+Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS and Android.
+
+### Where to donate / support the project?
+
+[Ko-fi](https://ko-fi.com/vita3k/tiers)
+
+### Licenses
+[Licenses](hhttps://github.com/Vita3K/Vita3K/blob/master/COPYING.txt) 
 
 # Emulators: Nintendo
 
@@ -231,7 +240,6 @@ melonDS aims at providing fast and accurate Nintendo DS emulation. While it is s
 [Licenses](https://github.com/melonDS-emu/melonDS/blob/master/LICENSE) 
 
 
-
 ## Cemu
 
 Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. It's written in C/C++ and is being actively developed with new features and fixes to increase compatibility, convenience and usability.
@@ -253,5 +261,15 @@ Xenia is an experimental emulator for the Xbox 360.
 
 ### Licenses
 [Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE)
+
+## Xemu
+
+A free and open-source application that emulates the original Microsoft Xbox game console, enabling people to play their original Xbox games on Windows, macOS, and Linux systems.
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/mborgerson) 
+
+### Licenses
+[Licenses](https://github.com/xemu-project/xemu/tree/master/licenses)
 
 
