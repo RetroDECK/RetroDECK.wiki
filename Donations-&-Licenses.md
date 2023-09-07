@@ -39,7 +39,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 [Patreon](https://www.patreon.com/RetroDECK)
 
 ### License
-[License](https://github.com/XargonWan/RetroDECK/blob/main/LICENSE) 
+[Licenses](https://github.com/XargonWan/RetroDECK/blob/main/LICENSE) 
 
 # Frontends 
 
@@ -55,7 +55,7 @@ EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launchin
 [Patreon](https://www.patreon.com/EmulationStation_DE)
 
 ### Licenses
-[LICENSE](https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE)
+[License](https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE)
 
 [Licenses](https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses) 
 
@@ -117,7 +117,7 @@ DuckStation is an simulator/emulator of the Sony PlayStation(TM) console, focusi
 We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### License 
-[License](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
+[Licenses](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
 
 ## Dolphin
 Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
@@ -126,7 +126,7 @@ Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube
 Dolphin does not take donations
 
 ### Licenses 
-[LICENSES](https://github.com/dolphin-emu/dolphin/tree/master/LICENSES) 
+[Licenses](https://github.com/dolphin-emu/dolphin/tree/master/LICENSES) 
 
 ## Primehack
 
@@ -190,4 +190,14 @@ Xenia is an experimental emulator for the Xbox 360.
 [Patreon](https://www.patreon.com/xenia_project) 
 
 ### Licenses
-[Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE) 
+[Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE)
+
+## Cemu
+
+Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. It's written in C/C++ and is being actively developed with new features and fixes to increase compatibility, convenience and usability.
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/cemu)  
+
+### Licenses
+[Licenses](https://github.com/cemu-project/Cemu/blob/main/LICENSE.txt) 
