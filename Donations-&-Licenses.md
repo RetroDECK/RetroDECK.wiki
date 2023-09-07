@@ -340,6 +340,10 @@ We have not found a donation link to this project at this time or the project do
 
 ## ScummVM
 
+
+<img src="https://github.com/scummvm/scummvm/blob/master/icons/scummvm.svg" width="150">
+
+
 ScummVM allows you to play classic graphic point-and-click adventure games, text adventure games, and RPGs, as long as you already have the game data files. ScummVM replaces the executable files shipped with the games, which means you can now play your favorite games on all your favorite devices.
 
 ### Where to donate / support the project?
