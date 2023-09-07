@@ -300,7 +300,7 @@ We have not found a donation link to this project at this time or the project do
 ### Licenses
 [Licenses](https://github.com/scummvm/scummvm/blob/master/COPYING)
 
-# Other
+# Other Licenses
 
 ## Capsimg
 
