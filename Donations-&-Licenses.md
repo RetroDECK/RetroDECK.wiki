@@ -104,7 +104,9 @@ MAME's purpose is to preserve decades of software history. As electronic technol
 We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### Licenses
+
 [Copy License](https://github.com/mamedev/mame/blob/master/COPYING) 
+
 [Licenses](https://github.com/mamedev/mame#license) 
 
 # Emulators: Sony
