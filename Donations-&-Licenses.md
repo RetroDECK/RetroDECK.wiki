@@ -304,6 +304,17 @@ ScummVM allows you to play classic graphic point-and-click adventure games, text
 ### Licenses
 [Licenses](https://github.com/scummvm/scummvm/blob/master/COPYING)
 
+
+## Solarus
+
+Solarus is a free and open-source 2D game engine written in C++, that can run games scripted in Lua. It has been designed with 16-bit classic Action-RPGs in mind, and is available on a wide range of platforms.
+
+### Where to donate / support the project?
+[Liberapay](https://liberapay.com/solarus-labs/donate) 
+
+### Licenses
+[Licenses](https://gitlab.com/solarus-games/solarus/-/blob/dev/license.txt)
+
 # Other Licenses
 Here we showcase the licenses of projects / functions we might use in part, got inspired by the code/solutions or want to give special credit.
 
