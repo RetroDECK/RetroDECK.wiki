@@ -171,3 +171,13 @@ It is written in C++ with portability in mind and builds are actively maintained
 
 ### Licenses
 [Licenses](https://github.com/citra-emu/citra/blob/master/license.txt) 
+
+## Ryujinx
+
+Ryujinx is an open-source Nintendo Switch emulator, created by gdkchan, written in C#. This emulator aims at providing excellent accuracy and performance, a user-friendly interface and consistent builds. It was written from scratch and development on the project began in September 2017.
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/ryujinx) 
+
+### Licenses
+[Licenses](https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt) 
