@@ -7,7 +7,7 @@ We support you no matter what, what ever choice you take from this list will be 
 
 By donating to RetroDECK you support this project and the vision of a unified packaged retro experience. 
 
-## We will use those funds to:
+**We will use those funds to:**
 
 **Pay the running upkeep costs**
 * Web hosting
@@ -34,7 +34,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 * Expose more emulator settings to the users in a easy way
 * Push for better peripherals support in Linux even beyond RetroDECK (Do more broad Linux goodwill)
 
-### Where to donate?
+### Where to donate / support the project?
 
 [Patreon](https://www.patreon.com/RetroDECK)
 
