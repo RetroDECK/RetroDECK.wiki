@@ -172,7 +172,7 @@ Vita3K is an experimental PlayStation Vita emulator for Windows, Linux, macOS an
 [Ko-fi](https://ko-fi.com/vita3k/tiers)
 
 ### Licenses
-[Licenses](hhttps://github.com/Vita3K/Vita3K/blob/master/COPYING.txt) 
+[Licenses](https://github.com/Vita3K/Vita3K/blob/master/COPYING.txt) 
 
 # Emulators: Nintendo
 
