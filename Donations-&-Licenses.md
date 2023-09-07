@@ -291,6 +291,8 @@ Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a pl
 
 ## Xenia
 
+<img src="https://github.com/xenia-project/xenia/blob/master/assets/icon/256.png" width="150">
+
 Xenia is an experimental emulator for the Xbox 360. 
 
 ### Where to donate / support the project?
@@ -300,6 +302,8 @@ Xenia is an experimental emulator for the Xbox 360.
 [Licenses](https://github.com/xenia-project/xenia/blob/master/LICENSE)
 
 ## Xemu
+
+<img src="https://github.com/xemu-project/xemu/blob/master/ui/icons/qemu_256x256.png" width="150">
 
 A free and open-source application that emulates the original Microsoft Xbox game console, enabling people to play their original Xbox games on Windows, macOS, and Linux systems.
 
@@ -312,6 +316,9 @@ A free and open-source application that emulates the original Microsoft Xbox gam
 # Software
 
 ## OpenBOR
+
+<img src="https://github.com/DCurrent/openbor/blob/master/engine/symbian/openbor.svg" width="150">
+
 
 OpenBOR is a royalty free sprite-based side scrolling gaming engine. From humble beginnings in 2004, it has since grown into the most versatile, easy to use, and powerful engine of its type you will find anywhere. 
 
