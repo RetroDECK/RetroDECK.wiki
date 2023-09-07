@@ -63,6 +63,16 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 [/tree/master/licenses](https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses) 
 
+# Art & Assets 
+
+## Kenny.nl
+
+Over the last couple of years I've released [30,000+](https://kenney.nl/assets) images, audio files and 3D models for anyone to use in any kind of project, all dedicated to the public domain. Thanks to your donation I can create even more content and support developers, students and teachers all over the world.
+
+
+### Where to donate / support the project?
+[Patreon](https://www.patreon.com/kenney) 
+[itch.io](https://kenney.itch.io/kenney-donation) 
 
 # Emulators
 
@@ -86,6 +96,8 @@ Keep the development of their many projects alive as well as pay for the upkeep 
 
 [BountySource](https://salt.bountysource.com/checkout/amount?team=libretro)
 
+### Licenses 
+[Licenses](https://docs.libretro.com/development/licenses/) 
 
 ## RPCS3
 
