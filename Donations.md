@@ -38,16 +38,16 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 Patreon: https://www.patreon.com/RetroDECK
 
-# EmulationStation Desktop Edition (ES-DE)
+## EmulationStation Desktop Edition (ES-DE)
 
 By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
 
-## ES-DE will use those funds to:
+**ES-DE will use those funds to:**
 
 From their Patreon:
 _Support me in covering basic project costs such as web hosting, developer accounts and signing certificates as well as with buying hardware needed for development and testing._
 
-## Where to donate? 
+### Where to donate? 
 
 Website: 
 https://es-de.org/
