@@ -1,4 +1,4 @@
-# Information
+# Information on donations 
 RetroDECK is nothing without our dependencies without them this project and many others like us can not exist. 
 If you don't want to donate to RetroDECK and you might want to donate to the ES-DE interface or a specific emulator. 
 We support you no matter what, what ever choice you take from this list will be a good one for us all. 
@@ -49,7 +49,6 @@ EmulationStation Desktop Edition (ES-DE) is a frontend for browsing and launchin
 
 
 ### Where to donate / support the project?
-By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
 
 [Website - Paypal](https://es-de.org/)
 
