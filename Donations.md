@@ -49,9 +49,8 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 ### Where to donate? 
 
-Website: 
+Website - Paypal: 
 https://es-de.org/
-The Website contains a paypal link for one time donations. 
 
 Patreon: 
 https://www.patreon.com/EmulationStation_DE
