@@ -80,7 +80,7 @@ Did some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 ### MorGuux
 Made the RetroDECK steamdb graphics for the old logo
 
-### Pixelguin
+### [Pixelguin](https://github.com/Pixelguin)
 Made the new logo and steamdb graphics
 
 ### teotwaki
