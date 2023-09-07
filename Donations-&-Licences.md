@@ -134,6 +134,18 @@ We have not found a donation link to this project at this time
 [License](https://github.com/stenzek/duckstation/blob/master/LICENSE) 
 
 ## Dolphin
+Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube and the Wii. It allows PC gamers to enjoy games for these two consoles in full HD (1080p) with several enhancements: compatibility with all PC controllers, turbo speed, networked multiplayer, and even more! 
+
+### Where to donate / support the project?
+Dolphin does not take donations
 
 ### Licenses 
 [LICENSES](https://github.com/dolphin-emu/dolphin/tree/master/LICENSES) 
+
+## Primehack
+
+### Where to donate / support the project?
+Primehack does not take donations
+
+### Licenses
+[Licenses](https://github.com/Kekun/primehack/tree/master/LICENSES) 
