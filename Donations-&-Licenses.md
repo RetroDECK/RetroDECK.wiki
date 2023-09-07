@@ -294,9 +294,6 @@ ScummVM allows you to play classic graphic point-and-click adventure games, text
 ### Where to donate / support the project?
 [Website - Paypal](https://www.scummvm.org/) 
 
-### Where to donate / support the project?
-We have not found a donation link to this project at this time or the project does not support donations. 
-
 ### Licenses
 [Licenses](https://github.com/scummvm/scummvm/blob/master/COPYING)
 
