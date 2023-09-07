@@ -60,9 +60,6 @@ Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
 ### [Weestuarty](https://github.com/Weestuarty)
 Theme creator for ES-DE 
 
-### [lilbud](https://github.com/lilbud) 
-Theme creator for ES-DE and other projects.
-
 ## Others
 
 ### [Niroku](https://github.com/Hew-ux)
@@ -73,6 +70,9 @@ Helps with community management, is also part of [Batocera](https://batocera.org
 Creator of RomM and other projects. 
 
 # Additional credits
+
+### [lilbud](https://github.com/lilbud) 
+Have done some themes for ES-DE.
 
 ### [RavenKilit](https://github.com/RavenKilit)
 Did some code and testning, contributed to [AmberELEC](https://amberelec.org/)
