@@ -49,7 +49,7 @@ Does bleeding edge cooker testing (lives in the danger zone), some feature sugge
 
 # Collaborators
 
-### [Niroku / Atari](https://github.com/Hew-ux)
+### [Niroku](https://github.com/Hew-ux)
 Helps with community management, is also part of [Batocera](https://batocera.org/)
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
@@ -57,6 +57,9 @@ Maker of EmulationStation Desktop Edition
 
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
+
+### Weestuarty
+Theme creator for ES-DE 
 
 ### [Zurdi](https://github.com/zurdi15)
 Creator of RomM and other projects. 
