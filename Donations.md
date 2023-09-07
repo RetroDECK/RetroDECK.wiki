@@ -36,7 +36,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 ## Where to donate?
 
-Patreon: https://www.patreon.com/RetroDECK
+[Patreon](https://www.patreon.com/RetroDECK)
 
 ## EmulationStation Desktop Edition (ES-DE)
 
@@ -49,11 +49,10 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 ### Where to donate / support the project?
 
-Website - Paypal: 
-https://es-de.org/
+[Website - Paypal](https://es-de.org/)
 
-Patreon: 
-https://www.patreon.com/EmulationStation_DE
+[Patreon](https://www.patreon.com/EmulationStation_DE)
+
 
 ## LibreRetro
 
