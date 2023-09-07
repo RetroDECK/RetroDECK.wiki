@@ -27,11 +27,12 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 * Special peripherals.
 
 **Make RetroDECK better**
-Develop more Configurator functions
-Develop better integrations
-Develop broad new functions and features
-Expose more emulator settings to the users in a easy way
-Push for better peripherals support in Linux even beyond RetroDECK
+
+* Develop more Configurator functions
+* Develop better integrations
+* Develop broad new functions and features
+* Expose more emulator settings to the users in a easy way
+* Push for better peripherals support in Linux even beyond RetroDECK
 
 
 ### Do more broad Linux good will
