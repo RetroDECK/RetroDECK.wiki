@@ -77,7 +77,7 @@ Creator of RomM and other projects.
 ### [RavenKilit](https://github.com/RavenKilit)
 Did some code and testning, contributed to [AmberELEC](https://amberelec.org/)
 
-### MorGuux
+### [MorGuux](https://github.com/MorGuux)
 Made the RetroDECK steamdb graphics for the old logo
 
 ### [Pixelguin](https://github.com/Pixelguin)
