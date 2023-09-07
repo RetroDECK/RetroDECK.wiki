@@ -38,6 +38,9 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 [Patreon](https://www.patreon.com/RetroDECK)
 
+### License
+[License](https://github.com/XargonWan/RetroDECK/blob/main/LICENSE) 
+
 # Frontends 
 
 ## EmulationStation Desktop Edition (ES-DE)
