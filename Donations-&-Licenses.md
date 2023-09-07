@@ -1,6 +1,6 @@
 # Information on donations 
 RetroDECK is nothing without our dependencies without them this project and many others like us can not exist. 
-If you don't want to donate to RetroDECK and you might want to donate to the ES-DE interface or a specific emulator. 
+If you don't want to donate to RetroDECK and you might want to donate to the ES-DE frontend, art assets or a specific emulator. 
 We support you no matter what, what ever choice you take from this list will be a good one for us all. 
 
 # RetroDECK
