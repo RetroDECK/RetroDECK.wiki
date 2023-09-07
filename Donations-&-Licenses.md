@@ -170,7 +170,7 @@ PPSSPP can run your PSP games on your PC or Android phone in full HD resolution 
 
 ## PCSX2
 
-<img src="https://github.com/PCSX2/pcsx2/blob/master/pcsx2-qt/resources/icons/logo.png" width="150">
+<img src="https://github.com/PCSX2/pcsx2/blob/master/pcsx2-qt/resources/icons/logo.png" width="180">
 
 PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware and this allows you to play PS2 games on your PC, with many additional features and benefits.
 
