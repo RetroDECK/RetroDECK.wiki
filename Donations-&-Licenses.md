@@ -222,13 +222,15 @@ We have not found a donation link to this project at this time or the project do
 
 ## Yuzu
 
+<img src="https://raw.githubusercontent.com/yuzu-emu/yuzu/69949e7964effcdfc5f101cadaf95d7c430ae677/dist/yuzu.svg" width="150">
+
 Yuzu is the world's most popular, open-source, Nintendo Switch emulator — started by the creators of Citra.
 
 ### Where to donate / support the project?
 [Patreon](https://www.patreon.com/yuzuteam) 
 
 ### Licenses
-[Licenses](https://github.com/yuzu-emu/yuzu/blob/master/LICENSE.txt) 
+[Licenses](https://github.com/yuzu-emu/yuzu/tree/master/LICENSES) 
 
 ## Citra
 
