@@ -224,3 +224,17 @@ melonDS aims at providing fast and accurate Nintendo DS emulation. While it is s
 
 ### Licenses
 [Licenses](https://github.com/melonDS-emu/melonDS/blob/master/LICENSE) 
+
+
+## PCSX2
+
+PCSX2 is a free and open-source PlayStation 2 (PS2) emulator. Its purpose is to emulate the PS2's hardware and this allows you to play PS2 games on your PC, with many additional features and benefits.
+
+### Where to donate / support the project?
+
+[Github Sponsor](https://github.com/sponsors/PCSX2)
+
+
+### Licenses
+[Licenses](https://github.com/PCSX2/pcsx2/blob/master/COPYING.GPLv3) 
+
