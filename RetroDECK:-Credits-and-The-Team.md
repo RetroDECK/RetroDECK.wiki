@@ -58,7 +58,7 @@ Maker of EmulationStation Desktop Edition
 ### [anthonycaccese](https://github.com/anthonycaccese/)
 Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
 
-### Weestuarty
+### [Weestuarty](https://github.com/Weestuarty)
 Theme creator for ES-DE 
 
 ### [Zurdi](https://github.com/zurdi15)
