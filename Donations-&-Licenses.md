@@ -279,9 +279,6 @@ A free and open-source application that emulates the original Microsoft Xbox gam
 GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities 
 
 ### Where to donate / support the project?
-[Patreon](https://www.patreon.com/mborgerson) 
-
-### Where to donate / support the project?
 We have not found a donation link to this project at this time or the project does not support donations. 
 
 ### Licenses
