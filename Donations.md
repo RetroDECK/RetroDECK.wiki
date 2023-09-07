@@ -34,7 +34,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 * Expose more emulator settings to the users in a easy way
 * Push for better peripherals support in Linux even beyond RetroDECK (Do more broad Linux goodwill)
 
-## Where to donate?
+### Where to donate?
 
 [Patreon](https://www.patreon.com/RetroDECK)
 
@@ -59,6 +59,7 @@ _Support me in covering basic project costs such as web hosting, developer accou
 By donating to LibreRetro you support the development of RetroArch, Libretro and Lakka
 
 **LibreRetro will use those funds to:**
+
 Keep the development of their many projects alive as well as pay for the upkeep costs of hosting.  
 
 ### Where to donate / support the project?
