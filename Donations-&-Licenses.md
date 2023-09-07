@@ -201,3 +201,13 @@ Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a pl
 
 ### Licenses
 [Licenses](https://github.com/cemu-project/Cemu/blob/main/LICENSE.txt) 
+
+## PPSSPP
+
+PPSSPP can run your PSP games on your PC or Android phone in full HD resolution or even higher. It can also upscale textures to make them sharper, and you can enable post-processing shaders to adjust color and brightness the way you like, and other effects.
+
+### Where to donate / support the project?
+[PPSSPP Gold](https://www.ppsspp.org/buygold)  
+
+### Licenses
+[Licenses](https://github.com/hrydgard/ppsspp/blob/master/LICENSE.TXT) 
