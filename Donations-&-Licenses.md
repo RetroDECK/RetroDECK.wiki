@@ -45,7 +45,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 [Patreon](https://www.patreon.com/RetroDECK)
 
-### License
+### Licenses
 [Licenses](https://github.com/XargonWan/RetroDECK/blob/main/LICENSE) 
 
 # Frontends 
