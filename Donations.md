@@ -42,7 +42,7 @@ By donating to RetroDECK you support this project and the vision of a unified pa
 
 By donating to ES-DE you support the development of the interface RetroDECK and others are dependent on.
 
-**ES-DE will use those funds to:**
+### ES-DE will use those funds to:
 
 From their Patreon:
 _Support me in covering basic project costs such as web hosting, developer accounts and signing certificates as well as with buying hardware needed for development and testing._
@@ -58,7 +58,7 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 By donating to LibreRetro you support the development of RetroArch, Libretro and Lakka
 
-**LibreRetro will use those funds to:**
+### LibreRetro will use those funds to:
 
 Keep the development of their many projects alive as well as pay for the upkeep costs of hosting.  
 
