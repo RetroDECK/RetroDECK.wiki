@@ -54,6 +54,8 @@ _Support me in covering basic project costs such as web hosting, developer accou
 [Patreon](https://www.patreon.com/EmulationStation_DE)
 
 
+# Emulators
+
 ## LibreRetro
 
 By donating to LibreRetro you support the development of RetroArch, Libretro and Lakka
