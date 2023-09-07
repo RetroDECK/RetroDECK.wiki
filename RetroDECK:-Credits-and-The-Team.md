@@ -49,8 +49,7 @@ Does bleeding edge cooker testing (lives in the danger zone), some feature sugge
 
 # Collaborators
 
-### [Niroku](https://github.com/Hew-ux)
-Helps with community management, is also part of [Batocera](https://batocera.org/)
+## The ES-DE Group
 
 ### [Leon Styhre](https://gitlab.com/leonstyhre)
 Maker of EmulationStation Desktop Edition
@@ -60,6 +59,15 @@ Theme creator for ES-DE and [AmberELEC](https://amberelec.org/)
 
 ### [Weestuarty](https://github.com/Weestuarty)
 Theme creator for ES-DE 
+
+### [lilbud](https://github.com/lilbud) 
+Theme creator for ES-DE and other projects.
+
+## Others
+
+### [Niroku](https://github.com/Hew-ux)
+Helps with community management, is also part of [Batocera](https://batocera.org/)
+
 
 ### [Zurdi](https://github.com/zurdi15)
 Creator of RomM and other projects. 
