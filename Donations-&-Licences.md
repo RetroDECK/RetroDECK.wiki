@@ -57,6 +57,7 @@ _Support me in covering basic project costs such as web hosting, developer accou
 
 ### Licenses
 https://gitlab.com/es-de/emulationstation-de/-/blob/master/LICENSE
+
 https://gitlab.com/es-de/emulationstation-de/-/tree/master/licenses
 
 
