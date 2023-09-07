@@ -234,6 +234,8 @@ Yuzu is the world's most popular, open-source, Nintendo Switch emulator — star
 
 ## Citra
 
+<img src="https://github.com/citra-emu/citra/blob/master/dist/citra.svg" width="150">
+
 Citra is the world's most popular, open-source, Nintendo 3DS emulator.
 It is written in C++ with portability in mind and builds are actively maintained for Windows, Linux, Android and macOS.
 
@@ -245,6 +247,9 @@ It is written in C++ with portability in mind and builds are actively maintained
 
 ## Ryujinx
 
+<img src="https://raw.githubusercontent.com/Ryujinx/Ryujinx/210f4754849bf147a584695c0cced9d14c905f8e/distribution/misc/Logo.svg" width="150">
+
+
 Ryujinx is an open-source Nintendo Switch emulator, created by gdkchan, written in C#. This emulator aims at providing excellent accuracy and performance, a user-friendly interface and consistent builds. It was written from scratch and development on the project began in September 2017.
 
 ### Where to donate / support the project?
@@ -254,6 +259,9 @@ Ryujinx is an open-source Nintendo Switch emulator, created by gdkchan, written 
 [Licenses](https://github.com/Ryujinx/Ryujinx/blob/master/LICENSE.txt) 
 
 ## melonDS
+
+<img src="https://github.com/melonDS-emu/melonDS/blob/master/res/melon.svg" width="150">
+
 
 melonDS aims at providing fast and accurate Nintendo DS emulation. While it is still a work in progress, it has a pretty solid set of features:
 
@@ -268,6 +276,8 @@ melonDS aims at providing fast and accurate Nintendo DS emulation. While it is s
 
 
 ## Cemu
+
+<img src="https://github.com/cemu-project/Cemu/blob/main/src/resource/logo_1.png" width="150">
 
 Cemu, a Wii U emulator that is able to run most Wii U games and homebrew in a playable state. It's written in C/C++ and is being actively developed with new features and fixes to increase compatibility, convenience and usability.
 
