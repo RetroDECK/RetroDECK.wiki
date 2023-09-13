@@ -1,4 +1,4 @@
-# PCXS2 - Playstation 2
+# PCSX2 - Playstation 2
 The `~/retrodeck/texture_packs/PCSX2/` represents the `/PCSX2/textures/` folder in PCSX2.
 
 **Note:** <br>
