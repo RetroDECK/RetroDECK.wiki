@@ -1,13 +1,9 @@
 # Information on donations 
-RetroDECK is nothing without our dependencies without them this project and many others like us can not exist. 
-If you don't want to donate to RetroDECK and you might want to donate to the ES-DE frontend, art assets or a specific emulator. 
-We support you no matter what, what ever choice you take from this list will be a good one for us all. 
+RetroDECK is nothing without our dependencies without them this project and many others like us cannot exist. If you do not want to donate to RetroDECK and you might want to donate to the ES-DE front-end, art assets or a specific emulator. We support you no matter what, whatever choice you take from this list will be a good one for us all. 
 
-**Please note:** 
+**Please note:**
 
-We are trying to list current and future software we want to include in RetroDECK. More things will be added all the time.
-There are even more emulators, software, frontends and assets out there that are not part of the RetroDECK project for various other systems.
-This is not a complete list of all Emulators or Frontends for the entire internet. 
+We are trying to list current and future software we want to include in RetroDECK. More things will be added all the time. There are even more emulators, software, front-ends, and assets out there that are not part of the RetroDECK project for various other systems. This is not a complete list of all Emulators or Frontends for the entire internet. 
 
 # RetroDECK
 <img src="https://github.com/XargonWan/RetroDECK/raw/main/res/logo.png" width="550">
