@@ -60,7 +60,7 @@
 
 ## Credits & Other
 - [[RetroDECK: Credits and The Team]]
-- [[RetroDECK: The story of RetroDECK]]
+- [[RetroDECK: Story & Philosophy]]
 - [[RetroDECK: Social media rules]]
 - [[Donations & Licenses]]
 - [[Archive]]
