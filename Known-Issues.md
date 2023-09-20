@@ -1,5 +1,5 @@
 # Not yet officially implemented in RetroDECK
-Some of these features can be configured by the users manually but work is being done to implement across the board over time. 
+We are working on implementing all of these features over the big releases. Some will take longer time then others and we will also add more things to this list when needed. 
 
 **Missing features:**
 
