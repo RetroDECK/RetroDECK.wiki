@@ -3,13 +3,14 @@ Some of these features can be configured by the users manually but work is being
 
 **Missing features:**
 
-* Cloud saves
+* Cloud sync
 * Netplay
-* External controller support *
-* External display resolution support
-* Not all Emulators supported by ES-DE are included as of this moment (more will be added all the time).
-* A configurator that is controller usable 
+* External controller support and better gyro support (The CUP project) *
+* External dynamic display resolution support for borders etc.. (The MUG project)
+* All Emulators supported by ES-DE (not everything is included at this moment). 
+* A rebuilt configurator that is a godot application that support controller navigation. 
 * Better art
+* A profile system and multi-user system
 
 ( * External controller support "semi works" in some emulators if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI. Not all hotkey combinations will work how ever!)
 
