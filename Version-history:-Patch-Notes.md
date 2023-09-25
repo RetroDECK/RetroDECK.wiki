@@ -6,10 +6,12 @@
 - All Emulators, ES-DE and the included theme have been updated.
 
 ## Bugfixes & other changes: 
-- Added helper .txt files to the mod & texture pack folders. +
+- Added helper .txt files to the mod & texture pack folders.
 - The builtin changelog is now scrollable.
+- Loading bar color is after much debate once again red.
+- Gameboy Advanced & Game Gear integer scaling fixes.
 - Optimized and retooled the patching process for ES-DE.
-- Various fixes and optimizations to the RetroDECK build process .
+- Various fixes and optimizations to the RetroDECK build process.
 
 
 ## Known issues
