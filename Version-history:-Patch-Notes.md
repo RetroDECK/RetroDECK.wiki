@@ -9,7 +9,7 @@
 - Added helper .txt files to the mod & texture pack folders.
 - The builtin changelog is now scrollable.
 - The loading bar color is after much debate once again red.
-- Gameboy Advanced & Game Gear integer scaling fixes.
+- Gameboy Advanced & Game Gear integer scaling changes based on feedback. 
 - Optimized and retooled the patching process for ES-DE.
 - Various fixes and optimizations to the RetroDECK build process.
 
