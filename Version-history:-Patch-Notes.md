@@ -15,8 +15,7 @@
 
 
 ## Known issues
-- PPSSPP now have Retroachievements, but it is right now not configurable in the configurator (as it works a bit different the other emulators). You can still login normally from the PPSSPP interface. We hope to have a solution for at a later date. 
-
+- PPSSPP now have Retroachievements, but it is right now not configurable in the configurator (as it works a bit different the other emulators). You can still login normally from the PPSSPP interface. We hope to have a solution for it at a later date.
 
 ---
 
