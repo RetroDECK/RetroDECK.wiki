@@ -7,7 +7,7 @@
 
 ## Bugfixes & other changes: 
 - Added helper .txt files to the mod & texture pack folders. 
-- Optimized the patches for ES-DE.
+- Optimized and retooled the patching process for ES-DE.
 - Various fixes and optimizations to the RetroDECK build process .
 - Changelog is now scrollable.
 
