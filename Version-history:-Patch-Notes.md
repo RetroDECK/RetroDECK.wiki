@@ -3,15 +3,20 @@
 ### Release Date: TBA
 
 ## Updates:
-- All updateable emulators
-- Updated ES-DE to 2.1.1
+- All Emulators, ES-DE and the included theme have been updated.
 
-## Bug fixes:
-- Redone the patches for ES-DE
-- Updated theme
+## Bugfixes & other changes: 
+- Added helper .txt files to the mod & texture pack folders. 
+- Optimized the patches for ES-DE
+- Various fixes and optimizations to the RetroDECK build process 
 - Changelog is now scrollable
+
+## Known issues
+- PPSSPP now have Retroachievements, but it is right now not configurable in the configurator. You can still login normally from the PPSSPP interface. 
+
+
 ---
-<!--FULLSTOP-->
+
 
 # RetroDECK 0.7.1b
 
