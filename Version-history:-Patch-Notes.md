@@ -16,6 +16,7 @@
 
 ## Known issues
 - PPSSPP now have Retroachievements, but it is right now not configurable in the configurator (as it works a bit different the other emulators), we hope to have a solution for it at a later date. You can still login / logout / enable hardcore mode normally from the PPSSPP interface. 
+- Quitting the RetroArch GB core with the radial function makes the core swap the palette.
 
 ---
 
