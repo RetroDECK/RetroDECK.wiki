@@ -7,9 +7,9 @@
 
 ## Bugfixes & other changes: 
 - Added helper .txt files to the mod & texture pack folders. 
-- Optimized the patches for ES-DE
-- Various fixes and optimizations to the RetroDECK build process 
-- Changelog is now scrollable
+- Optimized the patches for ES-DE.
+- Various fixes and optimizations to the RetroDECK build process .
+- Changelog is now scrollable.
 
 ## Known issues
 - PPSSPP now have Retroachievements, but it is right now not configurable in the configurator. You can still login normally from the PPSSPP interface. 
