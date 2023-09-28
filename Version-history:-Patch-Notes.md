@@ -3,7 +3,10 @@
 ### Release Date: 28/09/2023
 
 ## Updates:
-- All Emulators, ES-DE and the included theme have been updated.
+- Standalone emulators. 
+- ES-DE.
+- RetroArch with cores.
+- The included ES-DE theme.
 
 ## Bugfixes & other changes: 
 - Added helper .txt files to the mod & texture pack folders.
