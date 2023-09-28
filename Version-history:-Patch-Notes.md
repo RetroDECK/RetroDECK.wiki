@@ -1,6 +1,6 @@
 # RetroDECK 0.7.2b
 
-### Release Date: around 27/09/2023
+### Release Date: 28/09/2023
 
 ## Updates:
 - All Emulators, ES-DE and the included theme have been updated.
