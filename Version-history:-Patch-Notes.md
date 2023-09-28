@@ -5,10 +5,10 @@
 ## Updates:
 The following has been updated
 
-- All standalone emulators. 
-- EmulationStation Desktop Edition (ES-DE).
-- RetroArch and cores.
-- The included ES-DE themes.
+- All standalone emulators
+- EmulationStation Desktop Edition (ES-DE)
+- RetroArch and cores
+- The included ES-DE themes
 
 ## Bugfixes & other changes: 
 - Added helper .txt files to the mod & texture pack folders.
