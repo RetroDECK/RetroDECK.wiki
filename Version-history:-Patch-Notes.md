@@ -3,7 +3,7 @@
 ### Release Date: 28/09/2023
 
 ## Updates:
-The following has been updated
+The following features have been updated
 
 - All standalone emulators
 - EmulationStation Desktop Edition (ES-DE)
