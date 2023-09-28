@@ -22,7 +22,7 @@ The following features have been updated
 ## Known issues
 - PPSSPP: Retroachievements is in the latest version, you can login / logout / enable hardcore mode normally from the emulators interface. It is right now not configurable in the Configurator (as it works a bit different the other emulators), we hope to have a solution for it at a later date. 
 - RetroArch: Quitting the Gambatte core with the `Quit` radial function makes the core swap the palette while playing GB.
-- RetroArch: Borders are in some cases disappearing in the latest version. A possible workaround is to reset RetroArch from the Configurator.
+- RetroArch: Borders are in some cases disappearing in the RetroArch latest version. A possible workaround is to reset RetroArch from the Configurator.
 
 ---
 
