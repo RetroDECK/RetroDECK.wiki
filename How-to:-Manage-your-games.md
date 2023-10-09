@@ -13,12 +13,6 @@ Some emulators are working only with specific rips, here is what I gather.
 **PS3**: are folders that need to be with the `.ps3` file extension in the end. <br/>
 Example: `Gran Turismo 5.ps3`
 
-# RetroAchievements
-Until we don't implement a proper menu, the RetroAchievements must be enabled from RetroArch:<br/>
-`Tools` -> `Start RetroArch` -> `Settings` -> `Achievements`<br/>
-Here you have to insert your username and password that you used to register to [RetroAchievements](https://retroachievements.org), then [save your RetroArch config](https://github.com/XargonWan/RetroDECK/wiki/FAQs---Frequently-asked-questions#i-configured-retroarch-but-the-configuration-was-not-saved).<br/><br/>
-**NOTE:** not all the games are supported; your game [hash](https://docs.retroachievements.org/FAQ/#what-is-an-ra-hash) must be checked on [RetroAchievements website](https://retroachievements.org).
-
 # Multidisk/file games: Directory interpreted as files
 You can put all the game files inside a sub-folder in order to keep you game list clean, these folder will be seen as the game itself from RetroDECK and not as an actual folder, more info [here](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#directories-interpreted-as-files) on the official ES-DE Documentation. The folder needs to have the corresponding .m3u file and the folder needs to be renamed to the exact filename of the .m3u 
 
