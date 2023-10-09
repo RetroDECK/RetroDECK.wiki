@@ -24,6 +24,7 @@ Read and follow the:
 * [Installation guide for the Steam Deck](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Installation-and-updates)<br>
 
 ## Linux Desktop - Installation<br>
+Read and follow the:
 
 * [[Linux Desktop: Installation and updates]]
 
