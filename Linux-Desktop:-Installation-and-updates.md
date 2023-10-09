@@ -16,3 +16,14 @@ https://flatpak.org/setup/
 ## From the terminal
 
 - Run the following command `flatpak install flathub net.retrodeck.retrodeck`
+
+
+# First Run - Quick Start
+
+- Start RetroDECK first time
+- Choose where RetroDECK should create the `roms` folders `Internal`, `SDCard` or `Custom`.
+- Put the BIOS inside `~/retrodeck/bios/` for more information read: [[Emulators: BIOS and Firmware]]
+- Put the ROMS inside `~/retrodeck/roms/` folder.
+- In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library. If that is not working you can `Right Click` on the RetroDECK desktop icon and press `Add to Steam` in the menu.
+- **Optional way:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. Or add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- Launch RetroDECK and enjoy
