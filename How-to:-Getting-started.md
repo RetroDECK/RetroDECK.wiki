@@ -29,7 +29,7 @@ Read and follow the:
 * [[Linux Desktop: Installation and updates]]
 
 
-## Other SteamOS devices - Installation<br>
+## Other SteamOS / Linux gaming devices - Installation<br>
 
 (more information later)
 
