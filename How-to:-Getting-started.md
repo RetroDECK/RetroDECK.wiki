@@ -87,6 +87,12 @@ Return to gamemode on the Steam Deck and start up RetroDECK. Now the systems you
 **Example:**<br>
 The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
 
+## Linux Desktop
+Start up RetroDECK from Steam. Now the systems you put rom files for should be shown and be able to be played. 
+
+**Example:**<br>
+The NES column should now be shown with our `ExampleNESGame.nes` from `Step 3`
+
 # Step 5: Making the games "pretty" with videos, images and art.
 
 Do the following:
