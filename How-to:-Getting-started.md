@@ -25,7 +25,7 @@ Read and follow the:
 
 ## Linux Desktop - Installation<br>
 
-(more information later)
+* [[Linux Desktop: Installation and updates]]
 
 
 ## Other SteamOS devices - Installation<br>
