@@ -20,7 +20,7 @@ https://flatpak.org/setup/
 
 # First Run - Quick Start
 
-- Start RetroDECK first time
+- Start RetroDECK for the first time
 - Choose where RetroDECK should create the `roms` folders `Internal`, `SDCard` or `Custom`.
 - Put the BIOS inside `~/retrodeck/bios/` for more information read: [[Emulators: BIOS and Firmware]]
 - Put the ROMS inside `~/retrodeck/roms/` folder.
