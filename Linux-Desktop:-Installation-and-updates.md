@@ -34,3 +34,10 @@ https://flatpak.org/setup/
 
 ### Other quick tips:
 - Read up on the [[EmulationStation DE: User Guide]]
+
+# Updates
+
+Updates to RetroDECK is handled automatically via your software manager when there is a new version released. 
+
+Or if you want to update from the terminal you can type: <br>
+`flatpak update`
