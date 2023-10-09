@@ -35,6 +35,7 @@ https://flatpak.org/setup/
 
 ### Other quick tips:
 - Read up on the [[EmulationStation DE: User Guide]]
+- Check out other recommended software [[Linux Desktop: Software recommendations]]
 
 # Updates
 
