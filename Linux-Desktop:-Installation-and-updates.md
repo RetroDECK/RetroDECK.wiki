@@ -30,4 +30,7 @@ https://flatpak.org/setup/
 - Put the ROMS inside `~/retrodeck/roms/` folder.
 - In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library. If that is not working you can `Right Click` on the RetroDECK desktop icon and press `Add to Steam` in the menu.
 - **Optional way:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. Or add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
-- Launch RetroDECK and enjoy
+- Launch RetroDECK from Steam and enjoy
+
+### Other quick tips:
+- Read up on the [[EmulationStation DE: User Guide]]
