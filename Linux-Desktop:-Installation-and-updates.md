@@ -6,7 +6,7 @@
 Follow the official flatpak guides on how to install it for your distribution:<br>
 https://flatpak.org/setup/
 
-2. We recommend that you have the `steam-devices` or `game-devices-udev` package installed as it comes with udev rules for many different controllers. You will have to check your distribution on how to install it. 
+2. We recommend that you have the `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. You will have to check your distribution on how to install it. 
 
 3. We currently recommend that you add and launch RetroDECK from Steam so you can utilize the Steam Input feature to change various aspects of the external controllers. We will be looking into other alternative solutions later for those that don't want to use Steam. 
 
