@@ -12,7 +12,7 @@ Be sure to have the `RetroDECK: Official Controller Layout` activated from the `
 
 Read more on  <br>[[Steam Deck: Installation and updates]]
 
-## 🚧 Please READ: 🚧
+## 🚧 Please READ: On Controls and Controllers 🚧
 
 [[RetroDECK: Known Issues]]
 
