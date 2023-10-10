@@ -5,6 +5,7 @@
 - [[How to: Getting started]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
+- [[RetroDECK: Known Issues]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
@@ -61,7 +62,7 @@
 
 ## RetroDECK: Development 
 - [[Development: General notes]]
-- [[Known Issues]]
+
 - [[Version history: Patch Notes]]
 - [[How can I help with testing?]]
 
