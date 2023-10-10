@@ -24,6 +24,7 @@
 
 ## Controllers & Input
 - [[Emulators: Different button prompts in games]]
+- [[Steam Deck: Hotkeys and controls]]
 
 ## Emulator Guides:
 
