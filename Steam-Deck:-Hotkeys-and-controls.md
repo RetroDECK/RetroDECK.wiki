@@ -19,16 +19,7 @@ Also note that if you break your controller profile with your tinkering please r
 
 ## 🚧 Please READ: 🚧
 
-**Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented**
-
-The plan is to map as much as we can into the RetroDECK Hotkey System below. We are also patching in Emulator Hotkeys with the `RetroDECK Framework` (if possible) to be compatible with the system. If a emulators later versions adds better hotkey support we plan to map it towards the same functions bellow for a unified experience across as many emulators as possible.  
-
-### Known issues
-* `PPSSPP` has a bug in with multi-input hotkeys in their flatpak version, so we did a workaround and bound ESC is Open Menu. This allows you to access all of the emulator features and can quit.
-* `RPCS3` hotkeys/shortcuts do not work and they are a new experimental feature. To exit you have to shut down RPCS3 from the `Switch Window` inside the Steam Deck interface. 
-* `CEMU` has almost no hotkey support.
-* `XEMU` has no hotkey support.
-*  `Citra` is the only dual-screen emulator that allows a hotkey for changing the screen layout, others: `MelonDS`, `RetroArch`, `Cemu` has no hotkey for it.
+[[RetroDECK: Known Issues]]
 
 ## Global Hotkeys: Button Combos
 
