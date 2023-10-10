@@ -34,4 +34,5 @@ Read more here:
 
 Read more on:
 
+## Steam Deck
 [[Steam Deck: Hotkeys and controls]]
