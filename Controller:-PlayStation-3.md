@@ -14,12 +14,15 @@ The PlayStation 3 controller
 ### Prerequisites in Steam
 
 **RetroDECK must be added to Steam**
+
 In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library. If that is not working you can `Right Click` on the RetroDECK desktop icon and press `Add to Steam` in the menu.
 
 **You must have enabled enable all Steam Inputs**
+
 In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
 
 **For the controller template to show up**
+
 You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
 
 - In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
