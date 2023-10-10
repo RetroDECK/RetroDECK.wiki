@@ -41,7 +41,7 @@ You need to have the controller connected via cable or Bluetooth/Wireless for th
 ## The PlayStation 3 controller 
 
 ### Specific features in RetroDECK
-None, it works as a standard controller
+None, it works as a standard controller.
 
 ## Global Hotkeys: Button Combos
 
