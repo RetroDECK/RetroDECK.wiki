@@ -1,5 +1,7 @@
 # Controller: PlayStation 3 
 
+The Sony PlayStation 3 Controller
+
 ### 🚧 Please READ: 🚧
 
 [[RetroDECK: Known Issues]]
