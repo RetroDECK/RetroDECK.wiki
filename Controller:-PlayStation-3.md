@@ -5,6 +5,13 @@ The PlayStation 3 controller
 * The Dualshock 3
 * The Sixaxis
 
+## General information
+You need to have added `RetroDECK` to `Steam` to access the `Steam Input` controller profiles. 
+
+Be sure to have the `RetroDECK: Official Layout - PS3` activated from the `Templates`. 
+
+You can add it from `Controller Settings` -> `Controller Layouts` -> `Templates` when you have your PS3 controller connected.
+
 ### 🚧 Please READ: 🚧
 
 [[RetroDECK: Known Issues]]
@@ -12,10 +19,6 @@ The PlayStation 3 controller
 [[Emulators: Different button prompts in games]]
 
 [[Controllers: All controls can be customized]]
-
-## Enable the Layout in Steam
-Be sure to have the `RetroDECK: Official Layout - PS3` activated from the `Templates`. 
-You can add it from `Controller Settings` -> `Controller Layouts` -> `Templates`
 
 ## Global Hotkeys: Button Combos
 
