@@ -13,13 +13,6 @@ Came in two major versions
 
 [[Controllers: All controls can be customized]]
 
-
-
-
-
-
-
-
 ## General information on Steam Input
 
 
