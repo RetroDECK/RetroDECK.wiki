@@ -1,4 +1,4 @@
-# Supported extensions
+# Supported file extensions for each emulator
 In order to check which file extensions are supported check the page [[Emulators: Supported folders and files]]
 
 ## Special ROMs formats
