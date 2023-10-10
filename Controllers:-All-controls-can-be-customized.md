@@ -1,4 +1,3 @@
-# All controls can be customized 
 Everyone is free to rebind the buttons as you see fit in the any of the RetroDECK's Steam Input profiles.
 You can make your own to better suit your needs and combine it with input changes you make in each emulator. 
 
