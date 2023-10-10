@@ -11,6 +11,8 @@
 
 [[Emulators: Different button prompts in games]]
 
+[[Controllers: All controls can be customized]]
+
 ## Global Hotkeys: Button Combos
 
 The global hotkeys are activated by pressing the `SELECT`  button and holding it while pressing the corresponding other button input.
