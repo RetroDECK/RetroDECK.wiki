@@ -29,3 +29,5 @@ The following standalone emulators are included
 ## The RetroDECK Configurtor
 Read more here:
 [[RetroDECK: Configurator]]
+
+# Emulator controller bindings
