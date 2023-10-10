@@ -21,9 +21,9 @@ DO NOT: Spam or flood the channels.
     
 DO NOT: Share information or pictures about leaked games.
     
-DO NOT: spoil any new or old game or media. If you want to write about it, use the ||spoiler tag|| to prevent to ruin other user's fruition.
+DO NOT: Spoil any new or old game or media. If you want to write about it, use the ||spoiler tag|| to prevent to ruin other user's fruition.
     
-DO NOT: use ⁠💬-general  for support requests use ⁠🤝-community-support and ask the community help for before creating a official support thread in ⁠🆘-support .
+DO NOT: use ⁠💬-general for support requests use ⁠🤝-community-support and ask the community help for before creating a official support thread in ⁠🆘-support .
 Before submitting any request please read up on the https://github.com/XargonWan/RetroDECK/wiki. 
 
 <details><summary>Rule 42</summary>
