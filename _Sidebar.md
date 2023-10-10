@@ -1,7 +1,7 @@
 # Wiki startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## RetroDECK: Getting started
+## RetroDECK: 
 - [[How to: Getting started]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
@@ -10,9 +10,8 @@
 - [[EmulationStation DE: User Guide]]
 - [[EmulationStation DE: Themes]]
 
-## RetroDECK: General information
+## RetroDECK: Games, BIOS/Firmware and folders. 
 - [[How to: Manage your games (ROMs)]]
-- [[Emulators: Different button prompts in games]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
 
@@ -23,7 +22,8 @@
 - [[RetroDECK: Folders and filepaths]]
 
 
-## External Controllers
+## Controllers & Input
+- [[Emulators: Different button prompts in games]]
 
 ## Emulator Guides:
 
