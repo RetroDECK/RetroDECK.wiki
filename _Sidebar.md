@@ -23,7 +23,7 @@
 
 
 ## External Controllers
-- [[Emulators: Different controller layouts]]
+- [[Emulators: Different button prompts in games]]
 
 ## Emulator Guides:
 
