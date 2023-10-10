@@ -26,3 +26,6 @@ The following standalone emulators are included
 
 # Other functions
 
+## The RetroDECK Configurtor
+Read more here:
+[[RetroDECK: Configurator]]
