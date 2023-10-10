@@ -6,7 +6,7 @@
 
 **NOTE** that the layout do not always update with each minor patch. Generally only the big version numbers comes with profile changes.
 
-## Information
+## Enable the Layout
 Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. 
 - Add the Official Layout under `Controller Settings` -> `Controller Layouts` -> `Templates` in the Steam Deck called `RetroDECK: Official Layout` with a version number and apply 
 
