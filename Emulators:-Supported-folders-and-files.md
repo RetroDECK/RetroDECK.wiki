@@ -4,11 +4,11 @@
 
 What follows is a list of each systems supported file extensions and the path to the folder where to put the roms.
 
-[What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
-
 **NOTE**
 
 This list assumes you have installed the roms folder under the default location `~/retrodeck/roms/`.
+
+[What does ~ mean?](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#i-see--refereed-in-documentation-and-examples-what-does-it-mean)
 
 # 3DO
 - **Roms path:**<br>  ~/retrodeck/roms/3do
