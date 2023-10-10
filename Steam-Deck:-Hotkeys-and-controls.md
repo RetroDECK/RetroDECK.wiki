@@ -12,14 +12,10 @@ Be sure to have the `RetroDECK: Official Controller Layout` activated from the `
 
 Read more on  <br>[[Steam Deck: Installation and updates]]
 
-## Everything is customizable
-You are free to rebind the keys as you see fit in the RetroDECK: Official Layout profile and make your own to better suit your needs. <br>
-But if you rebind the keys inside RetroDECK there can be a risk that an upcoming update will revert your changes if the emulators made changes to the keybindings for the hotkeys. <br>
-Also note that if you break your controller profile with your tinkering please revert the RetroDECK's official profile. 
-
 ## 🚧 Please READ: 🚧
 
 [[RetroDECK: Known Issues]]
+[[Emulators: Different button prompts in games]]
 
 ## Global Hotkeys: Button Combos
 
