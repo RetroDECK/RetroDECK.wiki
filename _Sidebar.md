@@ -3,13 +3,13 @@
 
 ## RetroDECK: Getting started
 - [[How to: Getting started]]
+- [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
 - [[EmulationStation DE: User Guide]]
 
 ## RetroDECK: General information
-- [[Emulators: What's included?]]
+
 - [[Emulators: BIOS and Firmware]]
-- [[Emulators: Different controller layouts]]
 - [[Emulators: Supported folders and files]]
 - [[EmulationStation DE: Themes]]
 
@@ -20,8 +20,8 @@
 - [[RetroDECK: Folders and filepaths]]
 
 
-
-
+## Controllers
+- [[Emulators: Different controller layouts]]
 
 ## Emulator Guides:
 
