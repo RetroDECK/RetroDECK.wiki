@@ -8,6 +8,7 @@
 ### 🚧 Please READ: 🚧
 
 [[RetroDECK: Known Issues]]
+
 [[Emulators: Different button prompts in games]]
 
 ## Global Hotkeys: Button Combos
