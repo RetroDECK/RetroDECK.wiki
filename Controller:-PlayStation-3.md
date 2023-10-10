@@ -1,5 +1,9 @@
 # Controller: PlayStation 3 
 
+### 🚧 Please READ: 🚧
+
+[[RetroDECK: Known Issues]]
+
 ## Global Hotkeys: Button Combos
 
 The global hotkeys are activated by pressing the `SELECT`  button and holding it while pressing the corresponding other button input.
