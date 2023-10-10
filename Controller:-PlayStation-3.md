@@ -1,5 +1,10 @@
 # Controller: PlayStation 3 
 
+Came in two major versions
+
+* The Dualshock 3
+* The Sixaxis 
+
 ### 🚧 Please READ: On Controls and Controllers 🚧
 
 [[RetroDECK: Known Issues]]
@@ -9,12 +14,10 @@
 [[Controllers: All controls can be customized]]
 
 
-## The PlayStation 3 controller 
 
-Came in two major versions
 
-* The Dualshock 3
-* The Sixaxis (no rumble)
+
+
 
 
 ## General information on Steam Input
@@ -35,7 +38,7 @@ In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Contro
 **For the controller template to show up** <br>
 You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
 
-## PlayStation 3 
+## The PlayStation 3 controller 
 
 ### Specific features in RetroDECK
 None, it works as a standard controller
