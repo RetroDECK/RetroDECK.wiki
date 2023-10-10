@@ -22,7 +22,7 @@
 - [[RetroDECK: Folders and filepaths]]
 
 
-## Controllers
+## External Controllers
 - [[Emulators: Different controller layouts]]
 
 ## Emulator Guides:
