@@ -1,5 +1,7 @@
 # Controller: PlayStation 3 
 
+-THIS IS A WORK IN PROGRESS FOR 0.8B-
+
 Came in two major versions
 
 * The Dualshock 3
