@@ -11,6 +11,7 @@
 - [[EmulationStation DE: Themes]]
 
 ## RetroDECK: General information
+- [[Emulators: Different button prompts in games]]
 - [[How to: Manage your games]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
@@ -23,7 +24,6 @@
 
 
 ## External Controllers
-- [[Emulators: Different button prompts in games]]
 
 ## Emulator Guides:
 
