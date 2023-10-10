@@ -30,4 +30,8 @@ The following standalone emulators are included
 Read more here:
 [[RetroDECK: Configurator]]
 
-# Emulator controller bindings
+# Emulator controller bindings and hotkeys
+
+Read more on:
+
+[[Steam Deck: Hotkeys and controls]]
