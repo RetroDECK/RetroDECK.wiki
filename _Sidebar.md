@@ -7,23 +7,20 @@
 - [[EmulationStation DE: User Guide]]
 
 ## RetroDECK: General information
-- [[How to: Manage your games]]
 - [[Emulators: What's included?]]
 - [[Emulators: BIOS and Firmware]]
-- [[Emulators: Diffrent controller layouts]]
+- [[Emulators: Different controller layouts]]
 - [[Emulators: Supported folders and files]]
 - [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Configuration
+- [[How to: Manage your games]]
 - [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
 - [[RetroDECK: Folders and filepaths]]
 
-## RetroDECK: Development 
-- [[Development: General notes]]
-- [[Known Issues]]
-- [[Version history: Patch Notes]]
-- [[How can I help with testing?]]
+
+
 
 
 ## Emulator Guides:
@@ -58,6 +55,12 @@
 
 ## Other Devices
 - (More information later)
+
+## RetroDECK: Development 
+- [[Development: General notes]]
+- [[Known Issues]]
+- [[Version history: Patch Notes]]
+- [[How can I help with testing?]]
 
 ## Credits & Other
 - [[RetroDECK: Credits and The Team]]
