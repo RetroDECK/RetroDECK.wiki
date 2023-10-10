@@ -1,6 +1,6 @@
 # Controller: PlayStation 3 
 
--WORK IN PROGRESS-
+The PlayStation 3 controller 
 
 * The Dualshock 3
 * The Sixaxis
