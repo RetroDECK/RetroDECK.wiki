@@ -15,7 +15,9 @@ Read more on  <br>[[Steam Deck: Installation and updates]]
 ## 🚧 Please READ: 🚧
 
 [[RetroDECK: Known Issues]]
+
 [[Emulators: Different button prompts in games]]
+
 [[Controllers: All controls can be customized]]
 
 ## Global Hotkeys: Button Combos
