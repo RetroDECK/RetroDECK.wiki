@@ -1,6 +1,6 @@
 # Controller: PlayStation 3 
 
-# Global Hotkeys: Button Combos
+## Global Hotkeys: Button Combos
 
 ### Button combo list
 The global hotkeys are activated by pressing the `SELECT`  button and holding it while pressing the corresponding other button input.
