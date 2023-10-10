@@ -1,7 +1,10 @@
 # RetroDECK: Steam Deck - Official Layout
 
-### Current version of the layout
-0.7.1b that is written on this wiki
+### What's the latest version of the layout?
+
+0.7.1b
+
+**NOTE** that the layout do not always update with each minor patch. 
 
 ## Information
 Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. 
