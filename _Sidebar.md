@@ -1,7 +1,7 @@
 # Wiki startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## RetroDECK: 
+## RetroDECK: Start
 - [[How to: Getting started]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
