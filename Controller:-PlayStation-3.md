@@ -40,3 +40,19 @@ What follows is a list of hotkeys:
 | Fast forward            |  `SELECT + R2`          |   `CTRL + +`          |  `RetroArch` `Duckstation` `MelonDS` `PCSX2`                                  |            | 
 | Swap Screens         |  `SELECT + L3`          |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            | 
 | Escape                  |  `SELECT + R3`          |   `ESC`               |     `PPSSPP`                 |            | 
+
+### RetroArch: Additional Hotkeys
+
+These hotkeys also work for RetroArch and are built in.
+
+| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| :---                    | :---:                    |       :---:          |  :---:     | 
+| Open Menu               |  `L3 + R3`               |      `RetroArch`     |            | 
+
+### Arcade Systems: Additional Hotkeys
+
+This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
+
+| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| :---                    | :---:                    |       :---:          |  :---:     |  
+| Insert Credit           |  `Select`                |     `RetroArch`      |            | 
