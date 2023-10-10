@@ -1,6 +1,7 @@
 # Controller: PlayStation 3 
 
-The Sony PlayStation 3 Controller
+* The Dualshock 3
+* The Sixaxis
 
 ### 🚧 Please READ: 🚧
 
