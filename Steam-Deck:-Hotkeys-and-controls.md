@@ -1,10 +1,10 @@
 # RetroDECK: Steam Deck - Official Layout
 
-### What's the latest version of the layout?
+### What's the latest version of the Steam Deck layout?
 
 0.7.1b
 
-**NOTE** that the layout do not always update with each minor patch. 
+**NOTE** that the layout do not always update with each minor patch. Generally only the big version numbers comes with profile changes.
 
 ## Information
 Be sure to have the `RetroDECK: Official Controller Layout` activated from the `Templates`. 
@@ -16,6 +16,7 @@ Read more on  <br>[[Steam Deck: Installation and updates]]
 
 [[RetroDECK: Known Issues]]
 [[Emulators: Different button prompts in games]]
+[[Controllers: All controls can be customized]]
 
 ## Global Hotkeys: Button Combos
 
