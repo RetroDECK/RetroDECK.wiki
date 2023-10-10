@@ -12,7 +12,7 @@
 
 ## RetroDECK: General information
 - [[Emulators: Different button prompts in games]]
-- [[How to: Manage your games]]
+- [[How to: Manage your games/roms]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
 
