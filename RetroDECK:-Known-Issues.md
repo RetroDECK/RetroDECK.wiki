@@ -2,7 +2,7 @@
 What follows is a list of knows issues.
 For a list of reported issues please check here on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues)
 
-## Not yet officially implemented in RetroDECK
+## Features that are not yet officially implemented in RetroDECK
 We are working on implementing all of these features over the big releases. Some will take longer time then others and we will also add more things to this list when needed. 
 
 **Missing features:**
