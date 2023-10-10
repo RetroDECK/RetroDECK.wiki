@@ -2,7 +2,6 @@
 
 ## Global Hotkeys: Button Combos
 
-### Button combo list
 The global hotkeys are activated by pressing the `SELECT`  button and holding it while pressing the corresponding other button input.
 What follows is a list of hotkeys: 
 
