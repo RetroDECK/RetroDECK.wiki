@@ -23,7 +23,7 @@ DO NOT: Share information or pictures about leaked games.
     
 DO NOT: Spoil any new or old game or media. If you want to write about it, use the ||spoiler tag|| to prevent to ruin other user's fruition.
     
-DO NOT: Use the ⁠💬-general channel for support requests. 
+DO NOT: Use the ⁠💬-general channel for support requests. <br>
 Use ⁠🤝-community-support and ask the community help for before creating a official support thread in ⁠🆘-support .
 Before submitting any request please read up on the https://github.com/XargonWan/RetroDECK/wiki. 
 
