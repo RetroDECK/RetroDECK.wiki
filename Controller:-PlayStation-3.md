@@ -13,6 +13,10 @@ The PlayStation 3 controller
 
 [[Controllers: All controls can be customized]]
 
+## Enable the Layout in Steam
+Be sure to have the `RetroDECK: Official Layout - PS3` activated from the `Templates`. 
+You can add it from `Controller Settings` -> `Controller Layouts` -> `Templates`
+
 ## Global Hotkeys: Button Combos
 
 The global hotkeys are activated by pressing the `SELECT`  button and holding it while pressing the corresponding other button input.
