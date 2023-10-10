@@ -2,6 +2,9 @@
 The goal is to add more emulators and functions over course of the development cycle.
 Most of the emulators and functions ES-DE supports will be added over time. 
 
+
+# Emulators 
+
 What follows is a list of all the emulators currently included in RetroDECK:
 
 ## RetroArch
