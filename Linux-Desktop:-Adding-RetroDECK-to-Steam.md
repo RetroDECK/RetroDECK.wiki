@@ -38,7 +38,7 @@ You can add it from the software Flatseal or directly from the terminal. Take no
 
 **With Flatseal (Recommended):**
 
-If you don't have Flatseal you can just install it from Flathub
+If you don't have [Flatseal](https://flathub.org/apps/com.github.tchx84.Flatseal) you can just install it from Flathub
 
 1. Open Flatseal
 2. Click on Steam
