@@ -23,7 +23,7 @@
 - [[RetroDECK: Folders and filepaths]]
 
 
-## Controls & Input
+## Controls & Steam Input
 - [[Controllers: All controls can be customized]]
 - [[Emulators: Different button prompts in games]]
 - [[Steam Deck: Hotkeys and controls]]
