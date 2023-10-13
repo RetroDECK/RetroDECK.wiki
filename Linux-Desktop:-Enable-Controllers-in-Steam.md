@@ -28,4 +28,4 @@ You need to have the controller or controllers plugged in / connected for the co
 1. Click on RetroDECK in Steam
 2. Make sure you have a controller plugged in / connected
 3. Click on the new `Controller Icon` next to the `Cog` icon on the right side of the screen.
-4. From here you can customize the controllers inputs. 
+4. From here you can customize the controllers inputs or download community templates for your controller. 
