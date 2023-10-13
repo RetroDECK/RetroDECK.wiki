@@ -18,6 +18,7 @@ First make sure that you have fully closed Steam then do the following:
 7. Go back to `Import Games`.
 8. Press the `Import Button`.
 9. When the import is done you can close BoilR and Open Steam.
+10. The RetroDECK entry should now be there
 
 ## Steam - Standard installation 
 
@@ -33,7 +34,7 @@ If you have the [Steam Flatpak](https://flathub.org/apps/com.valvesoftware.Steam
 ### Prerequisites 
 
 To make a flatpak launch other flatpaks it needs a special permission that opens up the sandbox more called `org.freedesktop.Flatpak`.
-You can add it from the software Flatseal or directly from the terminal.
+You can add it from the software Flatseal or directly from the terminal. Take note that this opens up the Flatpak more then normal, as flatpaks are not allowed to run many system commands from the sandbox. 
 
 **With Flatseal (Recommended):**
 
@@ -56,15 +57,19 @@ Copy the following into the terminal:
 
 Add RetroDECK to Steam with BoilR or manually by following the guides above. 
 
-**Special notes on the manual install: **
-Steam won't find the application directly in the f
+**Special notes on the manual install:**
+Steam won't find the application directlyy and you will need to manually browse to the desktop file to add it in:
+
+`/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/export/share/applications/`
 
 ### Configuring RetroDECK in Steam Flatpak
 
-In the RetroDECK Entry in Steam Flatpak set it up like this:
+After RetroDECK is added to Steam, right click on the RetroDECK entry and change the shortcut values to: 
 
 **Target:**
 `/usr/bin/flatpak-spawn`
 
 **Launch options:**
 `--host flatpak run --branch=stable --arch=x86_64 net.retrodeck.retrodeck`
+
+This should now be enough for you to launch RetroDECK.
