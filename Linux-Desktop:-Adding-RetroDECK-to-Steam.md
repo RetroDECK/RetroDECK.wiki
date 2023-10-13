@@ -47,6 +47,7 @@ If you don't have Flatseal you can just install it from Flathub
 6. Launch Steam
 
 **From Terminal:**
+
 `flatpak --user override --talk-name=org.freedesktop.Flatpak com.valvesoftware.Steam`
 
 ### Add RetroDECK to Steam
