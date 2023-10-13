@@ -57,6 +57,7 @@ Copy the following into the terminal:
 Add RetroDECK to Steam with BoilR or manually by following the guides above. 
 
 **Special notes on the manual install:**
+
 Steam won't find the application directlyy and you will need to manually browse to the desktop file to add it in:
 
 `/var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/export/share/applications/`
