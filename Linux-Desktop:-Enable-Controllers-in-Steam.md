@@ -22,7 +22,7 @@ Open up Steam
 
 ## Prerequisites
 
-* You need to have added RetroDECK to Steam [[Linux Desktop: Add RetroDECK to Steam]].
+* You need to have added RetroDECK to Steam, more info here: [[Linux Desktop: Add RetroDECK to Steam]].
 * You need to have enabled controller input in Steam (above).
 * You need to have the controller or controllers plugged in / connected for the `Controller Icon` to show up next to the Cog icon in each game and 
 
