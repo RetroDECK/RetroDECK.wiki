@@ -57,6 +57,7 @@
 ## Linux Desktop
 - [[Linux Desktop: Installation and updates]]
 - [[Linux Desktop: Add RetroDECK to Steam]]
+- [[Linux Desktop: Enable Controllers in Steam]]
 - [[Linux Desktop: Software recommendations]]
 
 ## Other Devices
