@@ -56,6 +56,7 @@
 
 ## Linux Desktop
 - [[Linux Desktop: Installation and updates]]
+- [[Linux Desktop: Add RetroDECK to Steam]]
 - [[Linux Desktop: Software recommendations]]
 
 ## Other Devices
@@ -63,7 +64,6 @@
 
 ## RetroDECK: Development 
 - [[Development: General notes]]
-
 - [[Version history: Patch Notes]]
 - [[How can I help with testing?]]
 
