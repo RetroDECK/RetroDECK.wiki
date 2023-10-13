@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Make sure you have installed `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. You will have to check your distribution on how to install it. Normally Steam would give you a warning if `steam-devices` is not installed. 
+Make sure you have installed `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. Normally Steam would give you a warning if `steam-devices` is not installed. you will have to check your distribution on how to install it. 
 
 ## Add Controller Inputs
 
