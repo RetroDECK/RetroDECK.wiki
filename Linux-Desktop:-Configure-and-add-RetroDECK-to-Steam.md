@@ -1,6 +1,13 @@
 # Controller inputs to work in Steam:
 In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
 
+**You must have enabled enable all Steam Inputs** <br>
+In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
+
+**Connect the controller to find the template** <br>
+You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
+
+
 # Adding RetroDECK to Steam
 What follows are two ways to add RetroDECK to Steam and what settings you need to enable after you added it. If you have the Flatpak Version of Steam installed you need to do some extra steps for everything to work.
 
