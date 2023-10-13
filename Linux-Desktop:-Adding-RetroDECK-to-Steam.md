@@ -67,9 +67,11 @@ Steam won't find the application directlyy and you will need to manually browse 
 After RetroDECK is added to Steam, right click on the RetroDECK entry and change the shortcut values to: 
 
 **Target:**
+
 `/usr/bin/flatpak-spawn`
 
 **Launch options:**
+
 `--host flatpak run --branch=stable --arch=x86_64 net.retrodeck.retrodeck`
 
 This should now be enough for you to launch RetroDECK.
