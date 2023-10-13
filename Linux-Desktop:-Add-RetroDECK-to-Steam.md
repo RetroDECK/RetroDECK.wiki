@@ -32,8 +32,8 @@ If you have the [Steam Flatpak](https://flathub.org/apps/com.valvesoftware.Steam
 
 ### Prerequisites 
 
-To make a flatpak launch other flatpaks it needs a special permission that opens up the sandbox more called `org.freedesktop.Flatpak`.
-You can add it from the software Flatseal or directly from the terminal. Take note that this opens up the Flatpak more then normal, as flatpaks are not allowed to run many system commands from the sandbox. 
+To make a flatpak launch other flatpaks it needs a special permission called `org.freedesktop.Flatpak`.
+Take note that this opens up the Flatpak more then normal, as flatpaks are not allowed to run many system commands from the sandbox. You can add the permisson from the software Flatseal or directly from the terminal.
 
 **With Flatseal (Recommended):**
 
