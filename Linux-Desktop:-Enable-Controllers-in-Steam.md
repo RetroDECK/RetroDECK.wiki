@@ -18,7 +18,7 @@ Open up Steam
 * Generic Controllers. 
 6. Close the `Settings` 
 
-# Change controller templates in Steam
+# Change RetroDECK controller templates in Steam
 
 ## Prerequisites
 You need to have the controller or controllers plugged in / connected for the `Controller Icon` to show up next to the Cog icon in each game and you need to have added RetroDECK to Steam.
