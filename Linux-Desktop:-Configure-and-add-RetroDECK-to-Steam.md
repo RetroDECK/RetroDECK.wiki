@@ -16,12 +16,15 @@ Open up Steam
 * PlayStation Controllers.
 * Switch Pro Controllers.
 * Generic Controllers. 
+6. Close the `Settings` 
 
-**You must have enabled enable all Steam Inputs** <br>
-In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
+# Change controller templates in Steam
 
-**Connect the controller to find the template** <br>
-You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
+## Prerequisites
+You need to have the controller or controllers connected via Cable/Bluetooth/Wireless for the controller settings icon to show up next to the cogwheel icon in each game.
+
+## 
+You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
 
 
 # Adding RetroDECK to Steam
