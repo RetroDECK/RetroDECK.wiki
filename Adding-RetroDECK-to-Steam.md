@@ -2,7 +2,12 @@
 
 What follows are two ways to add RetroDECK to Steam and what settings you need to enable after you added it. 
 
-## With BoilR (Recommended)  
+## With BoilR (Recommended) 
+
+If you don't have BoilR you can just install it from Flathub.
+
+1. Open BoilR
+2. 
 
 ## Steam - Standard installation 
 
@@ -11,10 +16,11 @@ What follows are two ways to add RetroDECK to Steam and what settings you need t
 ### Prerequisites 
 
 To make a flatpak launch other flatpaks it needs a special permission that opens up the sandbox more called `org.freedesktop.Flatpak`.
+You can add it from the software Flatseal or directly from the terminal.
 
-**With Flatseal:**
+**With Flatseal (Recommended):**
 
-If you have Flatseal installed
+If you don't have Flatseal you can just install it from Flathub
 
 1. Open Flatseal
 2. Click on Steam
