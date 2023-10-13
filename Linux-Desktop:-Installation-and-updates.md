@@ -31,8 +31,7 @@ https://flatpak.org/setup/
 - Put the ROMS inside `~/retrodeck/roms/` folder.
 - Add RetroDECK to Steam with  `Add non Steam game to My library` or with the software BoilR (Recommended).
 You can follow a more in depth guide here: [[Linux Desktop: Add RetroDECK to Steam]].
-- In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
-- **Optional:** Get RetroDECK Steam Grid art and add it to your Steam library with BoilR. Or add the art manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
+- In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic.  You can follow a more in depth guide here: [[Linux Desktop: Enable Controllers in Steam]]
 - Connect your controller to your Desktop.
 - Launch RetroDECK from Steam and enjoy
 
