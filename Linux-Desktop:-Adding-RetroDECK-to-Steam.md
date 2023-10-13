@@ -22,7 +22,9 @@ First make sure that you have fully closed Steam then do the following:
 ## Steam - Standard installation 
 
 1. Open Steam
-1. Inside Steam go to the tab Games press `Add non Steam game to My library` and you should be able to see all installed applications`RetroDECK` to add it into your library.
+2. Inside Steam go to the tab Games press `Add non Steam game to My library` and you should be able to see all installed applications select `RetroDECK` to add it into your library.
+3. Go to SteamGridDB and manually download all the art. 
+4. Follow the guides on SteamGridDB on how to set up each art piece correctly. 
 
 ## Steam - Flatpak version extras
 
@@ -49,7 +51,10 @@ If you don't have Flatseal you can just install it from Flathub
 
 ### Add RetroDECK to Steam
 
-Add RetroDECK to Steam with BoilR or Manually 
+Add RetroDECK to Steam with BoilR or manually by following the guides above. 
+
+**Special notes on the manual install: **
+Steam won't find the application directly in the f
 
 ### Configuring RetroDECK in Steam Flatpak
 
