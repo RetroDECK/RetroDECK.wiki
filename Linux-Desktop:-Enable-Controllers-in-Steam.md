@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Make sure you have installed `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. Normally Steam would give you a warning if `steam-devices` is not installed. you will have to check your distribution on how to install it. 
+Make sure you have installed `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. Normally Steam would give you a warning if `steam-devices` is not installed. You will have to check your distribution information on how to install it. 
 
 ## Add Controller Inputs
 
@@ -21,7 +21,11 @@ Open up Steam
 # Change controller templates in Steam
 
 ## Prerequisites
-You need to have the controller or controllers connected via Cable/Bluetooth/Wireless for the controller settings icon to show up next to the cogwheel icon in each game.
+You need to have the controller or controllers plugged in / connected for the controller settings icon to show up next to the cog icon in each game.
 
-## A
-You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
+## Controller Settings
+
+1. Click on RetroDECK in Steam
+2. Make sure you have a controller plugged in / connected
+3. Click on the new `Controller Icon` next to the `Cog` icon on the right side of the screen.
+4. From here you can customize the controllers inputs. 
