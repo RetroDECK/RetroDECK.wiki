@@ -1,5 +1,21 @@
-# Controller inputs to work in Steam:
-In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
+# Enable Controllers in Steam:
+
+## Prerequisites
+
+Make sure you have installed `steam-devices` and/or `game-devices-udev` package installed as it comes with udev rules for many different controllers. You will have to check your distribution on how to install it. Normally Steam would give you a warning if `steam-devices` is not installed. 
+
+## Add Controller Inputs
+
+Open up Steam
+
+1. In Steam press the `Steam` top menu 
+2. Go to `Settings` this opens up S
+4. Press `Controller`
+5. Press and enable all Steam Inputs for:
+* Xbox Controllers.
+* PlayStation Controllers.
+* Switch Pro Controllers.
+* Generic Controllers. 
 
 **You must have enabled enable all Steam Inputs** <br>
 In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
