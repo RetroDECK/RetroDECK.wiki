@@ -4,7 +4,7 @@ What follows are two ways to add RetroDECK to Steam and what settings you need t
 
 ## With BoilR (Recommended) 
 
-If you don't have BoilR you can just install it from Flathub.
+If you don't have [BoilR](https://flathub.org/apps/io.github.philipk.boilr) you can just install it from Flathub.
 BoilR will add RetroDECK to Steam with Steam Grid art to the version of Steam you have installed (flatpak or standard).
 
 First make sure that you have fully closed Steam then do the following: 
@@ -25,6 +25,8 @@ First make sure that you have fully closed Steam then do the following:
 1. Inside Steam go to the tab Games press `Add non Steam game to My library` and you should be able to see all installed applications`RetroDECK` to add it into your library.
 
 ## Steam - Flatpak version extras
+
+If you have the [Steam Flatpak](https://flathub.org/apps/com.valvesoftware.Steam) version installed some extra steps apply. 
 
 ### Prerequisites 
 
