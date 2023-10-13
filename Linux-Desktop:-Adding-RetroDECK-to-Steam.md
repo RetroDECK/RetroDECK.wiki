@@ -47,6 +47,7 @@ If you don't have Flatseal you can just install it from Flathub
 6. Launch Steam
 
 **From Terminal:**
+Copy the following into the terminal: 
 
 `flatpak --user override --talk-name=org.freedesktop.Flatpak com.valvesoftware.Steam`
 
