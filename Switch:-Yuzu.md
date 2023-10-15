@@ -9,7 +9,7 @@ Switch games should be put into the `retrodeck/roms/switch/` directory.<br>
 The games can come in many different formats: `XCI` `NSP` `NCA` `NSO` `NRO`. 
 
 
-## Where do I put the BIOS files?
+# Where do I put the BIOS files?
 Yuzu needs the key files `prod.keys`, `title.keys` and the firmware files in the following directories:   
   
 **Yuzu keys:** `~/retrodeck/bios/switch/keys`   
