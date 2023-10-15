@@ -1,8 +1,8 @@
 # Yuzu
 
-## Yuzu's Official quickstart guide:<br>
-The official guide can be found here<br>
-https://yuzu-emu.org/help/quickstart/
+## Yuzu's official guide and wiki:<br>
+**Guide:**https://yuzu-emu.org/help/quickstart/
+**Wiki:** https://yuzu-emu.org/wiki/
 
 ## Where to put the games?
 Switch games should be put into the `retrodeck/roms/switch/` directory.<br>
