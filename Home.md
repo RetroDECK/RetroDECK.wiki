@@ -79,13 +79,13 @@ The long term vision and goals of the project is an all-in-one application to ma
 
 - Should have an easy way to mange external controllers and other inputs.
 
-- Should support a majority of all supported Emulators in ES-DE
+- Should support a majority of all supported Emulators in ES-DE, so at least you have one good option per system.
 
-- Should in the long run support applications outside of the scope of ES-DE
+- Should in the long run support applications outside of the scope of ES-DE via a ports manager.
 
 - Should be plug and play and fill the need for a portable retro gaming solution that you can bring on the go to a friend’s/family/others house. Just dock into the TV and get going!
 
-- Should fully support Steam Deck, Linux Desktop, SteamOS or Linux based devices.
+- Should fully support Steam Deck, Linux Desktop, other SteamOS or Linux based devices.
 
 - AND MORE
 
