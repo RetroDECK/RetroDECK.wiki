@@ -69,5 +69,5 @@ You can find a complete guide in the [Yuzu official wiki](https://yuzu-emu.org/h
 
 # How do I add mods?
 Check the Mods: Yuzu section on this wiki
-[[Yuzu: Mods]]
+[[Mods: Switch ‐ Yuzu]]
  
