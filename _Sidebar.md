@@ -35,7 +35,7 @@
 
 ## Mod Guides:
 - [[Mods: Switch ‐ Yuzu]]
-- [[Citra: Mods]]
+- [[Mods: 3DS ‐ Citra]]
 - [[Dolphin and Primehack: Mods]]
 
 ## Texture Packs Guides:
