@@ -2,9 +2,9 @@
 
 WORK IN PROGRESS
 
-## Vita3K Official quickstart guide:<br>
-The official guide can be found here<br>
-https://vita3k.org/quickstart.html
+## Vita3K official guide and wiki:<br>
+Guide: https://vita3k.org/quickstart.html <br>
+Wiki: https://github.com/Vita3K/Vita3K/wiki
 
 ## Where to put the games?
 Switch games should be put into the `retrodeck/roms/psvita/` directory.<br>
