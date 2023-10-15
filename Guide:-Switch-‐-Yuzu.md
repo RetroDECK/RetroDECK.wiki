@@ -1,6 +1,6 @@
 # Yuzu
 
-## Yuzu's official guide and wiki:
+## Official guide and wiki:
 **Guide:** 
 
 https://yuzu-emu.org/help/quickstart/ 
