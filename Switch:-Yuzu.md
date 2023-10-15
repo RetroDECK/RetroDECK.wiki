@@ -1,6 +1,7 @@
 # Yuzu
 
 ## Yuzu's Official quickstart guide:<br>
+The official guide can be found here<br>
 https://yuzu-emu.org/help/quickstart/
 
 ## Where to put the games?
