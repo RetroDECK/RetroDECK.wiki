@@ -4,8 +4,8 @@ PS3 games comes either as a Blu-ray rip directory (folder) with a bunch of diffe
 PS3 games should be put under the `retrodeck/roms/ps3/` directory.
 
 ## Official RPCS3 guide and wiki:
-Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page <br>
-Guide: https://rpcs3.net/quickstart
+Guide: https://rpcs3.net/quickstart<br>
+Wiki: https://wiki.rpcs3.net/index.php?title=Main_Page 
 
 # Does RPCS3 require BIOS or Firmware?
 Yes, the `PS3UPDAT.PUP` firmware
