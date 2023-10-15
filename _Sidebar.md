@@ -43,7 +43,7 @@
 - [[Texture Packs: 3DS ‐ Citra]]
 - [[Texture Packs: GameCube & Wii ‐ Dolphin & Primehack]]
 - [[Texture Packs: PSX ‐ Duckstation]]
-- [[RetroArch Mesen: Texture Packs]]
+- [[Texture Packs: NES ‐ RetroArch Mesen]
 - [[RetroArch Mupen64Plus Next: Texture Packs]]
 - [[PPSSPP: Texture Packs]]
 - [[PCSX2: Texture Packs]]
