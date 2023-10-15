@@ -31,7 +31,7 @@
 ## Emulator Guides:
 
 - [[Guide: Playstation 3 ‐ RPCS3]]
-- [[Guide: Switch - Yuzu]]
+- [[Guide: Switch ‐ Yuzu]]
 
 ## Mod Guides:
 - [[Yuzu: Mods]]
