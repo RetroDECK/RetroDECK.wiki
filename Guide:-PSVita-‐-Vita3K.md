@@ -22,6 +22,3 @@ How to find a title ID
 It can be found inside the Vita3K GUI in the Title ID column, or found via web search.
 For example the game WipEout 2048 (EU) has an ID that is PCSF00007.
 So simply add PCSF00007 to the WipEout 2048 (EU).psvita file and the setup for this game is complete.
-
-Related wiki article can be found here:
---
