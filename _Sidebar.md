@@ -34,7 +34,7 @@
 - [[Guide: Switch ‐ Yuzu]]
 
 ## Mod Guides:
-- [[Mods: Switch - Yuzu]]
+- [[Mods: Switch ‐ Yuzu]]
 - [[Citra: Mods]]
 - [[Dolphin and Primehack: Mods]]
 
