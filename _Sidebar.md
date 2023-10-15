@@ -33,14 +33,14 @@
 - [[Guide: Playstation 3 ‐ RPCS3]]
 - [[Guide: Switch ‐ Yuzu]]
 
-## Mod Guides:
+## Mods:
 - [[Mods: Switch ‐ Yuzu]]
 - [[Mods: 3DS ‐ Citra]]
 - [[Mods: GameCube & Wii ‐ Dolphin & Primehack]]
 
-## Texture Packs Guides:
+## Texture Packs:
 
-- [[Citra: Texture Packs]]
+- [[Texture Packs: 3DS ‐ Citra]]
 - [[Dolphin and Primehack: Texture Packs]]
 - [[Duckstation: Texture Packs]]
 - [[RetroArch Mesen: Texture Packs]]
