@@ -8,7 +8,7 @@ The games can come in many different formats: `RPX` `WUA` `WUD` `WUX`.
 The official guide can be found here<br>
 https://cemu.cfw.guide/installing-games.html
 
-## Does CEMU require BIOS or firmware?
+# Does CEMU require BIOS or firmware?
 No
 
 
