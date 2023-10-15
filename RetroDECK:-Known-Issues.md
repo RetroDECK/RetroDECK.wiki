@@ -11,9 +11,10 @@ We are working on implementing all of these features over the big releases. Some
 * Better External controller support (ongoing in the CUP project)*
 * Better gyro support (ongoing in the CUP project)
 * Dynamic external display resolution support for borders etc.. (ongoing in MUG project)
-* All Emulators supported by ES-DE (not everything is included at this moment). 
-* A rebuilt configurator that is a godot application that support controller navigation (ongoing) . 
-* Better art
+* All Emulators supported by ES-DE so there at least is on per system (not everything is included at this moment). 
+* A rebuilt Configurator that is a Godot application that support controller navigation (ongoing).
+* A rebuilt First Run installer in Godot.
+* Better art: Mascot, Easter Eggs, Logos.
 * A profile system and multi-user system (ongoing)
 
 ( * External controller support "semi works" in some emulators if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI. Not all hotkey combinations will work how ever!)
