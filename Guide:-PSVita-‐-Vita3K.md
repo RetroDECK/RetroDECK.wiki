@@ -10,8 +10,9 @@ https://vita3k.org/quickstart.html
 Switch games should be put into the `retrodeck/roms/psvita/` directory.<br>
 The games can come in many different formats: `PKG` `ZIP` `VPK`.
 
+## T
 - Install a game opening the Vita3K emulator via Configurator, the supported formats are pkg, zip, vpk.
-- Upon installation the zRIF may be asked, it's different for each game, you can find it via web search.
+- Upon installation the zRIF may be asked, it's different for each game.
 - Install DLCs and patches in the same way.
 - Create an empty file in roms/psvita/gamename.psvita, please mind the .psvita extension. For example: roms/psvita/WipEout 2048 (EU).psvita.
 - Edit the empty file adding the game Title ID (more below).
