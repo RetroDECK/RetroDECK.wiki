@@ -45,7 +45,7 @@
 - [[Texture Packs: PSX ‐ Duckstation]]
 - [[Texture Packs: NES ‐ RetroArch Mesen]]
 - [[Texture Packs: N64 ‐ RetroArch Mupen64Plus‐Next]]
-- [[Texture Packs: PSP - PPSSPP]]
+- [[Texture Packs: PSP ‐ PPSSPP]]
 - [[PCSX2: Texture Packs]]
 
 ## Steam Deck
