@@ -44,7 +44,7 @@
 - [[Texture Packs: GameCube & Wii ‐ Dolphin & Primehack]]
 - [[Texture Packs: PSX ‐ Duckstation]]
 - [[Texture Packs: NES ‐ RetroArch Mesen]]
-- [[RetroArch Mupen64Plus Next: Texture Packs]]
+- [[Texture Packs: N64 ‐ RetroArch Mupen64Plus‐Next]]
 - [[PPSSPP: Texture Packs]]
 - [[PCSX2: Texture Packs]]
 
