@@ -1,7 +1,7 @@
 # Yuzu
 
 ## Yuzu's official guide and wiki:<br>
-**Guide:** https://yuzu-emu.org/help/quickstart/
+**Guide:** https://yuzu-emu.org/help/quickstart/ <br>
 **Wiki:** https://yuzu-emu.org/wiki/
 
 ## Where to put the games?
