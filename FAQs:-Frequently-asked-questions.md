@@ -191,6 +191,14 @@ Yes, as RetroDECK is completely standalone.
 
  </details> 
 
+
+### Why create RetroDECK when EmuDeck and other solutions exists? 
+<details><summary>Click here to see the answer</summary>
+
+RetroDECK is older then EmuDeck, EmuDeck was created later. 
+
+ </details> 
+
 ## Are you related anyway to Batocera?
 <details><summary>Click here to see the answer</summary>
 No, but RetroDECK had some dialog before the project started with some of the Batocera crew if there where any plans to start a Batocera non-OS application (there where no plans at that moment and their focus is to make the best retro gaming operative system). RetroDECK and Batocera also have good dialog together with representatives of each projects inside the internal development channels.   
