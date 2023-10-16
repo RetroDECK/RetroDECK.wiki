@@ -407,6 +407,12 @@ Same as above: Check the Power menu Framerate Limit.
 
 </details> 
 
+## Some emulators run slow when I got my Steam Deck docked to a 4k, 8k or above resolution monitor.
+<details><summary>Click here to see the answer</summary>
+
+The Steam Deck does not have the power to play all the games in those high resolutions with a stable framerate. What you could do is go into desktop mode while docked and lower the resolution of the display to 1080p or 720p then return to gamemode.  
+
+</details> 
 
 # Theme questions:
 
