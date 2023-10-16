@@ -72,7 +72,7 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 <details><summary>Click here to see the answer</summary> 
 
 We do support the Linux Desktop and technically it is working, but the user experience might not be as great as we want it to be. RetroDECK could contain desktop specific bugs and other issues.
-You will also need to manually configure the input to match your desktop and might need to tweak more settings.
+You will also need to manually configure the input to match your desktop and might need to tweak more settings. Read more here: [[Linux Desktop: Installation and updates]]
 </details> 
 
 ## Will you support other SteamOS or Linux handheld gaming devices with flatpak support?
