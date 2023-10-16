@@ -71,18 +71,16 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
 
-Technically it is working, but the user experience might not be that great it could contain desktop specific bugs and other issues.
-You will also need to manually configure the input to match your desktop and might need to tweak more settings. If you want to try it make sure that your distribution has native flatpak support else, you might need to install it.
-We will start to tackle desktop bugs and have a bigger desktop focus after the beta period is over.
-
+We do support the Linux Desktop and technically it is working, but the user experience might not be as great as we want it to be. RetroDECK could contain desktop specific bugs and other issues.
+You will also need to manually configure the input to match your desktop and might need to tweak more settings.
 </details> 
 
 ## Will you support other SteamOS or Linux handheld gaming devices with flatpak support?
 <details><summary>Click here to see the answer</summary> 
 
 
-We do plan to support other SteamOS based devices in the future. But during the BETA we are focusing on the Steam Deck.
-You can get it to run on other Linux based devices it is not just as seamless as we want it to be and does not live up to our higher standards.
+We do plan to support other SteamOS based devices in the future. But during the BETA we are focusing on the Steam Deck and Linux Desktop.
+You can get it to run on other Linux based gaming devices it is not just as seamless as we want it to be and does not live up to our higher standards.
 You will need to manually configure the input to match your device and might need to tweak more settings if you try it on a none Steam Deck device. There might also be some hardware specific bugs.
 </details> 
 
@@ -114,7 +112,7 @@ Our goal is to implement and configure a selection of the best emulators for eac
 ## Will you implement none emulator software inside of RetroDECK like Batocera?
 <details><summary>Click here to see the answer</summary>
 
-Nothing in the short term but maybe in the future. It also need to fit inside the scope of project for example: GZDoom would be ok. But another project like a multimedia center solution like Kodi would not fit. 
+We do have plans for a ports downloader / manager in the future.
 
 </details>
 
