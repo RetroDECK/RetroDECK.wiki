@@ -22,7 +22,9 @@ Welcome to the **RetroDECK wiki**!
 # Questions:
 
 # What is RetroDECK?
-You can read a short summery of the project here[[RetroDECK: What is RetroDECK?]]
+You can read a short summery of the project here:
+
+[[RetroDECK: What is RetroDECK?]]
 
 ## How do I start using RetroDECK?
 
