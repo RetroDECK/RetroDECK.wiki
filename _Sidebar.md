@@ -3,6 +3,7 @@
 
 ## General information
 - [[RetroDECK: What is RetroDECK?]]
+- [[RetroDECK: Visions and Goals]]
 - [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
 - [[RetroDECK: Configurator]]
