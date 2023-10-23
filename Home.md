@@ -18,7 +18,7 @@ You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodec
 
 ## How do I start using RetroDECK?
 
-Please read the [How to: Getting started](https://github.com/XargonWan/RetroDECK/wiki/How-to:-Getting-started)
+Please read the [[How to: Start using RetroDECK]]
 
 ## RetroDECK is currently in in BETA and is not a full release.
 
