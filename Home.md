@@ -24,16 +24,21 @@ Please check the right side menu of a variety of topics.
 
 # Quick Questions:
 
+# How do I start using RetroDECK?
+
+We have an in depth How To on how to get started over here: 
+
+[[How to: Start using RetroDECK]]
+
 # What is RetroDECK?
 You can read a short summery of the project here:
 
 [[RetroDECK: What is RetroDECK?]]
 
-## How do I start using RetroDECK?
+## Whats the long term vision and goals?
+We have a list of our visions and goals here: 
 
-We have an in depth How To on how to get started over here: 
-
-[[How to: Start using RetroDECK]]
+[[RetroDECK: Visions and Goals]]
 
 ## Is RetroDECK in Beta?
 Yes, here you can read more about the beta period:
@@ -41,12 +46,7 @@ Yes, here you can read more about the beta period:
 [[RetroDECK: Beta period]]
 
 
-## Whats the long term vision and goals?
-We have a list of our visions and goals here: 
-
-[[RetroDECK: Visions and Goals]]
-
-## Can I contribute to the project?
+### Can I contribute to the project?
 
 Yes, off course! <br>
 Read up here on how to help out, there is something for everyone:
