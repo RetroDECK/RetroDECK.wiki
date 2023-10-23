@@ -32,7 +32,7 @@
 ## Controls & Steam Input
 - [[Controllers: All controls can be customized]]
 - [[Controllers: Different button prompts in games]]
-- [[Steam Deck: Hotkeys and controls]]
+- [[Controller: Steam Deck]]
 
 ## Emulator Guides:
 
@@ -56,7 +56,7 @@
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
-- [[Steam Deck: Hotkeys and controls]]
+- [[Controller: Steam Deck]]
 - [[Steam Deck: Optimizations]]
 - [[Steam Deck: Software recommendations]]
 
