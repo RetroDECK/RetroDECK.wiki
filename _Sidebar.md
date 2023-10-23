@@ -74,5 +74,5 @@
 - [[Misc: RetroDECK ‐ Story & Philosophy]]
 - [[Misc: RetroDECK ‐ Social media rules]]
 - [[Misc: Donations & Licenses]]
-- [[Archive]]
+- [[Misc: Wiki Archive]]
 
