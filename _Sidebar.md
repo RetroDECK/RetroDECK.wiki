@@ -71,7 +71,7 @@
 - [[Development: General notes]]
 - [[Development: Patch Notes]]
 
-## Credits & Other
+## Miscellaneous
 - [[Misc: Credits and The Team]]
 - [[Misc: RetroDECK ‐ Story & Philosophy]]
 - [[Misc: RetroDECK ‐ Social media rules]]
