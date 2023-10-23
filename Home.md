@@ -20,10 +20,13 @@ You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodec
 
 ## How do I start using RetroDECK?
 
-Please read the [[How to: Start using RetroDECK]]
+Please read the following How To:
+
+[[How to: Start using RetroDECK]]
 
 ## Is RetroDECK in Beta?
 Yes, here you can read more about the beta period:
+
 [[RetroDECK: Beta period]]
 
 
