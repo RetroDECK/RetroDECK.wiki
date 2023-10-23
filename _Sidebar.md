@@ -8,6 +8,7 @@
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
 - [[How to: Getting started]]
+- [[How can I contribute to RetroDECK?]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
