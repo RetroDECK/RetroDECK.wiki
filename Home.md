@@ -53,7 +53,11 @@ Read up here on how to help out, there is something for everyone:
 
 [[How to: Contribute to RetroDECK]]
 
+# How to get support? 
+Use the supports channels on ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
+
 # More questions?
 Check out the the FAQ:
 
 [[FAQs: Frequently asked questions]] 
+
