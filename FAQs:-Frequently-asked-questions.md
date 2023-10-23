@@ -25,15 +25,15 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
-## Do you include any games, firmware or BIOS?
+## Do you include any games, firmware or BIOS with RetroDECK?
 <details><summary>Click here to see the answer</summary>
-No, this can never be done for legal reasons.
+RetroDECK only includes those BIOS and Firmware that are Open Source. All others can never be done for legal reasons.
 
 </details>
 
-### Can you at least point me towards where I can get them?
+### Can you at least point me towards where I find the Games, Fireware or BIOS?
 <details><summary>Click here to see the answer</summary> 
-Again...no, this can never be done for legal reasons.
+No, this can never be done for legal reasons. 
 
 </details>
 
