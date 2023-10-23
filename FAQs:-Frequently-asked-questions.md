@@ -88,7 +88,7 @@ You will need to manually configure the input to match your device and might nee
 ## Will you support Windows or Windows based devices like the ROG Ally?
 <details><summary>Click here to see the answer</summary> 
 No, RetroDECK doesn't support Windows currently and there are no plans to do so.
-As an alternative you could try [RetroBAT](https://www.retrobat.ovh/) that offers similar functionality in a Windows environment. 
+As an alternative you could try https://www.retrobat.ovh that offers similar functionality in a Windows environment. 
 How ever if you install a Linux distribution on your device instead you can try out RetroDECK.
 </details> 
 
@@ -510,7 +510,7 @@ Delete something else or buy more storage.
 
 ## Can I only scrape one game or can I narrow down the scraping method?
 <details><summary>Click here to see the answer</summary>
-Yes, check the [ES-DE User Guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md) for more details.
+Yes, check the [[EmulationStation DE: User Guide]] for more details.
 </details>
 
 ## Can I move the downloaded_media folder?
