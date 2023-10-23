@@ -35,6 +35,24 @@ Su in "sudo" refers to the "superuser" or in the windows called the "administrat
 
 </details> 
 
+## What is RetroDECK cooker?
+<details><summary>Click here to see the answer</summary>
+
+ Cooker is a bleeding edge snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
+As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
+
+More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
+I don't support the cooker user side.
+
+</details> 
+
+### Why the name cooker? 🍲
+<details><summary>Click here to see the answer</summary> 
+
+That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
+
+</details> 
+
 # Flatpak Questions:
 
 ## Retrodeck is a flatpak, what is it?
@@ -54,23 +72,7 @@ A flatpak is generated from a manifest file. A software called  flatpak-builder 
 You can find out manifest here:  https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
 </details>
 
-## What is RetroDECK cooker?
-<details><summary>Click here to see the answer</summary>
 
- Cooker is a bleeding edge snapshot of the current commits, the action of uploading code to GitHub is called commit.<br/>
-As you can understand, the code may not be always reviewed and so the cooker it's unstable by its nature, it's just suggested to testers or developer to try bleeding edge function or to contribute.<br/>
-
-More info on the pinned post in #💙-i-want-to-help on our [Discord Server](discord.gg/Dz3szYsP8g).
-I don't support the cooker user side.
-
-</details> 
-
-### Why the name cooker? 🍲
-<details><summary>Click here to see the answer</summary> 
-
-That's what cooking in the pot at this moment and not yet ready to be served (released).<br> This name was also used by Linux Mandrake and Mandriva for the bleeding edge channel.
-
-</details> 
 
 # Updates, feature requests and more devices/OS questions:
 
