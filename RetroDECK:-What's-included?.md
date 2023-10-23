@@ -4,6 +4,10 @@ We plan to add more emulators and functions over course of the development cycle
 # Emulationstation Desktop Edition - RetroDECK Version
 ES-DE is the base frontend for RetroDECK. RetroDECK comes with specific tweaks to the ES-DE standard setup to enable RetroDECK unique functions like the `RetroDECK Framework` and `RetroDECK Configurator`. 
 
+# The RetroDECK Configurtor
+Read more here:
+[[RetroDECK: Configurator]]
+
 # Emulators 
 
 What follows is a list of all the emulators currently included in RetroDECK:
@@ -24,16 +28,3 @@ The following standalone emulators are included
 ### MelondDS (DS)
 ### RPCS3 (PS3)
 ### PPSSPP (PSP)
-
-# Other functions
-
-## The RetroDECK Configurtor
-Read more here:
-[[RetroDECK: Configurator]]
-
-# Emulator controller bindings and hotkeys
-
-Read more on:
-
-## Steam Deck
-[[Steam Deck: Hotkeys and controls]]
