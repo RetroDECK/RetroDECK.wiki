@@ -47,7 +47,8 @@ We have a list of our visions and goals here:
 
 ## Can I contribute to the project?
 
-Yes, off course! Read up here:  
+Yes, off course! <br>
+Read up here on how to help out, there is something for everyone:
 
 [[How to: Contribute to RetroDECK]]
 
