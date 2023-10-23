@@ -19,7 +19,7 @@ We are working on implementing all of these features over the big releases. Some
 
 ( * External controller support "semi works" in some emulators if you have docked the Steam Deck and pair a Bluetooth controller inside the Steam Gamemode GUI. Not all hotkey combinations will work how ever!)
 
-## Hotkey Issues
+## Hotkey and Controller Issues
 
 **Not all Emulators has hotkey support; some have partial support, some has none and some has a majority implemented**
 
