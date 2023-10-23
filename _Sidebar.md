@@ -52,7 +52,7 @@
 
 ## Steam Deck
 - [[Steam Deck: Installation and updates]]
-- [[Controller: Steam Deck]]
+- [[Controllers: Steam Deck]]
 - [[Steam Deck: Optimizations]]
 - [[Steam Deck: Software recommendations]]
 
