@@ -5,13 +5,14 @@
 - [[RetroDECK: What is RetroDECK?]]
 - [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
-- [[FAQs: Frequently asked questions]]
+- [[RetroDECK: Configurator]]
 - [[RetroDECK: Known Issues]]
 
-## How To's:
+## How To's & FAQ:
 - [[How to: Start using RetroDECK]]
 - [[How to: Contribute to RetroDECK]]
 - [[How to: Help out with testing cooker builds]]
+- [[FAQs: Frequently asked questions]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
@@ -24,7 +25,6 @@
 
 
 ## Configuration
-- [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
 - [[RetroDECK: Folders and filepaths]]
 
