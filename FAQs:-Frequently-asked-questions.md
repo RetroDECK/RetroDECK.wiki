@@ -145,6 +145,20 @@ If you want to discuss before submitting feel free to post your ideas in our dis
 It stands for Beta.
 </details> 
 
+## How do I update RetroDECK?
+<details><summary>Click here to see the answer</summary>
+Updates to RetroDECK is handled automatically via your software manager when there is a new version released. 
+
+Or if you want to update from the terminal you can type: <br>
+`flatpak update`
+</details> 
+
+
+## How do I update a specific emulator in RetroDECK?
+<details><summary>Click here to see the answer</summary>
+You can't in a easy way do that without breaking several things. RetroDECK builds many emulators and add RetroDECK specific features on top of them. That said we are looking into a custom emulator installation for those that have payed early access versions like Yuzu (that installation will still be more limited then the one we ship with RetroDECK).
+</details> 
+
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
 When it's ready.
