@@ -17,7 +17,7 @@
 - [[EmulationStation DE: Themes]]
 
 ## RetroDECK: Games, BIOS/Firmware and folders. 
-- [[How to: Manage your games (ROMs)]]
+- [[Emulators: Manage your games (ROMs)]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
 
