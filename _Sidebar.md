@@ -9,7 +9,7 @@
 - [[RetroDECK: Known Issues]]
 
 ## How To's:
-- [[How to: Getting started]]
+- [[How to: Start using RetroDECK]]
 - [[How to: Contribute to RetroDECK]]
 - [[How to: Help out with testing cooker builds]]
 
