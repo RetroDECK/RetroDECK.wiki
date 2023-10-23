@@ -518,7 +518,7 @@ Images and videos takes a lot of space, you can clean some out under `~/retrodec
 ### But I still want them!
 <details><summary>Click here to see the answer</summary>
 
-Delete something else or buy more storage.
+The only way to still keep them is either: delete something else from the storage or buy more storage. 
 </details>
 
 ## Can I only scrape one game or can I narrow down the scraping method?
