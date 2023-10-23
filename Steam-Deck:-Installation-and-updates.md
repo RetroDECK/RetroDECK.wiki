@@ -15,7 +15,7 @@
 - Launch RetroDECK and enjoy
 
 ### Other quick tips:
-- Read up on the [[Controller: Steam Deck]]]]o ease your navigation.
+- Read up on the [[Controller: Steam Deck]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out our other software recommendations [[Steam Deck: Software recommendations]].
 - Check various optional optimizations that can make some emulators run even better [[Steam Deck: Optimizations]].
