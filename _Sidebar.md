@@ -1,14 +1,16 @@
 # Wiki startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## RetroDECK: Start
+## RetroDECK: General information
 - [[RetroDECK: What is RetroDECK?]]
 - [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
+
+## RetroDECK: Start
 - [[How to: Getting started]]
-- [[How can I contribute to RetroDECK?]]
+- [[How to: Contribute to RetroDECK]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
