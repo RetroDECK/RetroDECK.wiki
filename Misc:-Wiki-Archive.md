@@ -1,5 +1,5 @@
-# Archive
-The Archive have some legacy information from the wiki, for those that would want to read it or run some older version of RetroDECK.
+# Wiki Archive
+The Wiki Archive have some legacy information from the wiki, for those that would want to read it or run some older version of RetroDECK.
 
 # Legacy included Themes
 
