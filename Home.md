@@ -16,17 +16,15 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered app
 
 You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodeck.retrodeck)<br/>
 
+# Questions:
+
 ## How do I start using RetroDECK?
 
 Please read the [[How to: Start using RetroDECK]]
 
-# Is RetroDECK in Beta?
+## Is RetroDECK in Beta?
 Yes, here you can read more about the beta period:
 [[RetroDECK: Beta period]]
-
-
-Questions:
-
 
 
 ## Whats the long term vision and goals?
