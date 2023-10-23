@@ -1,4 +1,4 @@
-# Whats the long vision and goals of the RetroDECK project? 
+# Whats the long term vision and goals of the RetroDECK project? 
 The long term vision and goals of the project is an all-in-one application to manage your entire retro games library that is: 
 
 - Already configured and should just work with your games.
