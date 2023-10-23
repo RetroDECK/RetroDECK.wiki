@@ -28,7 +28,7 @@
 ## Controls & Steam Input
 - [[Controllers: All controls can be customized]]
 - [[Controllers: Different button prompts in games]]
-- [[Controller: Steam Deck]]
+- [[Controllers: Steam Deck]]
 
 ## Emulator Guides:
 
