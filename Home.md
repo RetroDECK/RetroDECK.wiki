@@ -16,6 +16,14 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered app
 
 You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodeck.retrodeck)<br/>
 
+### The RetroDECK community:
+
+[Website](https://retrodeck.net) <br/>
+[Discord](https://discord.gg/Dz3szYsP8g)<br/>
+[Lemmy](https://lemmy.zip/c/retrodeck)<br/>
+[Subreddit](https://www.reddit.com/r/retrodeck)<br/>
+
+
 # Questions:
 
 ## How do I start using RetroDECK?
@@ -41,9 +49,3 @@ Yes, off course! Read up here:
 
 [[How to: Contribute to RetroDECK]]
 
-# The RetroDECK community:
-
-[Website](https://retrodeck.net) <br/>
-[Discord](https://discord.gg/Dz3szYsP8g)<br/>
-[Lemmy](https://lemmy.zip/c/retrodeck)<br/>
-[Subreddit](https://www.reddit.com/r/retrodeck)<br/>
