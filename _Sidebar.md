@@ -6,7 +6,9 @@
 - [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
 - [[RetroDECK: Configurator]]
+- [[RetroDECK: Folders and filepaths]]
 - [[RetroDECK: Known Issues]]
+- [[RetroDECK: CLI]]
 
 ## How To's & FAQ:
 - [[How to: Start using RetroDECK]]
@@ -22,12 +24,6 @@
 - [[Emulators: Manage your games (ROMs)]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
-
-
-## Configuration
-- [[RetroDECK: CLI]]
-- [[RetroDECK: Folders and filepaths]]
-
 
 ## Controls & Steam Input
 - [[Controllers: All controls can be customized]]
@@ -71,6 +67,7 @@
 
 ## Development 
 - [[Development: General notes]]
+
 - [[Version history: Patch Notes]]
 
 ## Credits & Other
