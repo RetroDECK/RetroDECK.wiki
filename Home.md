@@ -11,7 +11,7 @@
 
 ### 🏗️ This wiki is currently under construction 🏗️
 
-
+Please check the right side menu of a variety of topics. 
 
 ### The RetroDECK community:
 
