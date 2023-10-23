@@ -1,9 +1,12 @@
 # RetroDECK is currently in in BETA
 
-- What does "currently in beta" mean?, It means that the software is still under heavy development and big updates can be made that change or add features. 
+- What does "currently in beta" mean?, It means that the software is still under heavy development and big updates can be made that changes or adds certain features. 
 
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.<br>
  Please check the [[RetroDECK: Known Issues]] page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information. 
 
-- RetroDECK during the BETA period supports the Steam Deck and the Linux Desktop. The full release should have better Linux Desktop support to make it as easy to handle as when you install it on a Steam Deck [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions). 
-- The "b" in the versioning stands for BETA but RetroDECK is perfectly fine for daily use even during the beta phase, albeit some features are missing. To see what features are missing check the: [[RetroDECK: Known Issues]].  
+- RetroDECK during the BETA period supports the Steam Deck and the Linux Desktop. The full release should have better Linux Desktop support to make it as easy as use as on the Steam Deck. 
+
+- RetroDECK is perfectly fine for daily use even during the beta phase and the core application should seen be stable. We still consider it beta since the want to add more features before a stable release. There are also experimental features that could be unstable but those are exclusive to the cooker builds or have to be enabled from commandline by testers.  
+
+- RetroDECK will still keep developing post the stable release.
