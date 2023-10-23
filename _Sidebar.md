@@ -69,7 +69,7 @@
 ## Other Devices
 - (More information later)
 
-## RetroDECK: Development 
+## Development 
 - [[Development: General notes]]
 - [[Version history: Patch Notes]]
 
