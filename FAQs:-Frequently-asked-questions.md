@@ -45,7 +45,9 @@ A flatpak is generated from a manifest file. A software called  flatpak-builder 
 </details>
 
 ### How does the RetroDECK flatpak manifest look like?
+<details><summary>Click here to see the answer</summary>
 You can find out manifest here:  https://github.com/XargonWan/RetroDECK/blob/main/net.retrodeck.retrodeck.yml
+</details>
 
 ## What is RetroDECK cooker?
 <details><summary>Click here to see the answer</summary>
