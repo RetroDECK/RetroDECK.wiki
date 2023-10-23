@@ -8,9 +8,10 @@
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
 
-## RetroDECK: Start
+## How To's:
 - [[How to: Getting started]]
 - [[How to: Contribute to RetroDECK]]
+- [[How to: Help out with testing cooker builds]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
@@ -71,7 +72,6 @@
 ## RetroDECK: Development 
 - [[Development: General notes]]
 - [[Version history: Patch Notes]]
-- [[How can I help with testing?]]
 
 ## Credits & Other
 - [[RetroDECK: Credits and The Team]]
