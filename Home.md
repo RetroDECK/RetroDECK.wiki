@@ -30,7 +30,7 @@ You can read a short summery of the project here:
 
 ## How do I start using RetroDECK?
 
-Please read the following How To:
+We have an in depth How To on how to get started over here: 
 
 [[How to: Start using RetroDECK]]
 
