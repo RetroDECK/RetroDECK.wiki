@@ -1,7 +1,5 @@
 # General information
-The goal is to add more emulators and functions over course of the development cycle.
-Most of the emulators and functions ES-DE supports will be added over time. 
-
+We plan to add more emulators and functions over course of the development cycle. The goal is to support all of the systems ES-DE supports and ship the best emulator for that systems. We don't have any plans to ship all emulators in existence for each system. 
 
 # Emulators 
 
