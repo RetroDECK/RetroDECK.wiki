@@ -35,6 +35,8 @@ Su in "sudo" refers to the "superuser" or in the windows called the "administrat
 
 </details> 
 
+# Flatpak Questions:
+
 ## Retrodeck is a flatpak, what is it?
 
 <details><summary>Click here to see the answer</summary>
