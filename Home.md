@@ -2,14 +2,16 @@
     <img src="https://github.com/XargonWan/RetroDECK/blob/main/res/logo.png?raw=true" alt="RetroDECK logo" width="400"/>
 </p>
 
+# Welcome to the **RetroDECK wiki**!
+
 ![Flathub](https://img.shields.io/flathub/downloads/net.retrodeck.retrodeck)
 ![Flathub](https://img.shields.io/flathub/v/net.retrodeck.retrodeck)
 ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
 ![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
 
-# Welcome to the **RetroDECK wiki**!
-
 ### 🏗️ This wiki is currently under construction 🏗️
+
+
 
 ### The RetroDECK community:
 
