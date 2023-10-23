@@ -6,8 +6,9 @@ It means that the software is still under heavy development and big updates can 
 
 ## In short
 
-- RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.<br>
- Please check the [[RetroDECK: Known Issues]] page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues) for more information. 
+- RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.
+
+- A list of issues and missing featurescan be found over [[RetroDECK: Known Issues]] page and the [Issue tracker](https://github.com/XargonWan/RetroDECK/issues). 
 
 - RetroDECK during the BETA period supports the Steam Deck and the Linux Desktop. The full release should have better Linux Desktop support to make it as easy as use as on the Steam Deck. 
 
