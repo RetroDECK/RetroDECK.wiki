@@ -28,7 +28,14 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 ## What emulators and software is included in RetroDECK?
 <details><summary>Click here to see the answer</summary>
 
-You can check this wiki what emulators are currently bundled. We plan to have support for all of the the different systems ES-DE support in the long term. But the goal is only to have the best emulator per system and not every emulator in existence. 
+RetroDECK comes with: 
+
+* Emulationstation Desktop Edition - RetroDECK version
+* The RetroDECK Framework
+* The RetroDECK Configurator 
+* For emulators and other software check here: [[RetroDECK: What's included?]]
+
+We plan to have support for all of the the different systems ES-DE support in the long term. But the goal is only to have the best emulator per system and not every emulator in existence. 
 
 </details>
 
