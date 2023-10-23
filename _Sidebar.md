@@ -30,7 +30,7 @@
 
 ## Controls & Steam Input
 - [[Controllers: All controls can be customized]]
-- [[Emulators: Different button prompts in games]]
+- [[Controllers: Different button prompts in games]]
 - [[Steam Deck: Hotkeys and controls]]
 
 ## Emulator Guides:
