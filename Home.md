@@ -46,14 +46,14 @@ Yes, here you can read more about the beta period:
 [[RetroDECK: Beta period]]
 
 
-### Can I contribute to the project?
+## Can I contribute to the project?
 
 Yes, off course! <br>
 Read up here on how to help out, there is something for everyone:
 
 [[How to: Contribute to RetroDECK]]
 
-## More questions?
+# More questions?
 Check out the the FAQ:
 
 [[FAQs: Frequently asked questions]] 
