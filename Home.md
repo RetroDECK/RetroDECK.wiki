@@ -30,20 +30,22 @@ Please read the [[How to: Start using RetroDECK]]
 - RetroDECK during the BETA period supports the Steam Deck and the Linux Desktop. The full release should have better Linux Desktop support to make it as easy to handle as when you install it on a Steam Deck [FAQs: General questions](https://github.com/XargonWan/RetroDECK/wiki/FAQs:-Frequently-asked-questions#general-questions). 
 - The "b" in the versioning stands for BETA but RetroDECK is perfectly fine for daily use even during the beta phase, albeit some features are missing. To see what features are missing check the: [[RetroDECK: Known Issues]].  
 
-## The RetroDECK community:
+Questions:
+
+## Whats the long term vision and goals?
+We have a list of our visions and goals here: 
+
+[[RetroDECK: Visions and Goals]]
+
+## Can I contribute to the project?
+
+Yes, off course! Read up here:  
+
+[[How to: Contribute to RetroDECK]]
+
+# The RetroDECK community:
 
 [Website](https://retrodeck.net) <br/>
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
 [Lemmy](https://lemmy.zip/c/retrodeck)<br/>
 [Subreddit](https://www.reddit.com/r/retrodeck)<br/>
-
-# Whats the long term vision and goals?
-We have a list of our visions and goals here: 
-
-[[RetroDECK: Visions and Goals]]
-
-# Can I contribute to the project?
-
-Yes, off course! Read up here:  
-
-[[How to: Contribute to RetroDECK]]
