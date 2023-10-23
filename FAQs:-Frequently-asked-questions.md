@@ -246,13 +246,6 @@ We have a unique partnership where inside the ES-DE code is a section just for R
 
 # RetroDECK usage questions:
 
-## Can I launch RetroDECK from inside of the Steam Decks gamemode?
-<details><summary>Click here to see the answer</summary>
-Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. <br>
-To add it into Steam please check the second step of [[Steam Deck: Installation and updates]].
-
-</details>
-
 
 ## Do I have to partition or format my disk/sdcard to install RetroDECK?
 
@@ -402,6 +395,13 @@ The long term answer is yes, but there are several issues that need to be addres
 </details>
 
 # Steam Deck emulation questions:
+
+## Can I launch RetroDECK from inside of the Steam Decks gamemode?
+<details><summary>Click here to see the answer</summary>
+Yes, RetroDECK currently only supports Steam Deck's gamemode as it relies on Steam Controller configs. <br>
+To add it into Steam please check the second step of [[Steam Deck: Installation and updates]].
+
+</details>
 
 ## XBOX games are slow on the Steam Deck
 <details><summary>Click here to see the answer</summary>
