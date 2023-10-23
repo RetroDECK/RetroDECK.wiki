@@ -7,7 +7,7 @@
 ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
 ![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
 
-Welcome to the **RetroDECK wiki**!
+# Welcome to the **RetroDECK wiki**!
 
 ### 🏗️ This wiki is currently under construction 🏗️
 
