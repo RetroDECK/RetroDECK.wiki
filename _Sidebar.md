@@ -71,7 +71,7 @@
 
 ## Credits & Other
 - [[Misc: Credits and The Team]]
-- [[Misc: RetroDECK - Story & Philosophy]]
+- [[Misc: RetroDECK ‐ Story & Philosophy]]
 - [[RetroDECK: Social media rules]]
 - [[Donations & Licenses]]
 - [[Archive]]
