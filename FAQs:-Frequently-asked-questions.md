@@ -25,17 +25,25 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
-## Do you include any games, firmware or BIOS with RetroDECK?
+## Does RetroDECK include any games?
+<details><summary>Click here to see the answer</summary>
+No games are included in RetroDECK currently.
+</details>
+
+## Will you include Open Source games in the future as default?
+<details><summary>Click here to see the answer</summary>
+We are looking into a ports downloader for a future update. 
+</details>
+
+## Does RetroDECK include any Firmware or BIOS?
 <details><summary>Click here to see the answer</summary>
 RetroDECK only includes those BIOS and Firmware that are Open Source. All others can never be done for legal reasons.
-
 </details>
 
-### Can you at least point me towards where I find the Games, Fireware or BIOS?
+### Can you at least point me towards where I find none Open Source: Games, Firmeware or BIOS?
 <details><summary>Click here to see the answer</summary> 
-We recommend that you use your own game backups and look into how to extract the Firmware or BIOS from your own consoles. 
+For purchased titles we recommend that you use your own game backups and look into how to extract the Firmware or BIOS from your own consoles. 
 </details>
-
 
 ## Why are games call ROMs?
 <details><summary>Click here to see the answer</summary>
