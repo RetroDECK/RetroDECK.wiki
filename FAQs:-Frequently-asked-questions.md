@@ -419,16 +419,14 @@ The Steam Deck does not have the power to play all the games in those high resol
 
 ## How can I add more themes?
 <details><summary>Click here to see the answer</summary>
-In the future we wish to include a themes browser and downloader, but for the moment you can put your own themes here: <br>
-~/retrodeck/themes
+ES-DE comes with a built in Theme Downloader. But you can also add themes manually in the: ~/retrodeck/themes folder.
 
 </details>
 
 ## How do you switch between themes inside of RetroDECK?
 <details><summary>Click here to see the answer</summary>
 
-**On the Steam Deck:**<br>
-you can switch between them by pressing the `☰` button to open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
+You can switch between them by open the menu and then navigate to `UI Settings > Theme Set` to select the theme you want to use.
 
 </details>
 
