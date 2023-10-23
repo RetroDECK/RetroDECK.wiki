@@ -16,7 +16,7 @@ Read more on  <br>[[Steam Deck: Installation and updates]]
 
 [[RetroDECK: Known Issues]]
 
-[[Emulators: Different button prompts in games]]
+[[Controllers: Different button prompts in games]]
 
 [[Controllers: All controls can be customized]]
 
