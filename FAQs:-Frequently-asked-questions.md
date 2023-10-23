@@ -119,7 +119,7 @@ We do have plans for a ports downloader / manager in the future.
 
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
-> When it's ready.
+When it's ready.
 
 </details> 
 
