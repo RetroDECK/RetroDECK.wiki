@@ -1,7 +1,7 @@
 # Wiki startpage 
 - [Home](/XargonWan/RetroDECK/wiki)
 
-## RetroDECK: General information
+## General information
 - [[RetroDECK: What is RetroDECK?]]
 - [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
@@ -17,13 +17,13 @@
 - [[EmulationStation DE: User Guide]]
 - [[EmulationStation DE: Themes]]
 
-## RetroDECK: Games, BIOS/Firmware and folders. 
+## Games, BIOS/Firmware and folders. 
 - [[Emulators: Manage your games (ROMs)]]
 - [[Emulators: BIOS and Firmware]]
 - [[Emulators: Supported folders and files]]
 
 
-## RetroDECK: Configuration
+## Configuration
 - [[RetroDECK: Configurator]]
 - [[RetroDECK: CLI]]
 - [[RetroDECK: Folders and filepaths]]
