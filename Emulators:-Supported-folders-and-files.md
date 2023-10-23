@@ -15,11 +15,6 @@ This list assumes you have installed the roms folder under the default location 
 - **Supported file extensions:**<br> .iso .ISO .bin .BIN .chd .CHD .cue .CUE .7z .7Z .zip .ZIP
 
 
-# AdvanceMAME
-- **Roms path:**<br>  ~/retrodeck/roms/mame-advmame
-- **Supported file extensions:**<br> .chd .cue .CUE .CHD .cmd .CMD .fba .FBA .iso .ISO .7z .7Z .zip .ZIP
-
-
 # Adventure Game Studio Game Engine
 - **Roms path:**<br>  ~/retrodeck/roms/ags
 - **Supported file extensions:**<br> .7z .7Z .zip .ZIP
