@@ -10,6 +10,7 @@ You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodec
 The FAQ answers a lot of deeper questions on different topics for example: 
 
 `How is RetroDECK is different from other projects?`
+
 `what is a flatpak?`
  
 Check it out here:
