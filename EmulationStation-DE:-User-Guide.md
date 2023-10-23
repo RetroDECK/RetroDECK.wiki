@@ -1,6 +1,6 @@
 # The User Guide
 
-RetroDECK uses EmulationStation Desktop Edition (ES-DE) as its bundled interface.
+RetroDECK uses EmulationStation Desktop Edition (ES-DE) as frontend.
 
 The official EmulationStation Desktop Edition user guide is over at their gitlab.<br>
 [EmulationStation Desktop Edition user guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md)
