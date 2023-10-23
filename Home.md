@@ -4,12 +4,13 @@
 
 # Welcome to the **RetroDECK wiki**!
 
+🏗️ This wiki is currently under construction 🏗️
+
 ![Flathub](https://img.shields.io/flathub/downloads/net.retrodeck.retrodeck)
 ![Flathub](https://img.shields.io/flathub/v/net.retrodeck.retrodeck)
 ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
 ![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
 
-🏗️ This wiki is currently under construction 🏗️
 
 Please check the right side menu of a variety of topics. 
 
