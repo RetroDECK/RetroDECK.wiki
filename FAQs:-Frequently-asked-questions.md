@@ -33,9 +33,9 @@ RetroDECK only includes those BIOS and Firmware that are Open Source. All others
 
 ### Can you at least point me towards where I find the Games, Fireware or BIOS?
 <details><summary>Click here to see the answer</summary> 
-No, this can never be done for legal reasons. 
-
+We recommend that you use your own game backups and look into how to extract the Firmware or BIOS from your own consoles. 
 </details>
+
 
 ## Why are games call ROMs?
 <details><summary>Click here to see the answer</summary>
