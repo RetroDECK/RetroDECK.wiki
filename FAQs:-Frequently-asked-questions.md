@@ -159,9 +159,12 @@ Or if you want to update from the terminal you can type: <br>
 You can't in a easy way do that without breaking several things. RetroDECK builds many emulators and add RetroDECK specific features on top of them and makes it into one application. That said we are looking into a custom emulator installation for those that have payed early access versions like Yuzu (that installation will still be more limited then the one we ship with RetroDECK and might have less features then normal Yuzu in term of hotkey support and other things).
 </details> 
 
-## Do you only ship stable versions of the emulators or also nightly versions?
+## Do you only ship stable versions of the emulators or nightly versions?
 <details><summary>Click here to see the answer</summary>
-RetroDECK ship the version that is the best for the job. For example: many bleeding edge emulators it's nightly we ship but for things like RetroArch it is stable. Even if it is a nightly version we want to make sure that the version we ship works as some are more unstable then others.
+RetroDECK ship the version that is the best for running the games on a case by case basis. 
+
+For example: many bleeding edge emulators like Yuzu or RPCS3 it's nightly we ship, but for things like RetroArch it is stable releases. <br>
+Even if it is a nightly version we want to make sure that the version we ship is works.
 </details> 
 
 ## When does the next version of RetroDECK come out?
@@ -178,7 +181,7 @@ After the upcoming version.</details>
 ### When does the version 1.0 of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
 
-Some time in the future.
+In the future.
 
 </details> 
 
@@ -191,7 +194,7 @@ Su in "sudo" refers to the "superuser" or in the windows called the "administrat
 
 </details> 
 
-## What does the ~ character mean in documentation and examples?
+## Whats the meaning of the ~ character mean in documentation and examples?
 <details><summary>Click here to see the answer</summary> 
 
 The tilde character ~  is the a short way of saying the logged in users home directory in the UNIX world.<br>
@@ -202,12 +205,12 @@ So for example the Steam Deck<br>
 
 Read more on [Wikipedia](https://en.wikipedia.org/wiki/Home_directory)</details> 
 
-## What does the SA acronym mean in documentation and examples?
+## Whats the meaning of the SA acronym in documentation and examples?
 <details><summary>Click here to see the answer</summary> 
 
 SA means Standalone and the emulator is not inside RetroArch/LibRetro but a separate program launched within RetroDECK. </details> 
 
-## What does the CLI acronym mean in documentation and examples?
+## Whats the meaning of the CLI acronym in documentation and examples?
 <details><summary>Click here to see the answer</summary> 
 CLI stands for command-line interface and is often refereed commands you can run in the the Linux Terminal </details> 
 
