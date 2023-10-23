@@ -50,4 +50,6 @@ Yes, off course! Read up here:
 [[How to: Contribute to RetroDECK]]
 
 ## More questions?
-Check out the [[FAQs: Frequently asked questions]]
+Check out the the FAQ:
+
+[[FAQs: Frequently asked questions]] 
