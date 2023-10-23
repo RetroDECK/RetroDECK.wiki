@@ -70,7 +70,7 @@
 - [[Development: Patch Notes]]
 
 ## Credits & Other
-- [[RetroDECK: Credits and The Team]]
+- [[Misc: Credits and The Team]]
 - [[RetroDECK: Story & Philosophy]]
 - [[RetroDECK: Social media rules]]
 - [[Donations & Licenses]]
