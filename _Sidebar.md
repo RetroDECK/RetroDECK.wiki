@@ -2,11 +2,11 @@
 - [Home](/XargonWan/RetroDECK/wiki)
 
 ## RetroDECK: Start
-- [[How to: Getting started]]
+- [[RetroDECK: What is RetroDECK?]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
-- [[RetroDECK: What is RetroDECK?]]
+- [[How to: Getting started]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
