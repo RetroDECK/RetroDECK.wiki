@@ -22,7 +22,7 @@ Please check the right side menu of a variety of topics.
 [Subreddit](https://www.reddit.com/r/retrodeck)<br/>
 
 
-# Questions:
+# Quick Questions:
 
 # What is RetroDECK?
 You can read a short summery of the project here:
