@@ -156,7 +156,12 @@ Or if you want to update from the terminal you can type: <br>
 
 ## How do I update a specific emulator in RetroDECK?
 <details><summary>Click here to see the answer</summary>
-You can't in a easy way do that without breaking several things. RetroDECK builds many emulators and add RetroDECK specific features on top of them. That said we are looking into a custom emulator installation for those that have payed early access versions like Yuzu (that installation will still be more limited then the one we ship with RetroDECK).
+You can't in a easy way do that without breaking several things. RetroDECK builds many emulators and add RetroDECK specific features on top of them and makes it into one application. That said we are looking into a custom emulator installation for those that have payed early access versions like Yuzu (that installation will still be more limited then the one we ship with RetroDECK and might have less features then normal Yuzu in term of hotkey support and other things).
+</details> 
+
+## Do you only ship stable versions of the emulators or also nightly versions?
+<details><summary>Click here to see the answer</summary>
+RetroDECK ship the version that is the best for the job. For many bleeding edge emulators it's nightly but for RetroArch it is stable.
 </details> 
 
 ## When does the next version of RetroDECK come out?
