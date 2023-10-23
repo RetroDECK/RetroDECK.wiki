@@ -256,20 +256,9 @@ This list assumes you have installed the roms folder under the default location 
 - **Supported file extensions:**<br> .cmd .CMD .7z .7Z .zip .ZIP
 
 
-# MAME4ALL
-- **Roms path:**<br>  ~/retrodeck/roms/mame-mame4all
-- **Supported file extensions:**<br> .chd .cue .CUE .CHD .cmd .CMD .fba .FBA .iso .ISO .7z .7Z .zip .ZIP
-
-
 # Multi Emulator Super System (MESS)
 - **Roms path:**<br>  ~/retrodeck/roms/mess
 - **Supported file extensions:**<br> .chd .CHD .7z .7Z .zip .ZIP
-
-
-# Moonlight Game Streaming
-- **Roms path:**<br>  ~/retrodeck/roms/moonlight
-- **Supported file extensions:**<br> .moonlight .MOONLIGHT .7z .7Z .zip .ZIP
-
 
 # MSX
 
