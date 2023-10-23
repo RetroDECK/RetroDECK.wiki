@@ -7,7 +7,7 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) powered app
 You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodeck.retrodeck)<br/>
 
 ## The FAQ
-The FAQ answers a lot of deeper questions on different topics for example: "How is RetroDECK is different from other projects?" , "what is a flatpak?" check it out here:
+The FAQ answers a lot of deeper questions on different topics for example: `How is RetroDECK is different from other projects?` , `what is a flatpak?`,  check it out here:
  
 [[FAQs: Frequently asked questions]]
 
