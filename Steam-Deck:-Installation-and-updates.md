@@ -15,7 +15,7 @@
 - Launch RetroDECK and enjoy
 
 ### Other quick tips:
-- Read up on the [[Controller: Steam Deck]] to ease your navigation.
+- Read up on the [[Controllers: Steam Deck]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out our other software recommendations [[Steam Deck: Software recommendations]].
 - Check various optional optimizations that can make some emulators run even better [[Steam Deck: Optimizations]].
@@ -50,7 +50,7 @@
 ### Step 4 (Optional): Extras
 - Get RetroDECK Steam Grid art with BoilR or add it manually from [SteamgridDB](https://www.steamgriddb.com/search/grids?term=RetroDeck) for the Steam Grid.
 - Check various optional optimizations that can make some emulators run even better [[Steam Deck: Optimizations]].
-- Read up on the [[Controller: Steam Deck]] to ease your navigation.
+- Read up on the [[Controllers: Steam Deck]] to ease your navigation.
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out our other software recommendations [[Steam Deck: Software recommendations]].
 
