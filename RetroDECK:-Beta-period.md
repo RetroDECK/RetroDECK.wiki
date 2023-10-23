@@ -1,3 +1,5 @@
+# RetroDECK is currently in in BETA
+
 - What does "currently in beta" mean?, It means that the software is still under heavy development and big updates can be made that change or add features. 
 
 - RetroDECK is missing some minor and major; emulators, features and configurations. The goal is to have them added over time.<br>
