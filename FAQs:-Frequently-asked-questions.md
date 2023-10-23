@@ -467,8 +467,7 @@ Yes, check the file structure over at Emulationstation DE's user guide on gitlab
 
 ## Where is my scraped data?
 <details><summary>Click here to see the answer</summary>
-In `~/retrodeck/downloaded_media`
-
+In: ~/retrodeck/downloaded_media folder.
 </details>
 
 
