@@ -3,6 +3,7 @@
 
 ## RetroDECK: Start
 - [[RetroDECK: What is RetroDECK?]]
+- [[RetroDECK: Supported Systems]]
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
