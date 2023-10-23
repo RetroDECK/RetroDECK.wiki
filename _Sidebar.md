@@ -67,8 +67,7 @@
 
 ## Development 
 - [[Development: General notes]]
-
-- [[Version history: Patch Notes]]
+- [[Development: Patch Notes]]
 
 ## Credits & Other
 - [[RetroDECK: Credits and The Team]]
