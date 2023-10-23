@@ -83,7 +83,7 @@ You can find out manifest here:  https://github.com/XargonWan/RetroDECK/blob/mai
 
 
 
-# Updates, feature requests and more devices/OS questions:
+# Feature requests and more devices/OS questions:
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
@@ -133,6 +133,13 @@ Our goal is to implement and configure a selection of the best emulators for eac
 We do have plans for a ports downloader / manager in the future.
 
 </details>
+
+# Update questions:
+
+## What does the "b" stand for in the versioning number?
+<details><summary>Click here to see the answer</summary>
+It stands for Beta.
+</details> 
 
 ## When does the next version of RetroDECK come out?
 <details><summary>Click here to see the answer</summary>
