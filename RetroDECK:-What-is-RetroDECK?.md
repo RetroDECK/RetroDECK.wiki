@@ -7,7 +7,9 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) (ES-DE) pow
 It's inspired by embedded emulation systems like AmberELEC, EmuELEC, CoreELEC, Lakka, and Batocera. 
 The RetroDECK team consists of several veterans for some of the projects mentioned. 
 
-You can also check out our: [Flathub Page](https://flathub.org/apps/net.retrodeck.retrodeck)<br/>
+For the long term vision and support you can check out the following wiki page:
+
+[[RetroDECK: Visions and Goals]]
 
 ## The FAQ
 The FAQ answers a lot of deeper questions on different topics for example: 
