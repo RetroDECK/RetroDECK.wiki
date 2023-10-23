@@ -25,6 +25,13 @@ That's what cooking in the pot at this moment and not yet ready to be served (re
 
 </details> 
 
+## What emulators and software is included in RetroDECK?
+<details><summary>Click here to see the answer</summary>
+
+You can check this wiki what emulators are currently bundled. We plan to have support for most of the emulators ES-DE support in the long term.
+
+</details>
+
 ## Does RetroDECK include any games?
 <details><summary>Click here to see the answer</summary>
 No games are included in RetroDECK currently.
@@ -45,14 +52,7 @@ RetroDECK only includes those BIOS and Firmware that are Open Source. All others
 For purchased titles we recommend that you use your own game backups and look into how to extract the Firmware or BIOS from your own consoles. 
 </details>
 
-## Why are games call ROMs?
-<details><summary>Click here to see the answer</summary>
 
-ROM stands for "Read Only Memory" and was a common method to store games.<br> 
-The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
-Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) 
-
-</details> 
 
 
 # Flatpak Questions:
@@ -344,12 +344,15 @@ However you can run this to fix it: `flatpak remote-delete retrodeck-origin`
 
 # General emulation & games questions:
 
-## What emulators and software is included in RetroDECK?
+## Why are games call ROMs?
 <details><summary>Click here to see the answer</summary>
 
-You can check this wiki what emulators are currently bundled. We plan to have support for most of the emulators ES-DE support in the long term.
+ROM stands for "Read Only Memory" and was a common method to store games.<br> 
+The games where later dumped from their ROM chips into digitalized files that can be played with an emulator.<br>
+Read more on [wikipedia](https://en.wikipedia.org/wiki/Read-only_memory) 
 
-</details>
+</details> 
+
 
 ## How can I set another default emulator?
 
