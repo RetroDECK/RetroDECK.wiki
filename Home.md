@@ -9,7 +9,7 @@
 ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
 ![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
 
-### 🏗️ This wiki is currently under construction 🏗️
+🏗️ This wiki is currently under construction 🏗️
 
 Please check the right side menu of a variety of topics. 
 
