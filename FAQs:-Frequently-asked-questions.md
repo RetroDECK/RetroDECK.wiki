@@ -83,7 +83,7 @@ You can find out manifest here:  https://github.com/XargonWan/RetroDECK/blob/mai
 
 
 
-# Feature requests and more devices/OS questions:
+# OS Support questions:
 
 ## Will you support the general Linux desktop and not only the Steam Deck?
 <details><summary>Click here to see the answer</summary> 
@@ -100,7 +100,6 @@ We do plan to support other SteamOS based devices in the future. But during the 
 You can get it to run on other Linux based gaming devices it is not just as seamless as we want it to be and does not live up to our higher standards.
 You will need to manually configure the input to match your device and might need to tweak more settings if you try it on a none Steam Deck device. There might also be some hardware specific bugs.
 </details> 
-
 
 ## Will you support Windows or Windows based devices like the ROG Ally?
 <details><summary>Click here to see the answer</summary> 
@@ -119,6 +118,7 @@ Not supported and not planned.
 Not supported and not planned.
 </details>
 
+# Feature request questions:
 
 ## Will you implement X/Y/Z emulator?
 <details><summary>Click here to see the answer</summary>
@@ -129,12 +129,16 @@ Our goal is to implement and configure a selection of the best emulators for eac
 
 ## Will you implement none emulator software inside of RetroDECK like Batocera?
 <details><summary>Click here to see the answer</summary>
-
 We do have plans for a ports downloader / manager in the future.
-
 </details>
 
-# Update questions:
+## I have a good idea on a new feature, how do I suggest it?
+<details><summary>Click here to see the answer</summary>
+Check if the request already exists in the issue list on github, if not you can make a new issue and suggest it. 
+If you want to discuss before submitting feel free to post your ideas in our discord community. 
+</details>
+
+# Updates and versioning questions:
 
 ## What does the "b" stand for in the versioning number?
 <details><summary>Click here to see the answer</summary>
