@@ -161,7 +161,7 @@ You can't in a easy way do that without breaking several things. RetroDECK build
 
 ## Do you only ship stable versions of the emulators or also nightly versions?
 <details><summary>Click here to see the answer</summary>
-RetroDECK ship the version that is the best for the job. For many bleeding edge emulators it's nightly but for RetroArch it is stable.
+RetroDECK ship the version that is the best for the job. For example: many bleeding edge emulators it's nightly we ship but for things like RetroArch it is stable. Even if it is a nightly version we want to make sure that the version we ship works as some are more unstable then others.
 </details> 
 
 ## When does the next version of RetroDECK come out?
