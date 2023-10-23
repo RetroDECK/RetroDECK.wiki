@@ -1,4 +1,4 @@
-# RetroDECK Supported Systems
+# Supported Systems
 
 ## What devices/systems does RetroDECK support? 
 
