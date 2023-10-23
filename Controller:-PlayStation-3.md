@@ -11,7 +11,7 @@ Came in two major versions
 
 [[RetroDECK: Known Issues]]
 
-[[Emulators: Different button prompts in games]]
+[[Controllers: Different button prompts in games]]
 
 [[Controllers: All controls can be customized]]
 
