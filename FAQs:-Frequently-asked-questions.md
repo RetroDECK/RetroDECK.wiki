@@ -87,8 +87,9 @@ You will need to manually configure the input to match your device and might nee
 
 ## Will you support Windows or Windows based devices like the ROG Ally?
 <details><summary>Click here to see the answer</summary> 
-No, RetroDECK doesn't support Windows, but the project is fully open source so you can port it if you wish. 
-As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality.
+No, RetroDECK doesn't support Windows currently and there are no plans to do so.
+As an alternative you could try https://www.retrobat.ovh/ that offers similar functionality in a Windows environment. 
+How ever if you install a Linux distribution on your device instead you can try out RetroDECK.
 </details> 
 
 ## Will you support MacOS?
