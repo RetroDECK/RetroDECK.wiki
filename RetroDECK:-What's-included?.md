@@ -1,6 +1,9 @@
 # General information
 We plan to add more emulators and functions over course of the development cycle. The goal is to support all of the systems ES-DE supports and ship the best emulator for that systems. We don't have any plans to ship all emulators in existence for each system. 
 
+# Emulationstation Desktop Edition - RetroDECK Version
+ES-DE is the base frontend for RetroDECK. RetroDECK comes with specific tweaks to the ES-DE standard setup to enable RetroDECK unique functions like the `RetroDECK Framework` and `RetroDECK Configurator`. 
+
 # Emulators 
 
 What follows is a list of all the emulators currently included in RetroDECK:
