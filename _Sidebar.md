@@ -6,6 +6,7 @@
 - [[RetroDECK: What's included?]]
 - [[FAQs: Frequently asked questions]]
 - [[RetroDECK: Known Issues]]
+- [[RetroDECK: What is RetroDECK?]]
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
