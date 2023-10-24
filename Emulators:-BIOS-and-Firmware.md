@@ -32,11 +32,12 @@ mpr-19367-mx.ic1 | Ultraman: Hikari no Kyojin Densetsu ROM Cartridge - Required 
 ```
 *only required for a specific game
 
+## PPSSPP
 [PPSSPP](https://docs.libretro.com/library/ppsspp/)<br/>
 Starting everything should be included. <br/>
 But if you want the original PSP fonts you can place them in `system/PPSSPP/flash0/font`
 
-
+## MSX / SVI / ColecoVision / SG-1000
 [MSX / SVI / ColecoVision / SG-1000](https://docs.libretro.com/library/bluemsx/#bios)<br/>
 Content of [blueMSXv282full.zip](http://bluemsx.msxblue.com/download.html).<br/>
 Not the zip itself, its contents must be extracted in `~/retrodeck/bios` folder, more info [here](https://docs.libretro.com/library/bluemsx/#bios).
