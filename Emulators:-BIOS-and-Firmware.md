@@ -131,7 +131,7 @@ ps2-0200j-20040614 - SCPH-70000 - 0eee5d1c779aa50e94edd168b4ebf42e - PS2 JP BIOS
 
 For more information on how to load the games check the [official quickstart guide](https://rpcs3.net/quickstart).
 
-## Neo Geo
+## NeoGeo
 The NeoGeo BIOS: 
 
 - `neogeo.zip` 
