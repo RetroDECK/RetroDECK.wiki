@@ -1,6 +1,6 @@
 A BIOS or firmware is like the brain of a computer or electronic device. It helps the device start up and makes sure all its parts work together smoothly. In emulation, having the correct BIOS/firmware is important because it allows the software to pretend to be the real device and work properly.
 That's why some emulators require BIOS and Firmware files to work correctly or at all.
-Generally the bios files should be put in `~/retrodeck/bios`.
+Generally the bios files should be put in `~/retrodeck/bios` but there could be exceptions to this. 
 
 ##  RetroArch (Libretro)
 Some cores may need some BIOS files to work or run correctly.
@@ -130,3 +130,6 @@ ps2-0200j-20040614 - SCPH-70000 - 0eee5d1c779aa50e94edd168b4ebf42e - PS2 JP BIOS
 - `Tools` -> `RetroDECK Configurator` -> `Change settings` -> `RPCS3` -> `File` -> `Install Firmware`.
 
 For more information on how to load the games check the [official quickstart guide](https://rpcs3.net/quickstart).
+
+## NeoGeo
+The NeoGeo BIOS `neogeo.zip` should go into the `/roms/neogeo/` folder.
