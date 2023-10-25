@@ -1,5 +1,10 @@
 # Themes general information
 
+This section in the ES-DE User guide tells you how to use themes.<br>
+[Theme settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#themes)
+
+What follows is a short summery. 
+
 ## How to switch between themes?
 Go into `Main Menu` - `UI Settings` - `Theme Set` to select the theme you want to use.
 
