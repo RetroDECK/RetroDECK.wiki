@@ -1,6 +1,4 @@
-# Scraping and editing: metadata, games, images etc... 
-
-What follows are links to parts of the EmulationStation DE userguide that talks about scraping and editing.  
+What follows are links to parts of the EmulationStation DE userguide that talks about scraping and editing metadata.  
 
 ## Scraper
 Contains the various options for the scraper, which is used to download metadata, images and videos for your games.<br>
