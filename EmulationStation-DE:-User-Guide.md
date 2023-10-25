@@ -10,7 +10,7 @@ Note that the guide is written in a general way for the application and not how 
 _EmulationStation Desktop Edition (ES-DE) and it's guide is written by [Leon Styhre](https://gitlab.com/leonstyhre)<br>
  Published under the MIT-Licence._
 
-# Recommended sections in the user guide on this wiki:
+## Recommended sections in the user guide on this wiki:
 
 - [[EmulationStation DE: General Interface & navigation]]
 - [[EmulationStation DE: Scraping and editing]]
