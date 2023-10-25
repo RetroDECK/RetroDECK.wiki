@@ -20,6 +20,7 @@
 
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
+- [[EmulationStation DE: General Interface and navigation]]
 - [[EmulationStation DE: Scraping and editing]]
 - [[EmulationStation DE: Media, screensavers and slideshow]]
 - [[EmulationStation DE: Themes]]
