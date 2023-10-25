@@ -29,7 +29,7 @@ These are the buttons mappings automatically applied by ES-DE.<br>
 If you are using the Steam Deck look at RetroDECKs hotkeys:
 [Steam Deck: Hotkeys ](https://github.com/XargonWan/RetroDECK/wiki/Steam-Deck:-Hotkeys)
 
-### Sound Settings
+### General Sound Settings
 Various sound settings.<br>
 [Sound settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sound-settings)
 
