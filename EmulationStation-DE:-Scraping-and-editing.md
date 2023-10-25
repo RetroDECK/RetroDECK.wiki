@@ -1,6 +1,8 @@
-What follows are links to parts of the EmulationStation DE userguide that talks about scraping and editing metadata.  
-
 # Scraper
+
+What follows are links to parts of the EmulationStation DE user guide that talks about scraping and editing metadata.  
+
+## Emulation Station DE: User Guide on themes
 Contains the various options for the scraper, which is used to download metadata, images and videos for your games.<br>
 [Scraper guide](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#scraping)
 
