@@ -1,4 +1,4 @@
-# General Interface and navigation
+# General Interface & navigation
 What follows are links to parts of the EmulationStation DE user guide that talks about general settings and navigation. 
 
 ## Navigation
