@@ -23,7 +23,6 @@ These are the settings for the miximage generator, which can either be run from 
 
 [Miximage settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#miximage-settings)
 
-
 ## Various other scraping settings.<br>
 [Other scraper settings](https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#other-settings)
 
