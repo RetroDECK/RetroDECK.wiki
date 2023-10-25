@@ -21,6 +21,7 @@
 ## EmulationStation DE
 - [[EmulationStation DE: User Guide]]
 - [[EmulationStation DE: Scraping and editing]]
+- [[EmulationStation DE: Media, screensavers and slideshow]]
 - [[EmulationStation DE: Themes]]
 
 ## Games, BIOS/Firmware and folders. 
