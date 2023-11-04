@@ -3,9 +3,9 @@ What follows is a list of knows issues.
 For a list of reported issues please check here on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues)
 
 ## Minor issues
-- PPSSPP: Retroachievements is in the latest version, you can login / logout / enable hardcore mode normally from the emulators interface. It is right now not configurable in the Configurator (as it works a bit different the other emulators), we hope to have a solution for it at a later date. 
-- RetroArch: Quitting the Gambatte core with the `Quit` radial function makes the core swap the palette while playing GB.
-- RetroArch: Borders are in some cases disappearing in the latest RetroArch version. A possible workaround is to reset RetroArch from the Configurator.
+- `PPSSPP` Retroachievements is in the latest version, you can login / logout / enable hardcore mode normally from the emulators interface. It is right now not configurable in the Configurator (as it works a bit different the other emulators), we hope to have a solution for it at a later date. 
+- `RetroArch: Gambatte` Quitting the core with the `Quit` radial function makes the core swap the palette while playing GB.
+- `RetroArch` Borders are in some few cases disappearing in the latest RetroArch version. A possible workaround is to reset RetroArch from the Configurator.
 
 ## Hotkey and Controller Issues
 
