@@ -1,3 +1,25 @@
+# RetroDECK 0.7.3b
+
+### Release Date: XX/11/2023
+
+## Updates:
+The following features have been updated
+
+- All standalone emulators
+- EmulationStation Desktop Edition (ES-DE)
+- RetroArch and cores
+- The included ES-DE themes
+
+## Other changes: 
+- ES-DE have removed support of legacy themes so if you have downloaded custom themes they need to be updated. 
+
+## Known issues
+Check the known issues page over at the wiki:
+
+[Known Issues](https://github.com/XargonWan/RetroDECK/wiki/RetroDECK:-Known-Issues)
+
+---
+
 # RetroDECK 0.7.2b
 
 ### Release Date: 28/09/2023
