@@ -1,6 +1,6 @@
 # RetroDECK 0.7.3b
 
-### Release Date: XX/11/2023
+### Release Date: 13/11/2023
 
 ## Updates:
 The following features have been updated
