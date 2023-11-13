@@ -7,8 +7,6 @@ The following features have been updated
 
 - All standalone emulators
 - EmulationStation Desktop Edition (ES-DE)
-- RetroArch and cores
-- The included ES-DE themes
 
 ## Other changes: 
 - ES-DE have removed support of legacy themes so if you have downloaded any custom themes they will need to be updated. 
