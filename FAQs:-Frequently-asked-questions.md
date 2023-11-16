@@ -361,9 +361,9 @@ The retrodeck folder that contains all the user content like roms/bios (it is in
 
 To move the first thing you need to do is: Install RetroDECK on the new device from discover (but don't start it yet).
 
-One way on how to move is just to copy both of the folders mentioned above and paste them over the same locations you can just keep going normally. But you will need to reinstall some things like the controller profiles from the configurator. 
+One way on how to move is just to copy both of the folders mentioned above and paste them over the same locations. Then you can launch RetroDECK and it should skip first install and boot directly into how you left it. But you will need to reinstall some things from the configurator like the controller profiles as those are not moved.
 
-Another way is to just copy over the `~/retrodeck` folder and launch RetroDECK from the new device then during initial setup point to the `~/retrodeck` where the location should be.
+Another way is to just copy over the `~/retrodeck` folder and launch RetroDECK from the new device then during initial setup point to the `~/retrodeck` where the data folder location should be.
 
 </details>
 
