@@ -113,9 +113,9 @@ How ever if you install a Linux distribution on your device instead you can try 
 Not supported and not planned.
 </details>
 
-## Will you support Android/IOS?
+## Will you support Android/IOS or ARM devices.
 <details><summary>Click here to see the answer</summary> 
-Not supported and not planned.
+Not supported, ES-DE does support the ARM emulators but it is a very different landscape. Maybe one day in the far future, but it would need to be a different experience.  
 </details>
 
 # Feature request questions:
