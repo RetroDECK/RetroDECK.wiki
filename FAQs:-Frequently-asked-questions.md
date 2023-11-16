@@ -348,7 +348,7 @@ No, as long as you don't manually don't delete the ~\RetroDECK folder and it's c
 ## How can I move RetroDECK do a different device like Steam Deck OLED or a new Linux PC? 
 <details><summary>Click here to see the answer</summary>
 
-RetroDECK is contained in mostly two places:
+**RetroDECK is contained in mostly two places:**
 
 ` ~/.var/app/net.retrodeck.retrodeck`<br>
 This is the location of the core flatpak files.
@@ -358,9 +358,10 @@ The retrodeck folder that contains all the user content like roms/bios (it is in
 
 
 **How do I move RetroDECK?**
+
 To move the first thing you need to do is: Install RetroDECK on the new device from discover (but don't start it yet).
 
-One way is to you copy both of the folders above and paste them over the same locations you can just keep going normally and can skip initial setup. But you will need to reinstall some things like the controller profiles from the configurator. 
+One way on how to move is just to copy both of the folders mentioned above and paste them over the same locations you can just keep going normally. But you will need to reinstall some things like the controller profiles from the configurator. 
 
 Another way is to just copy over the `~/retrodeck` folder and launch RetroDECK from the new device then during initial setup point to the `~/retrodeck` where the location should be.
 
