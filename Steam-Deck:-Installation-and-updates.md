@@ -86,7 +86,7 @@ Make sure you are running the latest version of RetroDECK on the old device and 
 If you old device is broken but you still have access to the data you can skip this step.
 
 ## Ultra Quickguide:
-Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device and select SD Card / Internal / Custom to where you moved it. 
+Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it during initial setup to either `SD Card` / `Internal` / `Custom` to where you moved it. 
 
 ## Quickguide:
 1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
