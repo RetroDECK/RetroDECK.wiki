@@ -94,7 +94,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 5. Copy over the backup folder to the same locations on the new device.
 6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during initial setup.
 
-## Step by step guide of two ways to move RetroDECK: 
+## Two ways to move RetroDECK: 
 
 ### Move just `~/retrodeck` (recommended) 
 
@@ -115,11 +115,11 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 
 **Upsides:**
 * No first install, just move and play.
-* All custom emulator settings you have made are moved
+* All custom emulator settings you have made are moved.
 
 
 
-
+## Step by step guide of two ways to move RetroDECK: 
 
 ### Step 1: Back up your existing files
 You will need to backup two directories: the main `retrodeck` folders and a hidden `net.retrodeck.retrodeck` folder.
