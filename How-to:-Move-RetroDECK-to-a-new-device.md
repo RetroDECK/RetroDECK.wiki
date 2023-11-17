@@ -20,9 +20,7 @@ If you old device is broken but you still have access to the data you can skip t
 
 What follows is a short comparison on the two ways to move RetroDECK.
 
-**Note:** 
 
-Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
 ### Move just `~/retrodeck` (recommended) 
 
@@ -58,16 +56,11 @@ Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the n
 6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage choose that option or third chose the custom option.
 
 
-#
-
-
-
-
-
-
 # How do I move my installation to a new Steam Deck?
 
+**Note:** 
 
+Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
 ## Recommended way: Full step by step guide
 
