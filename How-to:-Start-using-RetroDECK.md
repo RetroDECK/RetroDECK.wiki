@@ -2,6 +2,9 @@
 
 This is a guide on how to get started with RetroDECK
 
+## Do you want to move RetroDECK from another device to a new device?
+Read up here: [[How to: Move RetroDECK to a new device]] 
+
 # Step 0: Prerequisites
 
 ## What do I need?
@@ -15,8 +18,7 @@ You need to meet the following prerequisites before you start following this gui
 * Have related BIOS & Firmware ready
 * Have backup rom files of the games you want to play ready
 
-# Step: 0b - Do you want to move RetroDECK from another device to a new device?
-Read up here: [[How to: Move RetroDECK to a new device]] then continue with Step 1.
+
 
 # Step 1: Installation & Configuration
 Only install RetroDECK from the official channels via flathub! 
