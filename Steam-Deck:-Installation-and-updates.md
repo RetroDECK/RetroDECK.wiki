@@ -128,7 +128,7 @@ Depending on how comfortable you are using the Steam Deck controller to navigate
 * All custom emulator settings you have made are moved.
 
 
-## Full step by step guide only move: `~/retrodeck` (recommended): 
+## Recommended way: Full step by step guide
 
 ### Step 1: Back up your existing files
 You will need to backup the the main `~/retrodeck` folder.
@@ -151,3 +151,5 @@ You will need to backup the the main `~/retrodeck` folder.
 
 ### Step 4: Return to Game Mode and launch RetroDECK
 - Launch RetroDECK from Game Mode and continue with steps 3 and 4 of the [standard installation guide](#step-4-optional-extras).
+
+## Full step by step guide only move: `~/retrodeck` : 
