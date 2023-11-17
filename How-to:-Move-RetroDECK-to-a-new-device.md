@@ -30,6 +30,7 @@ What follows is a short comparison on the two ways to move RetroDECK.
 
 **Upsides:**
 * You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
+* You minimize the risks of any file conflicts. 
 
 ### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
 
