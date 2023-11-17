@@ -1,7 +1,7 @@
 # How do I move my installation to a new device?
 
 ## Ultra Quickguide:
-Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup (for a more detailed guide keep reading this page).
+Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
 
 ## Information:
 
