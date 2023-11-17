@@ -70,6 +70,28 @@ This feature can be turned off inside the `RetroDECK Configurator`.
 
 # How do I move my installation to a new Steam Deck?
 
+**Information:**<br>
+
+RetroDECK contains two folders:
+
+`~/.var/app/net.retrodeck.retrodeck`<br>
+This is the location of the core flatpak and emulator files.
+
+`~/retrodeck`<br>
+The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
+
+
+Up-/Downsides:
+* No first install, just move and play.
+* All custom emulator settings you have made are moved.
+* Need to reinstall the controller profile from the configurator.
+* Need to make sure you are on the same version before you update. 
+
+
+Up-/Downsides:
+You will lose all your custom emulator settings inside the emulators (like graphic settings).
+You will be able to reinstall the controller profile directly on first setup.
+
 **Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
 The general process is as follows:
