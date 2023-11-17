@@ -1,6 +1,6 @@
 # How do I install RetroDECK on the Steam Deck?
 
-### Do you want to move RetroDECK from another Steam Deck to a new Steam Deck?
+### Do you want to move RetroDECK from a old Steam Deck to a new Steam Deck?
 Read up here: [[How to: Move RetroDECK to a new device]] 
 
 ## Quickstart guide
