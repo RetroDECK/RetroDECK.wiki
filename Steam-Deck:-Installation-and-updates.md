@@ -70,8 +70,6 @@ This feature can be turned off inside the `RetroDECK Configurator`.
 
 # How do I move my installation to a new Steam Deck?
 
-There are two ways to move RetroDECK
-
 **Information:**<br>
 
 RetroDECK contains two folders:
