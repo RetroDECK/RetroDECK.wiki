@@ -38,4 +38,11 @@ You can follow a more in depth guide here: [[Linux Desktop: Add RetroDECK to Ste
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out other recommended software [[Linux Desktop: Software recommendations]]
 
+# Updates
+
+Updates to RetroDECK is handled automatically via your software manager when there is a new version released. 
+
+Or if you want to update from the terminal you can type: <br>
+`flatpak update`
+
 
