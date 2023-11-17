@@ -60,7 +60,7 @@ Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the n
 5. Copy over the backup folder to the same location (or new) on the new device.
 6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage (home/) choose that option or third chose the custom option.
 
-After that you can keep following following the installation guide [[Steam Deck: Installation and updates]] if you are unsure. 
+After that you can keep following following the installation guide [[Steam Deck: Installation and updates]] if you are unsure on progress the installation. 
 
 ## Quickguide - Linux Desktop:
 2. Back up existing the RetroDECK `~/retrodeck` folder .
