@@ -65,11 +65,11 @@ What follows is a short comparison on the two ways to move RetroDECK.
 After that you can keep following following the installation guide [[Steam Deck: Installation and updates]] if you are unsure on progress the installation. 
 
 ## Quickguide - Linux Desktop:
-2. Back up existing the RetroDECK `~/retrodeck` folder .
-3. On the new PC install RetroDECK from flathub via your application manager.
-4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
-5. Copy over the backup folder to the same location (or new) on the new device.
-6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation.
+1. Back up existing the RetroDECK `~/retrodeck` folder .
+2. On the new PC install RetroDECK from flathub via your application manager.
+3. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
+4. Copy over the backup folder to the same location (or new) on the new device.
+5. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation.
 
 After that you can keep following following the installation guide [[Linux Desktop: Installation and updates]] if you are unsure on progress the installation. 
 
@@ -101,3 +101,29 @@ You will need to backup the the main `~/retrodeck` folder.
 
 
 ## Other way: Move `.var/ files` and `~/retrodeck`
+
+
+### Step 1: Back up your existing files
+You will need to backup two directories: the main `~/retrodeck` folders and a hidden `~/.var/app/net.retrodeck.retrodeck` folder.
+
+- First put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
+- Main `retrodeck` folder
+    - Open the Dolphin File Manager (the folder icon in the taskbar).
+    - Navigate to where you installed `~/retrodeck` (this folder should contain sub-folders such as `bios`, `roms`, and `saves`).
+    - Copy the whole folder `~/retrodeck` to a device used for transfer such as a thumb drive, microSD Card, NAS, SFTP and get the files to the new Steam Deck. Or use a transfer software like warpinator to send the folder to the new Steam Deck via network.
+    - Put the copy in the same location as the old Steam Deck.
+
+- Hidden `net.retrodeck.retrodeck` folder
+    - Return to `home`
+    - Find the "hamburger" menu button (three horizontal lines in the top-right). Open the menu and select `Show Hidden Files`. If on a keyboard, you can type `Ctrl+H`.
+    - Navigate to `home/.var/app/net.retrodeck.retrodeck/` and copy the whole folder it to device used for transfer such as a thumb drive, microSD Card, NAS, SFTP and get the files to the new Steam Deck. Or use a transfer software like warpinator to send the folder to the new Steam Deck via network.
+
+### Step 2: Install RetroDECK on your new Steam Deck
+- Follow steps 1 and 2 of the installation guide over at: [[Steam Deck: Installation and updates]] but stop after Step 2 and do not open RetroDECK yet! 
+
+### Step 3: Restore your backed up files
+- Move the copy of `~/retrodeck` to the same location as the old Steam Deck. 
+- Move the copy of `~/.var/app/net.retrodeck.retrodeck` to `~/.var/app/net.retrodeck.retrodeck` on the new device.
+- In both cases, you can safely overwrite all existing files.
+- Keep following the [[Steam Deck: Installation and updates]] as normal.
+- Don't forget to install the official controller profile in the configurator!
