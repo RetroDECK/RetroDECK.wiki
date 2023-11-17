@@ -38,7 +38,6 @@ You can follow a more in depth guide here: [[Linux Desktop: Add RetroDECK to Ste
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out other recommended software [[Linux Desktop: Software recommendations]]
 
-![image](https://github.com/XargonWan/RetroDECK/assets/1096287/358e77a7-78fc-40e0-941e-95b160e2ae88)
 # How do I update RetroDECK on the Steam Deck?
 
 ## Automatic Updates
