@@ -2,7 +2,7 @@
 
 This is a guide on how to get started with RetroDECK
 
-## Do you want to move RetroDECK from another device to a new device?
+### Do you want to move RetroDECK from another device to a new device?
 Read up here: [[How to: Move RetroDECK to a new device]] 
 
 # Step 0: Prerequisites
