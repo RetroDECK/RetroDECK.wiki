@@ -18,18 +18,6 @@ If you old device is broken but you still have access to the data you can skip t
 ## Ultra Quickguide:
 Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
 
-
-# How do I move my installation to a new Steam Deck?
-
-## Quickguide:
-1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
-2. Back up existing the RetroDECK `~/retrodeck` folder .
-3. On the new Steam Deck install RetroDECK on your [from the Discover store](#step-2-install-from-discover).
-4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
-5. Copy over the backup folder to the same location (or new) on the new device.
-6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage choose that option or third chose the custom option.
-
-
 ## Two ways to move RetroDECK: 
 
 What follows is a short comparison on the two ways to move RetroDECK.
@@ -58,6 +46,17 @@ Depending on how comfortable you are using the Steam Deck controller to navigate
 **Upsides:**
 * No first install, just move and play.
 * All custom emulator settings you have made are moved.
+
+
+# How do I move my installation to a new Steam Deck?
+
+## Quickguide:
+1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
+2. Back up existing the RetroDECK `~/retrodeck` folder .
+3. On the new Steam Deck install RetroDECK on your [from the Discover store](#step-2-install-from-discover).
+4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
+5. Copy over the backup folder to the same location (or new) on the new device.
+6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage choose that option or third chose the custom option.
 
 
 ## Recommended way: Full step by step guide
