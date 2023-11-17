@@ -74,7 +74,8 @@ You will need to backup the the main `~/retrodeck` folder.
 
 
 ### Step 2: Install RetroDECK on your new Steam Deck
-- Follow steps 1 and 2 of the [[Steam Deck: Installation and updates]] but stop after Step 2 **Do not open RetroDECK yet!**.
+- Follow steps 1 and 2 of the [[Steam Deck: Installation and updates]] but stop after Step 2 <br>
+**Do not open RetroDECK yet!**.
 
 ### Step 3: Restore your backed up files
 - Copy over the `~/retrodeck` to the new device via any of the chosen methods from step 1. 
