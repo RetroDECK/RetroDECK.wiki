@@ -357,7 +357,7 @@ This is the location of the core flatpak files.
 The retrodeck folder that contains all the user content like roms/bios (it is in the location where you installed it). 
 
 
-**How do I move RetroDECK?**
+**How do I move RetroDECK in short?**
 
 To move the first thing you need to do is: Install RetroDECK on the new device from discover (but don't start it yet).
 
