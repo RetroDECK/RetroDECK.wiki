@@ -106,12 +106,3 @@ You will need to backup two directories: the main `retrodeck` folders and a hidd
 ### Step 4: Return to Game Mode and launch RetroDECK
 - Launch RetroDECK from Game Mode and continue with steps 3 and 4 of the [standard installation guide](#step-4-optional-extras).
 - Don't forget to install the official controller profile!
-
-# How do I update RetroDECK on the Steam Deck? 
-
-## Manually from Desktop Mode: 
-- Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
-- Open the Discover application.
-- Click on the updates tab.
-- If there are any updates available it will be shown here.
-- Click on the `Update` or `Update all` buttons.
