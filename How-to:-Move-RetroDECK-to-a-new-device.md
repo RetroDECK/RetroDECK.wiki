@@ -102,7 +102,7 @@ You will need to backup the the main `~/retrodeck` folder.
 
 ## Other way: Move `.var/ files` and `~/retrodeck` 
 
-This is not recommended. 
+This is not recommended, but if you know what you are doing you could try this way. 
 
 ### Step 1: Back up your existing files
 You will need to backup two directories: the main `~/retrodeck` folders and a hidden `~/.var/app/net.retrodeck.retrodeck` folder.
