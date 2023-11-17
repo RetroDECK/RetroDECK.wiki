@@ -1,4 +1,4 @@
-# How do I move my installation to a new device?
+# How do I move RetroDECK to a new device?
 
 # Information:
 
