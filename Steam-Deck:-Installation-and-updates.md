@@ -70,6 +70,9 @@ This feature can be turned off inside the `RetroDECK Configurator`.
 
 # How do I move my installation to a new Steam Deck?
 
+
+
+
 **Information:**<br>
 
 RetroDECK contains two folders:
@@ -80,10 +83,11 @@ This is the location of the core flatpak and emulator files.
 `~/retrodeck`<br>
 The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
 
-**Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
+
 
 ### Prerequisites 
-Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. If you old device is broken you can skip this step.
+Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
+If you old device is broken but you still have access to the data you can skip this step.
 
 ## Ultra Quickguide:
 Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
@@ -96,7 +100,12 @@ Just copy the `~/retrodeck` folder to the new device and point to it during init
 5. Copy over the backup folder to the same locations on the new device.
 6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during initial setup.
 
+
 ## Two ways to move RetroDECK: 
+
+**Note:** 
+
+Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
 ### Move just `~/retrodeck` (recommended) 
 
@@ -118,7 +127,6 @@ Just copy the `~/retrodeck` folder to the new device and point to it during init
 **Upsides:**
 * No first install, just move and play.
 * All custom emulator settings you have made are moved.
-
 
 
 ## Full step by step guide:
