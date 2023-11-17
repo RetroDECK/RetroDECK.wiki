@@ -1,15 +1,5 @@
 # How do I move RetroDECK to a new device?
 
-# Information:
-
-RetroDECK contains mainly two folders:
-
-`~/retrodeck`<br>
-This is the important folder, that contains all the user content like roms/bios/saves/screenshots/scraped data etc...
-The location of the folder is where you have chosen to install it like `/home/retrodeck` `sd-card` `external drive` `other`.   
-
-`~/.var/app/net.retrodeck.retrodeck`<br>
-This is the location of the core flatpak, emulator files and configurations.
 
 
 ### Prerequisites: Before you move
@@ -20,33 +10,6 @@ This is the location of the core flatpak, emulator files and configurations.
 
 If you old device is broken but you still have access to the data you can skip this step.
 
-
-## Two ways to move RetroDECK: 
-
-What follows is a short comparison on the two ways to move RetroDECK.
-
-
-
-### Move just `~/retrodeck` (recommended) 
-
-**Downsides:**
-* You will lose all your custom emulator settings inside the emulators (like graphic settings or other tweaks), everything else stays intact.
-* You will need to go through the initial setup again and point to the moved retrodeck folder. 
-
-**Upsides:**
-* You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
-* You minimize the risks of any file conflicts. 
-
-### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
-
-**Downsides:**
-* Need to reinstall things from configurator like controller profiles.
-* Need to make sure you are on the same version before you update.
-* If there are any version conflicts within `~/.var/app/net.retrodeck.retrodeck` things could break. 
-
-**Upsides:**
-* No first install, just move and play.
-* All custom emulator settings you have made are moved.
 
 # Quickguides: 
 
@@ -73,6 +36,45 @@ After that you can keep following following the installation guide [[Steam Deck:
 5. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation.
 
 After that you can keep following following the installation guide [[Linux Desktop: Installation and updates]] if you are unsure on progress the installation. 
+
+# Moving RetroDECK:
+
+RetroDECK contains mainly two folders:
+
+`~/retrodeck`<br>
+This is the important folder, that contains all the user content like roms/bios/saves/screenshots/scraped data etc...
+The location of the folder is where you have chosen to install it like `/home/retrodeck` `sd-card` `external drive` `other`.   
+
+`~/.var/app/net.retrodeck.retrodeck`<br>
+This is the location of the core flatpak, emulator files and configurations.
+
+
+## Two ways to move RetroDECK: 
+
+What follows is a short comparison on the two ways to move RetroDECK.
+
+
+### Move just `~/retrodeck` (recommended) 
+
+**Downsides:**
+* You will lose all your custom emulator settings inside the emulators (like graphic settings or other tweaks), everything else stays intact.
+* You will need to go through the initial setup again and point to the moved retrodeck folder. 
+
+**Upsides:**
+* You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
+* You minimize the risks of any file conflicts. 
+
+### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
+
+**Downsides:**
+* Need to reinstall things from configurator like controller profiles.
+* Need to make sure you are on the same version before you update.
+* If there are any version conflicts within `~/.var/app/net.retrodeck.retrodeck` things could break. 
+
+**Upsides:**
+* No first install, just move and play.
+* All custom emulator settings you have made are moved.
+
 
 # How do I move my installation to a new Steam Deck?
 
