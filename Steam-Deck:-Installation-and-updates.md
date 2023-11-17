@@ -152,4 +152,4 @@ You will need to backup the the main `~/retrodeck` folder.
 ### Step 4: Return to Game Mode and launch RetroDECK
 - Launch RetroDECK from Game Mode and continue with steps 3 and 4 of the [standard installation guide](#step-4-optional-extras).
 
-## Full step by step guide only move: `~/retrodeck` : 
+## Other way: Full step by step guide `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
