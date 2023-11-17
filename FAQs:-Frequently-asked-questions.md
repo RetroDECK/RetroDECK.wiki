@@ -350,20 +350,38 @@ No, as long as you don't manually don't delete the ~\RetroDECK folder and it's c
 
 **RetroDECK is contained in mostly two places:**
 
-` ~/.var/app/net.retrodeck.retrodeck`<br>
-This is the location of the core flatpak files.
+`~/.var/app/net.retrodeck.retrodeck`<br>
+This is the location of the core flatpak and emulator files.
 
 `~/retrodeck`<br>
-The retrodeck folder that contains all the user content like roms/bios (it is in the location where you installed it). 
+The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
 
 
 **How do I move RetroDECK in short?**
 
-To move the first thing you need to do is: Install RetroDECK on the new device from discover (but don't start it yet).
+To move the first thing you need to do is: Install RetroDECK on the new device from discover/flathub **(but don't start it yet)**.
 
-One way on how to move is just to copy both of the folders mentioned above and paste them over the same locations. Then you can launch RetroDECK and it should skip first install and boot directly into how you left it. But you will need to reinstall some things from the configurator like the controller profiles as those are not moved.
+After that there are two ways to move RetroDECK:
 
-Another way is to just copy over the `~/retrodeck` folder and launch RetroDECK from the new device then during initial setup point to the `~/retrodeck` where the data folder location should be.
+The first way:
+Is to copy both the `~/retrodeck` & `~/.var/app/net.retrodeck.retrodeck` folders into their same paths on the new device.
+
+Prerequisite is you need to make sure that old device need to have the same version of RetroDECK as the new device. So make sure you have updated RetroDECK on the old device and ran it at least once after if there was an update. 
+
+Then you can copy  over the folders, launch RetroDECK on the new device and it should skip first install and boot directly into how you left it. But you will need to reinstall some things from the configurator like the controller profiles as those are not moved.
+
+Up-/Downsides:
+* No first install, just move and play.
+* All custom emulator settings you have made are moved.
+* Need to reinstall the controller profile from the configurator.
+* Need to make sure you are on the same version before you update. 
+
+The other way:
+Another way is to just copy over the `~/retrodeck` folder and launch RetroDECK from the new device then during initial setup point to the `~/retrodeck` where the data folder location should be. 
+
+Up-/Downsides:
+You will lose all your custom emulator settings inside the emulators (like graphic settings).
+You will be able to reinstall the controller profile directly on first setup.
 
 </details>
 
