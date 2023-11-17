@@ -69,7 +69,7 @@ After that you can keep following following the installation guide [[Steam Deck:
 3. On the new PC install RetroDECK from flathub via your application manager.
 4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
 5. Copy over the backup folder to the same location (or new) on the new device.
-6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the if you have moved it to the internal storage (home/) choose that option or  chose the custom option.
+6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation.
 
 After that you can keep following following the installation guide [[Linux Desktop: Installation and updates]] if you are unsure on progress the installation. 
 
