@@ -82,6 +82,6 @@ You will need to backup the the main `~/retrodeck` folder.
 - Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage choose that option or third chose the custom option.
 
 ### Step 4: Return to Game Mode and launch RetroDECK
-- Launch RetroDECK from Game Mode and continue with steps 3 and 4 of the [standard installation guide](#step-4-optional-extras).
+- Launch RetroDECK from Game Mode and continue with steps 3 and 4 of the [[Steam Deck: Installation and updates]].
 
 ## Other way: Full step by step guide move both `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
