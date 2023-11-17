@@ -37,7 +37,7 @@ After that you can keep following following the installation guide [[Steam Deck:
 
 After that you can keep following following the installation guide [[Linux Desktop: Installation and updates]] if you are unsure on progress the installation. 
 
-# In-depth information on moving RetroDECK:
+# Information on moving RetroDECK:
 
 RetroDECK contains mainly two folders:
 
@@ -76,7 +76,7 @@ What follows is a short comparison on the two ways to move RetroDECK.
 * All custom emulator settings you have made are moved.
 
 
-# In-depth Guide on: How to move from a old Steam Deck to a new Steam Deck?
+# How to: move from a old Steam Deck to a new Steam Deck?
 
 **Note:** 
 
