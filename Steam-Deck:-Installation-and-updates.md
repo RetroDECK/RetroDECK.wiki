@@ -82,11 +82,13 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 
 **Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
+### Prerequisites 
+Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. If you old device is broken you can skip this step.
+
 ## Ultra Quickguide:
-* Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
+Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
 
 ## Quickguide:
-0. On the old device make sure 
 1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
 2. Back up existing the RetroDECK `~/retrodeck` folder .
 3. On the new Steam Deck install RetroDECK on your [from the Discover store](#step-2-install-from-discover).
@@ -119,7 +121,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 
 
 
-## Step by step guide of two ways to move RetroDECK: 
+## Full step by step guide:
 
 ### Step 1: Back up your existing files
 You will need to backup two directories: the main `retrodeck` folders and a hidden `net.retrodeck.retrodeck` folder.
