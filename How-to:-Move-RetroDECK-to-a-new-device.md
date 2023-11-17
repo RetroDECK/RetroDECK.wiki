@@ -37,7 +37,7 @@ After that you can keep following following the installation guide [[Steam Deck:
 
 After that you can keep following following the installation guide [[Linux Desktop: Installation and updates]] if you are unsure on progress the installation. 
 
-# Moving RetroDECK:
+# In-depth guide: Moving RetroDECK:
 
 RetroDECK contains mainly two folders:
 
