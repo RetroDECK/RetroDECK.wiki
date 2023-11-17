@@ -50,7 +50,9 @@ What follows is a short comparison on the two ways to move RetroDECK.
 ## Quickguides: 
 
 ## Ultra Quickguide:
-Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
+1. Just copy the `~/retrodeck` folder to the new device to the location you want it. 
+2. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
+3. Proceed installation as normal.
 
 ## Quickguide - Steam Deck:
 1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
