@@ -100,8 +100,9 @@ You will need to backup the the main `~/retrodeck` folder.
 - Keep following the [[Steam Deck: Installation and updates]] as normal.
 
 
-## Other way: Move `.var/ files` and `~/retrodeck`
+## Other way: Move `.var/ files` and `~/retrodeck` 
 
+This is not recommended. 
 
 ### Step 1: Back up your existing files
 You will need to backup two directories: the main `~/retrodeck` folders and a hidden `~/.var/app/net.retrodeck.retrodeck` folder.
