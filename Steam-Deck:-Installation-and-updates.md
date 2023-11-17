@@ -1,6 +1,9 @@
 # How do I install RetroDECK on the Steam Deck?
 
-## Quick start guide
+### Do you want to move RetroDECK from another Steam Deck to a new Steam Deck?
+Read up here: [[How to: Move RetroDECK to a new device]] 
+
+## Quickstart guide
 
 - Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
 - Install RetroDECK from Discover
