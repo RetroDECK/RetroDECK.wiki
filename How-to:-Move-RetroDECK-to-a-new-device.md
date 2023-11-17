@@ -47,7 +47,7 @@ What follows is a short comparison on the two ways to move RetroDECK.
 * No first install, just move and play.
 * All custom emulator settings you have made are moved.
 
-## Quickguides: 
+# Quickguides: 
 
 ## Ultra Quickguide:
 1. Just copy the `~/retrodeck` folder to the new device to the location you want it. 
