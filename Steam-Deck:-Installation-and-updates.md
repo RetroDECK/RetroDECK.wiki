@@ -65,6 +65,10 @@
 - If there are any updates available it will be shown here.
 - Click on the `Update` or `Update all` buttons.
 
+## Decky: AutoFlatpaks
+If you have Decky installed and the AutoFlatpaks plugin. You can update RetroDECK from gamemode. <br>
+Read more here: [[Steam Deck: Software recommendations]]
+
 # How do I move my installation to a new Steam Deck?
 
 **Information:**<br>
