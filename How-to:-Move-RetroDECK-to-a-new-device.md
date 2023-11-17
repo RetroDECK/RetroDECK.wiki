@@ -14,7 +14,7 @@ This is the location of the core flatpak, emulator files and configurations.
 
 ### Prerequisites: Before you move
 - Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
-- If your device has a battery like a Steam Deck or Laptop, make sure it has enough charge to complete the transfer. We recommend you are plugged in.
+- If your device has a battery like a Steam Deck or Laptop, make sure it has enough charge to complete the file transfer. We recommend you are plugged in while doing this to prevent data loss.
 
 **NOTE:**
 
