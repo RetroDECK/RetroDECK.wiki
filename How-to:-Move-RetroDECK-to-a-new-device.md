@@ -79,7 +79,7 @@ After that you can keep following following the installation guide [[Linux Deskt
 
 Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
-## Recommended way: Move `~/retrodeck`
+## Recommended way: Only move `~/retrodeck`
 
 ### Step 1: Back up your existing files
 You will need to backup the the main `~/retrodeck` folder.
