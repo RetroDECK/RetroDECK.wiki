@@ -6,7 +6,7 @@ RetroDECK contains mainly two folders:
 
 `~/retrodeck`<br>
 This is the important folder, that contains all the user content like roms/bios/saves/screenshots/scraped data etc...
-The location of the folder is where you have chosen to install it `home/` / `sd-card` / `external drive` / `other`.   
+The location of the folder is where you have chosen to install it like `home/` `sd-card` `external drive` `other`.   
 
 `~/.var/app/net.retrodeck.retrodeck`<br>
 This is the location of the core flatpak, emulator files and configurations.
