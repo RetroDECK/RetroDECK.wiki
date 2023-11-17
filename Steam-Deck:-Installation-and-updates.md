@@ -82,7 +82,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 
 **Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
-## Ultra Quickguide OMEGA:
+## Ultra Quickguide:
 * Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
 
 ## Quickguide:
