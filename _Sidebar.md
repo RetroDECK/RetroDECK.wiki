@@ -14,6 +14,7 @@
 
 ## How To's & FAQ:
 - [[How to: Start using RetroDECK]]
+- [[How to: Move RetroDECK to a new device]]
 - [[How to: Contribute to RetroDECK]]
 - [[How to: Help out with testing cooker builds]]
 - [[FAQs: Frequently asked questions]]
