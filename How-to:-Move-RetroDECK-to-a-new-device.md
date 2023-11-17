@@ -126,5 +126,5 @@ You will need to backup two directories: the main `~/retrodeck` folders and a hi
 - Move the copy of `~/retrodeck` to the same location as the old Steam Deck. 
 - Move the copy of `~/.var/app/net.retrodeck.retrodeck` to `~/.var/app/net.retrodeck.retrodeck` on the new device.
 - In both cases, you can safely overwrite all existing files.
-- Keep following the [[Steam Deck: Installation and updates]] as normal.
+- You can now just launch RetroDECK if all have gone well directly from gamemode. 
 - Don't forget to install the official controller profile in the configurator!
