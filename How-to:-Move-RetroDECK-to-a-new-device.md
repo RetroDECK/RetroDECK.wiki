@@ -1,5 +1,22 @@
 # How do I move my installation to a new device?
 
+## Two ways to move RetroDECK: 
+
+What follows is a short comparison on the two ways to move RetroDECK.
+
+**Note:** 
+
+Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
+
+### Move just `~/retrodeck` (recommended) 
+
+**Downsides:**
+* You will lose all your custom emulator settings inside the emulators (like graphic settings or other tweaks), everything else stays intact.
+* You will need to go through the initial setup again and point to the moved retrodeck folder. 
+
+**Upsides:**
+* You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
+
 ## Quickguides: 
 
 ## Ultra Quickguide:
@@ -31,22 +48,7 @@ If you old device is broken but you still have access to the data you can skip t
 
 
 
-## Two ways to move RetroDECK: 
 
-What follows is a short comparison on the two ways to move RetroDECK.
-
-**Note:** 
-
-Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
-
-### Move just `~/retrodeck` (recommended) 
-
-**Downsides:**
-* You will lose all your custom emulator settings inside the emulators (like graphic settings or other tweaks), everything else stays intact.
-* You will need to go through the initial setup again and point to the moved retrodeck folder. 
-
-**Upsides:**
-* You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
 
 
 ### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
