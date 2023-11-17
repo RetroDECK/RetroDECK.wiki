@@ -11,7 +11,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 This is the location of the core flatpak, emulator files and configurations.
 
 
-### Prerequisites 
+### Prerequisites: Before you move
 Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
 If you old device is broken but you still have access to the data you can skip this step.
 
