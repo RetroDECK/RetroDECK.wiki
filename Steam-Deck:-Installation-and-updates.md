@@ -80,8 +80,21 @@ This is the location of the core flatpak and emulator files.
 `~/retrodeck`<br>
 The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
 
+**Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
-## Two ways to move RetroDECK: 
+## Ultra Quickguide OMEGA:
+* Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
+
+## Quickguide:
+0. On the old device make sure 
+1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
+2. Back up existing the RetroDECK `~/retrodeck` folder .
+3. On the new Steam Deck install RetroDECK on your [from the Discover store](#step-2-install-from-discover).
+4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
+5. Copy over the backup folder to the same locations on the new device.
+6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during initial setup.
+
+## Step by step guide of two ways to move RetroDECK: 
 
 ### Move just `~/retrodeck` (recommended) 
 
@@ -105,19 +118,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 * All custom emulator settings you have made are moved
 
 
-**Note:** depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
-## Ultra Quickguide OMEGA:
-* Just copy the `~/retrodeck` folder to the new device and point to it during initial setup of RetroDECK on the new device. 
-
-## Quickguide:
-0. On the old device make sure 
-1. Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`.
-2. Back up existing the RetroDECK `~/retrodeck` folder .
-3. On the new Steam Deck install RetroDECK on your [from the Discover store](#step-2-install-from-discover).
-4. Do not launch RetroDECK on your new device until you have copied over the backed up folders.
-5. Copy over the backup folder to the same locations on the new device.
-6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during initial setup.
 
 
 ### Step 1: Back up your existing files
