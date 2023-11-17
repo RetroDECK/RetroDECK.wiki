@@ -88,4 +88,4 @@ You will need to backup the the main `~/retrodeck` folder.
 - Keep following the [[Steam Deck: Installation and updates]] as normal.
 
 
-## Other way: Move flatpak and userfiles
+## Other way: Move `.var/ files` and `~/retrodeck`
