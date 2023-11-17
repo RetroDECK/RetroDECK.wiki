@@ -1,5 +1,21 @@
 # How do I move my installation to a new device?
 
+# Information:
+
+RetroDECK contains two folders:
+
+`~/.var/app/net.retrodeck.retrodeck`<br>
+This is the location of the core flatpak and emulator files.
+
+`~/retrodeck`<br>
+The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
+
+
+### Prerequisites 
+Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
+If you old device is broken but you still have access to the data you can skip this step.
+
+
 ## Two ways to move RetroDECK: 
 
 What follows is a short comparison on the two ways to move RetroDECK.
@@ -17,6 +33,17 @@ Depending on how comfortable you are using the Steam Deck controller to navigate
 **Upsides:**
 * You will get the benefits of a fresh install with all your content intact (saves, games, scraped data etc..).
 
+### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
+
+**Downsides:**
+* Need to reinstall things from configurator like controller profiles.
+* Need to make sure you are on the same version before you update.
+* If there are any version conflicts within `~/.var/app/net.retrodeck.retrodeck` things could break. 
+
+**Upsides:**
+* No first install, just move and play.
+* All custom emulator settings you have made are moved.
+
 ## Quickguides: 
 
 ## Ultra Quickguide:
@@ -31,36 +58,11 @@ Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the n
 6. Launch RetroDECK on the new device and point towards the `~/retrodeck` location during installation. So if you have moved the `~/retrodeck` to the SD card of the new Steam Deck choose the SD card option during initial install, if you have moved it to the internal storage choose that option or third chose the custom option.
 
 
-## Information:
-
-RetroDECK contains two folders:
-
-`~/.var/app/net.retrodeck.retrodeck`<br>
-This is the location of the core flatpak and emulator files.
-
-`~/retrodeck`<br>
-The retrodeck folder that contains all the user content like roms/bios/saves (it is in the location where you installed it). 
-
-
-### Prerequisites 
-Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
-If you old device is broken but you still have access to the data you can skip this step.
+#
 
 
 
 
-
-
-### Move `~/.var/app/net.retrodeck.retrodeck` and `~/retrodeck`
-
-**Downsides:**
-* Need to reinstall things from configurator like controller profiles.
-* Need to make sure you are on the same version before you update.
-* If there are any version conflicts within `~/.var/app/net.retrodeck.retrodeck` things could break. 
-
-**Upsides:**
-* No first install, just move and play.
-* All custom emulator settings you have made are moved.
 
 
 # How do I move my installation to a new Steam Deck?
