@@ -1,5 +1,8 @@
 # How do I move my installation to a new device?
 
+## Ultra Quickguide:
+Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
+
 **Information:**<br>
 
 RetroDECK contains two folders:
@@ -15,8 +18,7 @@ The retrodeck folder that contains all the user content like roms/bios/saves (it
 Make sure you are running the latest version of RetroDECK on the old device and have started it at least once. 
 If you old device is broken but you still have access to the data you can skip this step.
 
-## Ultra Quickguide:
-Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
+
 
 ## Two ways to move RetroDECK: 
 
