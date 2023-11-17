@@ -67,7 +67,7 @@ Just copy the `~/retrodeck` folder to the new device. Install RetroDECK on the n
 
 Depending on how comfortable you are using the Steam Deck controller to navigate the desktop environment, this may be easier to do with a connected mouse and keyboard.
 
-## Recommended way: Full step by step guide
+## Recommended way: Move `~/retrodeck`
 
 ### Step 1: Back up your existing files
 You will need to backup the the main `~/retrodeck` folder.
@@ -88,4 +88,4 @@ You will need to backup the the main `~/retrodeck` folder.
 - Keep following the [[Steam Deck: Installation and updates]] as normal.
 
 
-## Other way: Full step by step guide move both `retrodeck.retrodeck` and `~/retrodeck`
+## Other way: Move flatpak and userfiles
