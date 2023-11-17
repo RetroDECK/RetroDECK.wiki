@@ -38,15 +38,4 @@ You can follow a more in depth guide here: [[Linux Desktop: Add RetroDECK to Ste
 - Read up on the [[EmulationStation DE: User Guide]]
 - Check out other recommended software [[Linux Desktop: Software recommendations]]
 
-# How do I update RetroDECK on the Steam Deck?
 
-## Automatic Updates
-RetroDECK features Automatic Updates and should download the latest version when you start the application.
-This feature can be turned off inside the `RetroDECK Configurator`. 
-
-## Manually from Desktop Mode: 
-- Put the Steam Deck into Desktop Mode `Steam button` > `Power` > `Switch to Desktop`
-- Open the Discover application.
-- Click on the updates tab.
-- If there are any updates available it will be shown here.
-- Click on the `Update` or `Update all` buttons.
