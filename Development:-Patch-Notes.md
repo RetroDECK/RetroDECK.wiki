@@ -1,3 +1,20 @@
+# RetroDECK 0.7.4b
+
+### Release Date: 18/11/2023
+
+## Bugfixes & other changes: 
+- Fixed a bug where some of the roms folders were not correctly generated.
+- Fixed a bug where the RetroDECK Configurator desktop file was not opening the Configurator from Desktop Mode.
+- Fixed a bug where the theme was not showing correctly in certain situations. 
+- Added some new shell / bash commands that can be called from within the flatpak for both RetroDECK and the Configurator.
+
+
+## Known issues
+Check the known issues page over at the wiki:
+
+[Known Issues](https://github.com/XargonWan/RetroDECK/wiki/RetroDECK:-Known-Issues)
+
+
 # RetroDECK 0.7.3b
 
 ### Release Date: 14/11/2023
@@ -6,10 +23,12 @@
 The following features have been updated
 
 - All standalone emulators
-- EmulationStation Desktop Edition (ES-DE)
+- EmulationStation Desktop Edition (ES-DE) to 2.2.1
+- RetroArch and cores
+- The included ES-DE themes
 
 ## Other changes: 
-- ES-DE have removed support of legacy themes so if you have downloaded any custom themes they will need to be updated. 
+- ES-DE have made changes to their theme engine, so we recommend everyone to update any custom themes they have downloaded from the builtin theme downloader or the web. 
 
 ## Known issues
 Check the known issues page over at the wiki:
