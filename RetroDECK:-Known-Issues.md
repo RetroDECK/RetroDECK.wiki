@@ -2,7 +2,7 @@
 What follows is a list of knows issues.
 For a list of reported bugs please check here on github: [RetroDECK issues](https://github.com/XargonWan/RetroDECK/issues?q=is%3Aissue+is%3Aopen+label%3A%22Bug+%F0%9F%95%B7%EF%B8%8F%22)
 
-# Big issues
+## Big issues
 - `RetroArch: ScummVM` Does not work. RetroArch forgot or removed the ScummVM core on the 16.00 release on the build server. This has been reported to LibreRetro by the RetroDECK team.
 
 ## Minor issues
