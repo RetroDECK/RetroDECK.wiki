@@ -3,7 +3,7 @@
 ### Release Date: 18/11/2023
 
 ## Bugfixes & other changes: 
-- Fixed a bug where some of the roms folders were not correctly generated.
+- Fixed a bug where some of the roms folders were not correctly generated on a fresh install.
 - Fixed a bug where the RetroDECK Configurator desktop file was not opening the Configurator from Desktop Mode.
 - Fixed a bug where the theme was not showing correctly in certain situations. 
 - Added some new shell / bash commands that can be called from within the flatpak for both RetroDECK and the Configurator.
