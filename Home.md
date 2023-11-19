@@ -30,6 +30,12 @@ We have an in depth How To on how to get started over here:
 
 [[How to: Start using RetroDECK]]
 
+# How do I move RetroDECK to a new device?
+
+You can follow this how to guide over here: 
+
+[[How to: Move RetroDECK to a new device]]
+
 # What is RetroDECK?
 You can read a short summery of the project here:
 
