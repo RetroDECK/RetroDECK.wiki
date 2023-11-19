@@ -20,14 +20,16 @@ It's inspired by embedded emulation systems like:
 
 The RetroDECK team consists of several veterans from some of the projects mentioned above as well as a bunch of other talented other individuals.
 
-For our long term vision you can check out the following wiki page:
+**For our long term vision you can check out the following wiki page:**
 
 [[RetroDECK: Visions and Goals]]
 
-For more information about the beta you can check here:
+**For more information about the beta you can check here:**
+
 [[RetroDECK: Beta period]]
 
-For more information about know issues and missing features you can check here:
+**For more information about know issues and missing features you can check here:**
+
 [[RetroDECK: Known Issues]]
 
 ## The FAQ
