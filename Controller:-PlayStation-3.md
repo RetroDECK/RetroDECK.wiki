@@ -24,15 +24,15 @@ Came in two major versions
 
 ## Prerequisites 
 
-**RetroDECK must be added to Steam** <br>
+### RetroDECK must be added to Steam
 In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library or add it via the software `BoilR`.
 
-**Connect the controller to find the template** <br>
+### Connect the controller to find the template 
 You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
 
-**This only applies to Linux Desktop and none SteamOS devices:**
+### The following only applies to Linux Desktop:
 
-**You must have enabled enable all Steam Inputs** <br>
+**You must have enable all Steam Inputs in Steam** <br>
 In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
 
 ## The PlayStation 3 controller 
