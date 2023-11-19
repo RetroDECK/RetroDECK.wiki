@@ -22,7 +22,7 @@ Came in two major versions
 
 `RetroDECK: Official Layout - PS3`
 
-### Prerequisites in Steam
+### Prerequisites in Steam for Linux Desktop
 
 **RetroDECK must be added to Steam** <br>
 In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library.
