@@ -24,22 +24,23 @@ Please check the right side menu of a variety of topics.
 
 # Quick Questions:
 
-# How do I start using RetroDECK?
+## What is RetroDECK?
+You can read a short summery of the project here:
+
+[[RetroDECK: What is RetroDECK?]]
+
+## How do I start using RetroDECK?
 
 We have an in depth How To on how to get started over here: 
 
 [[How to: Start using RetroDECK]]
 
-# How do I move RetroDECK to a new device?
+## How do I move RetroDECK to a new device?
 
 You can follow this how to guide over here: 
 
 [[How to: Move RetroDECK to a new device]]
 
-# What is RetroDECK?
-You can read a short summery of the project here:
-
-[[RetroDECK: What is RetroDECK?]]
 
 ## Whats the long term vision and goals?
 We have a list of our visions and goals here: 
