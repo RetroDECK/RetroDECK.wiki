@@ -22,16 +22,18 @@ Came in two major versions
 
 `RetroDECK: Official Layout - PS3`
 
-### Prerequisites in Steam for Linux Desktop
+## Prerequisites 
 
 **RetroDECK must be added to Steam** <br>
 In Steam go to the tab `Games` press `Add non Steam game to My library` and select RetroDECK to add it into your library.
 
-**You must have enabled enable all Steam Inputs** <br>
-In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
-
 **Connect the controller to find the template** <br>
 You need to have the controller connected via cable or Bluetooth/Wireless for the controller profile to show up. You will find the profile under `Controller Settings` -> `Controller Layouts` -> `Templates`
+
+**This applies to Linux Desktop:**
+
+**You must have enabled enable all Steam Inputs** <br>
+In Steam go to the `Settings` tab to go into the `Steam Settings`, press `Controller`, enable all Steam Inputs: Xbox, PlayStation, Switch Pro and Generic. 
 
 ## The PlayStation 3 controller 
 
