@@ -30,7 +30,7 @@ RetroDECK also adds the `RetroDECK Framework` and the `RetroDECK Configurator` o
 [[RetroDECK: Known Issues]]
 
 
-## Inspiration for RetroDECK
+## Inspiration for RetroDECK and goals
 It's inspired by embedded emulation systems like:
 
 - AmberELEC
