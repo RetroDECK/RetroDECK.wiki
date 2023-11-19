@@ -21,7 +21,7 @@ RetroDECK also adds the `RetroDECK Framework` and the `RetroDECK Configurator` o
 * Tools for auto installing some BIOSes
 * Prebuilt Steam Input profiles.
 * Presets that can be acitivated to configure things over many emulators in one go like: RetroAchievements, Borders, Widescreen Mode, Swaping A/B X/Y for Nintendo Games. 
-* Easier management of mods, roms, texture_packs, scraped media, screenshots, saves / states, gamelists.
+* Easier management of `mods` `roms` `texture_packs` `scraped media` `screenshots` `saves / states` `gamelists` and more.
 
 **For more information about the beta you can check here:**<br>
 [[RetroDECK: Beta period]]
