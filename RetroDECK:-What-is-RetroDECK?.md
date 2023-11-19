@@ -23,7 +23,14 @@ RetroDECK also adds the `RetroDECK Framework` and the `RetroDECK Configurator` o
 * Presets that can be acitivated to configure things over many emulators in one go like: RetroAchievements, Borders, Widescreen Mode, Swaping A/B X/Y for Nintendo Games. 
 * Easier management of mods, roms, texture_packs, scraped media, screenshots, saves / states, gamelists.
 
-## 
+**For more information about the beta you can check here:**<br>
+[[RetroDECK: Beta period]]
+
+**For more information about know issues and missing features you can check here:**<br>
+[[RetroDECK: Known Issues]]
+
+
+## Inspiration for RetroDECK
 It's inspired by embedded emulation systems like:
 
 - AmberELEC
@@ -35,14 +42,9 @@ It's inspired by embedded emulation systems like:
 
 The RetroDECK team consists of several veterans from some of the projects mentioned above as well as a bunch of other talented other individuals.
 
+
 **For our long term vision you can check out the following wiki page:**<br>
 [[RetroDECK: Visions and Goals]]
-
-**For more information about the beta you can check here:**<br>
-[[RetroDECK: Beta period]]
-
-**For more information about know issues and missing features you can check here:***<br>
-[[RetroDECK: Known Issues]]
 
 ## The FAQ
 The FAQ answers a lot of deeper questions on different topics for example: 
