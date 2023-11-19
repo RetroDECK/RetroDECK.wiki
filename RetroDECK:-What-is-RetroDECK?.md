@@ -8,7 +8,7 @@ RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) (ES-DE) pow
 ## So what does that mean?
 It means that RetroDECK takes all the emulators and frontend, configures them for you and put them into one application you can download from flathub. 
 
-By being one application RetroDECK can put all important files in one location  for all the emulators, instead of having them spread out over your entire system.
+By being one application RetroDECK can put all important files in one location  for all the emulators, instead of having them spread out over your entire system and even add features on top. 
 
 ## What else?
 RetroDECK also adds the `RetroDECK Framework` and the `RetroDECK Configurator` on top of the emulators and ES-DE interface that allows deeper integrations between emulators and easier exposure to a variety of features that you otherwise need to set per emulator basis to create a uniformity between them. 
