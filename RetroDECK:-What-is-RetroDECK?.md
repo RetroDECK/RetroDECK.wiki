@@ -3,11 +3,11 @@
 
 Instead of having several different software on your system for a variety of emulators and frontends you only need to have one: RetroDECK.
 
-RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) (ES-DE) powered flatpak application that builds in a variety of emulators and other software that allows you to play your favorite retro (and even not-so-retro) games in one complete package. 
-
-All the emulators and frontend are shipped as a part of the one application. 
+RetroDECK is a [EmulationStation Desktop Edition](https://es-de.org) (ES-DE) powered flatpak application that builds in a variety of emulators and other software that allows you to play your favorite retro (and even not-so-retro) games in one complete package.
 
 RetroDECK also adds the `RetroDECK Framework` and the `RetroDECK Configurator` on top of the emulators and ES-DE interface that allows deeper integrations between emulators and easier exposure to a variety of features that you otherwise need to set per emulator basis to create a uniformity between them. 
+
+RetroDECK also contains as the important files in one location for all the emulators, instead of having them spread out over your entire system.
 
 It's inspired by embedded emulation systems like:
 
@@ -20,10 +20,15 @@ It's inspired by embedded emulation systems like:
 
 The RetroDECK team consists of several veterans from some of the projects mentioned above as well as a bunch of other talented other individuals.
 
-
 For our long term vision you can check out the following wiki page:
 
 [[RetroDECK: Visions and Goals]]
+
+For more information about the beta you can check here:
+[[RetroDECK: Beta period]]
+
+For more information about know issues and missing features you can check here:
+[[RetroDECK: Known Issues]]
 
 ## The FAQ
 The FAQ answers a lot of deeper questions on different topics for example: 
