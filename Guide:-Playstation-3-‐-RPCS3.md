@@ -38,11 +38,20 @@ There are two ways to install the firmware:
 
 
 # How to: Get games to show up inside the ES-DE interface
+
+There are two methods of adding the games
+
+## Method 1: Game shortcuts
+
+1. Open RPCS3 via the Configurator
+2. Click File -> Add Game -> Browse to game you want to add.
+3. The game will now show up in the RPCS3 game list.
+4. Rightclick on that list.
+5. This will create a shortcut to the game.
+6. Move that shortcut into the roms/ps3 folder.
+
+## Method 2: Directories as .pd3 files 
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
-
-THIS MIGHT BE OUT OF DATE read more here on this link for the link for the latest information:
-https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-3
-
 
 _Example:_
 
