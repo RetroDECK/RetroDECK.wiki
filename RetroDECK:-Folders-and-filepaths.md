@@ -54,10 +54,10 @@ Non-flatpak path: this folders contain file such as the .desktop, icons, etc.
 This is mapped as the `/app` folder in flatpak, this folder is inside the read only file system and so all this tree is immutable (actually can be edited by root for develop purposes).<br>
 FYI: you can edit the with KWrite, it justs ask you for the root password when saving.
 
-### /var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/files/share/emulationstation/resources/systems/unix/
+## /var/lib/flatpak/app/net.retrodeck.retrodeck/current/active/files/share/emulationstation/resources/systems/unix/
 This contains `es_find_rules.xml` and `es_systems.xml`
 
-## `/app/bin`
+# `/app/bin`
 All the binary files, like `retrodeck.sh`, the main program (wrapper).
 All these programs can be launched in developer mode just invoking them in the terminal.
 
