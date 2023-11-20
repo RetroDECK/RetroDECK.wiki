@@ -44,7 +44,7 @@ There are two methods of adding the games
 Read more here:<br>
 https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-3
 
-## Method 1: Game shortcuts
+## Method 1: Game shortcuts .desktop files
 
 This method can be used for all types rips/dumps both directories and .iso files.
 
