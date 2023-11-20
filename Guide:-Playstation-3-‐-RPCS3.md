@@ -41,6 +41,9 @@ There are two ways to install the firmware:
 
 There are two methods of adding the games
 
+Read more here:
+https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-3
+
 ## Method 1: Game shortcuts
 
 1. Open RPCS3 via the Configurator
