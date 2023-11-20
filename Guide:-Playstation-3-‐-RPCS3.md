@@ -35,8 +35,14 @@ There are two ways to install the firmware:
 4. In the file browser navigate and select the file `PS3UPDAT.PUP` file.
 5. The firmware should now be installed.
 
+
+
 # How to: Get games to show up inside the ES-DE interface
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
+
+THIS MIGHT BE OUT OF DATE read more here on this link for the link for the latest information:
+https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-playstation-3
+
 
 _Example:_
 
