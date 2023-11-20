@@ -46,6 +46,8 @@ https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-pla
 
 ## Method 1: Game shortcuts
 
+This method can be used for all types rips/dumps both directories and .iso files.
+
 1. Open RPCS3 via the Configurator
 2. Click File -> Add Game -> Browse to game you want to add.
 3. The game will now show up in the RPCS3 game list.
@@ -54,6 +56,7 @@ https://gitlab.com/es-de/emulationstation-de/-/blob/master/USERGUIDE.md#sony-pla
 6. Move that shortcut into the roms/ps3 folder.
 
 ## Method 2: Directories as .pd3 files 
+This method can only be used directory type game dumps.
 To get the games to show up you need to rename the directory to end with a `.ps3` file extension.
 
 _Example:_
