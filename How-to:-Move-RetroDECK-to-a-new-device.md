@@ -15,7 +15,7 @@ If you old device is broken but you still have access to the data you can skip t
 
 ## Ultra Quickguide:
 1. Just copy the `~/retrodeck` folder to the new device to the location you want it. 
-2. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during initial setup.
+2. Install RetroDECK on the new device and point to it the new location of `~/retrodeck` during first setup.
 3. Proceed installation as normal.
 
 ## Quickguide - Steam Deck:
