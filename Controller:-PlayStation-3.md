@@ -70,6 +70,13 @@ What follows is a list of hotkeys:
 | Swap Screens    |  `SELECT + Left Joystick - Up`     |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            
 | Escape                  |  `SELECT + Left Joystick - Down`          |   `ESC`               |     `PPSSPP` `Computer emulators` `Solarus` `IkemenGO` | 
 | Enter                  |  `SELECT + Left Joystick - Right`          |   `Enter`               |     `Computer emulators` `OpenBOR` |
+| Mouse Right Click                  |  `SELECT + L3`          |   `Right Click`               |     |
+| Mouse Left Click                  |  `SELECT + R3`           |   `Left Click`               |     |
+
+
+### RetroArch: Additional Hotkeys
+| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| Joystick as Mouse        |  `SELECT + Right Stick`           |            |    Hold SELECT and use the right stick as a mouse   |   
               
 ### RetroArch: Additional Hotkeys
 
