@@ -52,7 +52,7 @@ What follows is a list of hotkeys:
 `Comment` Just extra comments. <br>
 
 
-| Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
+| Command                 | Button / Combination|  Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
 | Pause / Resume          |   `SELECT + Cross`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2`  `Yuzu`             |            |     
 | Take Screenshot         |   `SELECT + Circle`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`   `Yuzu`           |            | 
@@ -70,13 +70,18 @@ What follows is a list of hotkeys:
 | Swap Screens    |  `SELECT + Left Joystick - Up`     |   `CTRL + TAB`        |     `Citra` `MelonDS`  `Cemu`           |            
 | Escape                  |  `SELECT + Left Joystick - Down`          |   `ESC`               |     `PPSSPP` `Computer emulators` `Solarus` `IkemenGO` | 
 | Enter                  |  `SELECT + Left Joystick - Right`          |   `Enter`               |     `Computer emulators` `OpenBOR` |
-| Mouse Right Click                  |  `SELECT + L3`          |   `Right Click`               |     |
-| Mouse Left Click                  |  `SELECT + R3`           |   `Left Click`               |     |
 
 
-### RetroArch: Additional Hotkeys
-| Command                 | Button / Combination     | Emulator Support     |    Comment |
-| Joystick as Mouse        |  `SELECT + Right Stick`           |            |    Hold SELECT and use the right stick as a mouse   |   
+### Right Joystick as Mouse
+
+By holding `SELECT` and moving the right joystick you can use it as a mouse for various systems that uses mouse input.
+By pressing 
+
+| Command                 | Button / Combination| Keyboard Command      | Comment     |      
+| :---                    | :---:               | :---:                 |       :---:          |       
+| Joystick as Mouse        |  `SELECT + Right Stick`           |            |   Movement  |
+| Right Click        |  `SELECT + L3`          |   `Right Click`               |     |
+| Left Click        |  `SELECT + R3`           |   `Left Click`            |     |   
               
 ### RetroArch: Additional Hotkeys
 
