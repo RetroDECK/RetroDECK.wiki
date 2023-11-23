@@ -34,15 +34,15 @@ You press and hold either `L4` or `R4` or `Select` and press `A` to trigger the 
 The global hotkeys are activated by pressing the hotkey button and holding it while pressing the corresponding other button input.
 What follows is a list of hotkeys: 
 
-`Command` Shows what the hotkey does. <br>
+`Function` Shows what the hotkey does. <br>
 `Button / Combination` Shows the input you need to make to trigger the command. <br>
-`Keyboard Command` Shows what is being sent to the emulator. <br>
+`Command` Shows what is being sent to the emulator. <br>
 `Emulator Support` Shows what emulators support the command. <br>
 `Comment` Just extra comments. <br>
 
 
 
-| Command                 | Button / Combination| Keyboard Command      | Emulator Support     |    Comment |  
+| Function                 | Button / Combination| Command      | Emulator Support     |    Comment |  
 | :---                    | :---:               | :---:                 |       :---:          |  :---:     |      
 | Pause / Resume          |   `HK + A`          |   `CTRL + P`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `MelonDS` `PCSX2`  `Yuzu`             |            |     
 | Take Screenshot         |   `HK + B`          |   `CTRL + X`          | `RetroArch` `Citra` `Dolphin/Primehack` `Duckstation` `PCSX2`   `Yuzu`           |            | 
@@ -67,7 +67,7 @@ What follows is a list of hotkeys:
 
 These hotkeys also work for RetroArch and are built in.
 
-| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| Function                 | Button / Combination     | Emulator Support     |    Comment |
 | :---                    | :---:                    |       :---:          |  :---:     | 
 | Open Menu               |  `L3 + R3`               |      `RetroArch`     |            | 
 
@@ -75,7 +75,7 @@ These hotkeys also work for RetroArch and are built in.
 
 This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 
-| Command                 | Button / Combination     | Emulator Support     |    Comment |
+| Function                 | Button / Combination     | Emulator Support     |    Comment |
 | :---                    | :---:                    |       :---:          |  :---:     |  
 | Insert Credit           |  `Select`                |     `RetroArch`      |            | 
 
