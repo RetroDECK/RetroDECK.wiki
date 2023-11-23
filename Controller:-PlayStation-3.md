@@ -96,4 +96,4 @@ This hotkey work for RetroArch, MAME, FBNEO and other arcade systems.
 
 | Command                 | Button / Combination     | Emulator Support     |    Comment |
 | :---                    | :---:                    |       :---:          |  :---:     |  
-| Insert Credit           |  `SELECT`                |     `RetroArch`      |            | 
+| Insert Credit           |  `SELECT`                |     `RetroArch`  `MAME` `FBNeo`     |            | 
