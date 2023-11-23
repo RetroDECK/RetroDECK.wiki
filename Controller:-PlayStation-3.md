@@ -75,7 +75,6 @@ What follows is a list of hotkeys:
 ### Right Joystick as Mouse
 
 By holding `SELECT` and moving the right joystick you can use it as a mouse for various systems that uses mouse input.
-By pressing 
 
 | Command                 | Button / Combination| Keyboard Command      | Comment     |      
 | :---                    | :---:               | :---:                 |       :---:          |       
