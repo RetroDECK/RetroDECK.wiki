@@ -5,7 +5,6 @@
 # The **RetroDECK Wiki** has moved!
 
 Please follow this link:
-
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
 
