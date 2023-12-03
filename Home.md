@@ -12,12 +12,12 @@
 Please follow this link:
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
-### The RetroDECK community
+### The RetroDECK community:
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
 [Lemmy](https://lemmy.zip/c/retrodeck)<br/>
 [Reddit](https://www.reddit.com/r/retrodeck)<br/>
 
-### Other links
+### Other links:
 [Website](https://retrodeck.net) <br/>
 [Flathub](https://flathub.org/apps/net.retrodeck.retrodeck)<br>
 [Github](https://github.com/XargonWan/) <br/>
