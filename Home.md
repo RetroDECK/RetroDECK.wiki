@@ -21,5 +21,7 @@ Please follow this link:
 [Website](https://retrodeck.net) <br/>
 [Flathub](https://flathub.org/apps/net.retrodeck.retrodeck)<br>
 [Github](https://github.com/XargonWan/) <br/>
+
+### If you want to donate to the project check here:
 [Donations & Licenses ](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-%20licenses/)
 
