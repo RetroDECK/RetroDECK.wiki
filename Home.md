@@ -12,6 +12,8 @@
 Please follow this link:
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
+---
+
 ### The RetroDECK community:
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
 [Lemmy](https://lemmy.zip/c/retrodeck)<br/>
