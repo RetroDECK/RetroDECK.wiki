@@ -6,6 +6,7 @@
 ![Flathub](https://img.shields.io/flathub/v/net.retrodeck.retrodeck)
 ![Discord](https://img.shields.io/discord/951662718102962256?label=discord)
 ![GitHub](https://img.shields.io/github/license/XargonWan/RetroDECK)
+
 ---
 
 # The **RetroDECK Wiki** has moved!
@@ -13,7 +14,6 @@
 Please follow this link:
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
----
 
 ### The RetroDECK community:
 [Discord](https://discord.gg/Dz3szYsP8g)<br/>
