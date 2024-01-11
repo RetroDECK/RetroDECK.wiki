@@ -23,5 +23,5 @@ Please follow this link:
 [Github](https://github.com/XargonWan/) <br/>
 
 ### If you want to donate to the project check here:
-[Donations & Licenses ](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-licenses/)
+[Donations & Licenses](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-licenses/)
 
