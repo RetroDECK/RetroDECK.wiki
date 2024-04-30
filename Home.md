@@ -13,6 +13,7 @@ Please follow this link:
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
 ### The RetroDECK community:
+[Matrix](https://matrix.to/#/#retrodeck:matrix.org)<br/>
 [Discord](https://discord.gg/WDc5C9YWMx)<br/>
 [Lemmy](https://lemmy.zip/c/retrodeck)<br/>
 [Reddit](https://www.reddit.com/r/retrodeck)<br/>
