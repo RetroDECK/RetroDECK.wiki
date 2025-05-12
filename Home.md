@@ -12,17 +12,3 @@
 Please follow this link:
 [https://retrodeck.readthedocs.io/en/latest/](https://retrodeck.readthedocs.io/en/latest/)
 
-### The RetroDECK community:
-[Matrix](https://matrix.to/#/#retrodeck:matrix.org)<br/>
-[Discord](https://discord.gg/WDc5C9YWMx)<br/>
-[Lemmy](https://lemmy.zip/c/retrodeck)<br/>
-[Reddit](https://www.reddit.com/r/retrodeck)<br/>
-
-### Other links:
-[Website](https://retrodeck.net) <br/>
-[Flathub](https://flathub.org/apps/net.retrodeck.retrodeck)<br>
-[Github](https://github.com/XargonWan/) <br/>
-
-### If you want to donate to the project check here:
-[Donations & Licenses](https://retrodeck.readthedocs.io/en/latest/wiki_about/donations-licenses/)
-
